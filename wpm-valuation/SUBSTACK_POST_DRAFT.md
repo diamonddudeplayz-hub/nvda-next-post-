@@ -59,21 +59,15 @@ That refusal is exactly the thing I have a view on. If the floor holds and gold 
 
 ## What the market is actually paying for
 
-Put numbers on it. My discounted cash flow, at a streaming discount rate near 6% rather than a full equity cost, because the risk here is the gold price and I model that in the scenarios instead of burying it in the rate, says this:
+The sell-side is not modeling a cautious gold price. The desks covering WPM build their forecasts on gold around $4,600 to $5,200 over the next few years, and it shows in their targets. The average twelve-month price target is about $173, and even the ones set after the washout, in October and November, sit at $160 to $180. The Street already prices the gold thesis I've spent three posts on.
 
-| If gold settles at | WPM is worth about | |
-|---|---|---|
-| $3,650 (today's spot, held) | $112 | the floor if the thesis fails |
-| $4,000 | $125 | roughly where it trades now |
-| **$4,500** | **$146** | **my base, +11%** |
-| $5,200 | $189 | +44% |
-| $3,400 | $90 | bear, -31% |
+The market doesn't. The stock is about $130. So the gap between $130 and $173 is not the analysts being conservative on cash flow. It's the opposite. They model a high gold deck, and the market pays a low multiple on it because it doesn't yet believe that deck holds. The skepticism sits in the multiple, not the forecast.
 
-The stock is $131. At that price the market is already discounting gold around $4,150, well above the $3,650 on the screen. That's the decoupling from the table above, put into one number. The market isn't pricing spot. It's pricing a normalized gold well above it, which is the thing my thesis argues for.
+That turns the valuation into two dials. The cash-flow forecast is already high, built on strong gold, and fairly sticky quarter to quarter. The multiple the market pays on it is low, near 18 times, because the market is discounting a deck it hasn't been convinced of. WPM re-rates when it stops discounting, and that move toward the Street does not need spot at $5,200. It needs the market to believe the gold the analysts have already penciled in. The multiple does the work, on cash flow that's already there.
 
-I can't prove it's pricing $4,150 of gold rather than a higher multiple or a lower discount rate. From the price alone those can't be separated, and I'd be lying if I claimed otherwise. The robust statement is the one that survives all three readings: the market is not marking WPM to depressed spot, and my base case asks for gold at $4,500, below the street's $4,600 to $5,200 and modestly above what the stock already implies.
+My own model sits deliberately below the Street, because I don't want to bake the full thesis into a base case. One lens, and I'll flag it as mine: at a streaming discount rate near 6%, rather than a full equity cost because the risk here is the gold price and I'd rather model that openly than bury it in the rate, gold held at today's spot is worth about $112, gold normalizing to $4,500 is about $146, a sustained $3,400 is about $90, and the bull deck reaches the high $180s. I don't call any of those the valuation of WPM, because there isn't one, and a different rate or exit multiple moves every figure. What I trust is the order, not the decimals: the market at $130 as the skeptic, my conservative base near $146, the Street at $160 to $180 pricing the thesis. WPM climbs that stack as belief builds, and most of the climb is the multiple, not a higher spot.
 
-So the ladder I'm actually buying reads: $112 if I'm wrong, $131 today with the market already looking through spot, $146 if gold normalizes to $4,500 with no re-rating, and $168 to $189 if gold holds and the multiple follows it back up. Each rung is a separate lever, and only the first depends on nothing.
+The honest risk runs the other way on the same dials. If the turn is late and gold stays washed out, the desks capitulate and cut their decks toward spot. Then the cash-flow forecast comes down, and WPM falls even if the multiple never moves. So this is a race as much as a bet: the macro has to turn before the Street marks the deck down. That, not the daily price, is what I'm actually exposed to.
 
 ## Why I want the drawdowns
 
@@ -85,18 +79,18 @@ The discipline is that a lower price is never the reason I sell. The thesis brea
 
 ## What breaks it
 
-Rules 1 to 6 carry forward from the gold posts. Rules 7 and 8 are new and specific to the vehicle. I grade them as written, and I carry every row forward.
+Rules 1 to 6 carry forward from the gold posts, word for word, with only the status updated. Rules 7 and 8 are new and specific to the vehicle. I grade them as written, and I never delete a row.
 
-1. **Central-bank demand.** Full-year 2026 below 800 tonnes. Not triggered: 675 tonnes through nine months, the trailing four quarters already sum to about 885.
-2. **Reserve-funding mix.** The next WGC survey shows the share of banks funding gold by selling other reserves rising materially above 38%. Not triggered, no new survey until mid-2027.
-3. **Treasury long-end buybacks.** The refunding scales long-end liquidity operations back toward the old $2 billion per operation. Not triggered, and it went the other way: planned buybacks rose to up to $70 billion, the per-operation cap to $6 billion.
-4. **China's Treasury rundown.** China halts Treasury sales or the PBoC stops adding gold. Not triggered, the opposite: holdings fell $135 billion year on year to September.
-5. **The floor test.** Buying holds above 800 tonnes a year but gold is still below its 200-week moving average, about $3,000, when the WGC publishes Q2 2027 demand. Pending, graded mid-2027. This is the one that actually falsifies the floor.
-6. **Inflation path.** CPI reaccelerates or oil spikes and pushes the Fed's turn further out. A watch, not a break: it moves the timing of the upside, not whether the floor holds.
-7. **Funded growth.** The 1.2 million GEO by 2030 target loses "funded and permitted," meaning Antamina or another of the six growth assets slips, or WPM raises new equity or debt to reach it. Set November 2026. Action: the volume engine is impaired, re-underwrite the business apart from gold. Not triggered.
+1. **Central-bank demand.** Full-year 2026 below 800 tonnes. Set June 2026 on Q2's annualized pace; in September I graded it on H1 and moved the checkpoint to Q3 and the full year. Action: the structural bid is normalizing, stop adding. Not triggered. 675 tonnes through nine months, Q4 needs about 125 to clear, and Q2 and Q3 each ran near 300; the trailing four quarters already sum to about 885.
+2. **Reserve-funding mix.** The next WGC survey shows the share of central banks funding gold by selling other reserves rising materially above 38%. Set June 2026. Action: review, the buyer is working harder to fund the same trade. Not triggered, and no new survey until mid-2027.
+3. **Treasury long-end buybacks.** The November refunding scales the long-end "liquidity support" operations back toward the old $2 billion per operation. Set November 2026. Action: review, fiscal stress easing. Not triggered, and it went the other way: the quarter's planned buybacks rose to up to $70 billion from $38 billion, the per-operation cap to $6 billion.
+4. **China's Treasury rundown.** China halts its Treasury sales, or the PBoC stops adding gold. Set November 2026. Action: review, the feedback loop is breaking. Not triggered, the opposite: China's holdings fell $135 billion year on year to September.
+5. **The floor test.** Buying holds above 800 tonnes a year but gold is still below its 200-week moving average, about $3,000 today, when the WGC publishes Q2 2027 demand. Set November 2026. Action: I was wrong, the flow does less for the price than I claim; stop the schedule and reassess. Pending, graded mid-2027. This is the one that actually falsifies the floor.
+6. **Inflation path.** CPI reaccelerates or oil spikes and pushes the Fed's turn further out. Set November 2026. A watch, not a break: it moves the timing of the upside, not whether the floor holds.
+7. **Funded growth.** The 1.2 million GEO by 2030 target loses "funded and permitted," meaning Antamina, about 18% of 2030 output, or another of the six growth assets slips, or WPM has to raise new equity or debt to reach it. Set November 2026. Action: the volume engine is impaired, re-underwrite the business apart from gold. Not triggered.
 8. **Counterparty and stream integrity.** A top counterparty defaults, or a core stream is renegotiated below its contracted terms. Set November 2026. Action: the fixed-cost, low-risk cash-flow claim is damaged, so the premium multiple is no longer earned. Not triggered.
 
-The share price and the multiple are not on this list. A cheaper WPM on an intact thesis is an entry, not an exit.
+If any break rule triggers, I pause the monthly buy while I review. The share price and the multiple are not on this list. A cheaper WPM on an intact thesis is an entry, not an exit.
 
 ## The close
 
