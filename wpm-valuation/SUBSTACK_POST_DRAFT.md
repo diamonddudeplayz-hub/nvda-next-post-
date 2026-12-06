@@ -35,7 +35,7 @@ It gets stranger up close. WPM has sat near $130 all year while the metal steppe
 | Nov 13 | $131.45 | $3,880 |
 | Nov 27 | $131.02 | $3,651 |
 
-Gold fell about 24% across those dates. WPM swung plenty in between, from the low $120s into the $150s, with a 52-week range of roughly $102 to $166, but it kept coming back to about $130 at gold prices that were nowhere near each other. The market is not marking WPM to spot, and working out what it is marking it to is most of the investment case.
+Gold fell about 24% across those dates. WPM swung plenty in between, from the low $120s into the $150s, with a 52-week range of roughly $102 to $166, but it kept coming back to about $130 at gold prices that were nowhere near each other. The market is not marking WPM to spot, and working out what it is marking it to is most of the investment case. In the last couple of weeks it has finally pushed off that shelf to about $139 while gold barely moved, which is the multiple starting to do what the rest of this post is about.
 
 That is the knot in this whole post: a stock that is half silver, up on a year when silver fell 38%, that still drops faster than gold on the worst days. It does not track spot. It trades on what the market expects the metals to average years out, and on how far it trusts that expectation.
 
@@ -47,9 +47,21 @@ Why do miners keep selling future metal this cheaply, instead of taking a loan? 
 
 Here's the part that matters when gold falls. A miner's costs grind higher almost regardless of the price. Industry all-in sustaining costs hit a record $1,930 an ounce last quarter, up 22% on the year and the 29th straight annual increase, driven by ore grades that keep slipping, deeper mines, labour and diesel, and record sustaining capital. You can see it in the direction: in the same quarter gold fell about 7%, costs still rose 8%, and miner margins compressed about 16%, more than twice the price move. Lower gold even helped a little through smaller royalties, and costs climbed anyway. That is the industry's own cost base climbing, grades and capital and diesel, well beyond anything high gold is doing to it.
 
-WPM carries none of it. Its cost is contractual and set as a low share of the metal price, around 20% of spot and near $600 an ounce lately, so it falls when the metal falls and never inflates with the industry. Even at $3,000 gold the margin is still roughly 80%. The market knows the difference, which is why it pays streamers two to three times the earnings multiple it pays producers. Barrick trades near 9 times earnings. WPM trades near 27.
+WPM carries none of it. Its cost is contractual and set as a low share of the metal price, around 20% of spot and near $600 an ounce lately, so it falls when the metal falls, and it steps up only about 1% a year by contract, nothing like the industry's cost inflation. The market knows the difference, which is why it pays streamers two to three times the earnings multiple it pays producers. Barrick trades near 9 times earnings. WPM trades near 30.
 
-So the ladder of ways to own my thesis looks like this. Physical gold or GLD gives me the floor and nothing else, no growth and no business. A gold miner gives me leverage to the price with cost and execution risk stacked on top, which is a second bet I don't want to make. A streamer gives me the price leverage without operating the mine. And among streamers, Franco-Nevada is the defensive one, about 70% gold, lower beta, and it held up better than WPM through the worst of the drawdown. WPM is the one with torque: 100% metals, about half silver, more upside when gold runs and a deeper hole when it doesn't.
+Put the two side by side at today's prices and the gap is the argument. Last quarter Newmont, the biggest gold miner, realized about $4,291 an ounce at a cash cost near $1,360 and an all-in cost closer to $1,800. WPM's cost was about $600. Now walk the gold price down:
+
+| Gold | WPM margin | Newmont all-in margin |
+|---|---|---|
+| $4,300 | 86% | ~58% |
+| $3,780 | 84% | ~52% |
+| $3,000 | 80% | ~40% |
+| $2,500 | 76% | ~28% |
+| $2,000 | 70% | ~10% |
+
+Both lose the same dollars an ounce as gold falls, but WPM starts with a far bigger cushion, so the miner runs out first. By $2,000 gold Newmont is near breakeven while the streamer still keeps 70%. That is the asymmetry I'm paying for.
+
+So the ladder of ways to own my thesis looks like this. Physical gold or GLD gives me the floor and nothing else, no growth and no business. A gold miner actually gives me more raw leverage to the price in a clean rip, because it earns off a thinner margin, so each dollar of gold is a bigger percentage gain. The catch is that its costs climb into the bull, a single mine can break a quarter, and it has no funded growth, so I'd be adding a second bet on operations to get that extra torque. A streamer gives me the price leverage without operating the mine. Among streamers, Franco-Nevada is the defensive one, about 70% gold, lower beta, and it held up better than WPM through the worst of the drawdown. WPM is the one with torque: 100% metals, about half silver, more upside when gold runs and a deeper hole when it doesn't.
 
 If I only wanted the floor, I'd own bullion. I want the floor plus growth plus torque, and I'm willing to hold the volatility to get them. That's the streamer.
 
@@ -57,7 +69,7 @@ If I only wanted the floor, I'd own bullion. I want the floor plus growth plus t
 
 The first engine is cash flow, and it grows two ways. Because the cost is a low share of spot, the dollar margin widens as the metal rises, so cash flow climbs faster than the price. And volume is contracted to grow about 50%, from roughly 800,000 GEOs this year to 1.2 million by 2030, from nine assets management calls funded and permitted, six already in construction, Antamina alone about 18% of 2030 output. No new capital, no acquisitions, net cash by the end of 2027. That last part is what people miss when they call WPM a gold proxy. Even if gold only holds, a constant multiple on a cash-flow base that is 50% larger is a higher share price with no re-rating at all.
 
-The second engine is the multiple, and this is where I had to be honest with myself. WPM trades at about 18 times next-year operating cash flow, its P/OCF. Its own 2019 to 2026 median is about 23 times. Its washout floor across this era is 15 to 17 times, and in gold rips it has run 24 to 32. So on a forward basis it sits just above its own floor, on record cash flow that's still growing.
+The second engine is the multiple, and this is where I had to be honest with myself. WPM trades at about 20 times next-year operating cash flow, its P/OCF. Its own 2019 to 2026 median is about 23 times. Its washout floor across this era is 15 to 17 times, and in gold rips it has run 24 to 32. So on a forward basis it sits just above its own floor, on record cash flow that's still growing.
 
 The temptation is to call that a second guaranteed source of return, 18 up to 23, a third more. I don't think it's guaranteed, and the reason is specific to streamers. A low P/OCF looks cheap only if the cash flow is real. The cash flow is high because gold is high. Whether it stays high is the gold thesis. So a cheap multiple here says less about value than it looks. The market is doubting the cash flow will last, and holding its multiple back until it is sure. The multiple follows gold's momentum more than its level, which is why it compressed to its floor in this drawdown even while the price held $130.
 
@@ -65,13 +77,13 @@ That refusal is exactly the thing I have a view on. If the floor holds and gold 
 
 ## What the market is actually paying for
 
-The sell-side is not modeling a cautious gold price. The desks covering WPM build their forecasts on gold around $4,600 to $5,200 over the next few years, and it shows in their targets. The average twelve-month price target is about $173, and even the ones set after the washout, in October and November, sit at $160 to $180. The Street already prices the gold thesis I've spent three posts on.
+The sell-side is bullish, but not where you'd guess. Its near-term cash-flow forecast sits on gold around $4,300 to $4,500, roughly where this year realized, and most of the growth in it is volume, not a higher price. The bullishness is in the targets: an average around $178, a median $173, the November prints at $160 to $180, and nobody at a sell. To justify those off that cash flow you need about 25 times forward cash flow, or the net-asset-value models most of these desks actually run, which discount decades of production at a higher long-term gold price. Either way the Street's optimism lives in the multiple and the long-run deck rather than next year's cash flow.
 
-The market doesn't. The stock is about $130. That gap between $130 and $173 is the market being cautious while the analysts are not: they model a high gold deck, and the market pays a low multiple on it because it doesn't yet believe that deck holds. The doubt shows up in the multiple rather than the forecast.
+The market pays less. The stock is about $139, roughly 20 times that same cash flow. So the argument between the market and the Street is about what to pay, more than about what WPM earns next year. The doubt is in the multiple.
 
-That turns the valuation into two dials. The cash-flow forecast is already high, built on strong gold, and fairly sticky quarter to quarter. The multiple on it is low, near 18 times, because the market is discounting a deck it hasn't been convinced of. So WPM re-rates when the market starts believing, and that doesn't take spot at $5,200. It takes the metal turning enough that the market trusts the forecast it already has, and the multiple amplifies from there. A small move in the price can flip the market's confidence in numbers that run years out.
+That is the valuation in two dials. The cash-flow forecast is already full, built on strong gold and the funded growth, and fairly sticky. The multiple is the swing factor, near 20 times now because the market is not yet sure the gold holds. So WPM re-rates when the market starts believing, and that doesn't take spot at $5,200. It takes the metal turning enough that the market trusts the cash flow it's already being handed, and the multiple does the rest. A small move in the price can flip the market's confidence in numbers that run years out.
 
-My own model sits below the Street on purpose, because I don't want to bake the full thesis into a base case. At a streaming discount rate near 6%, which I use instead of a full equity cost so the gold risk shows up in the scenarios rather than buried in the rate, gold held at today's spot is worth about $112, gold normalizing to $4,500 is about $146, a sustained $3,400 is about $90, and the bull deck reaches the high $180s. None of those is the valuation of WPM, because there isn't one, and a different rate or exit multiple moves every figure. What I trust is the order: the market at $130 as the skeptic, my conservative base near $146, the Street at $160 to $180 pricing the thesis. WPM climbs that stack as belief builds.
+My own model sits below the Street on purpose, because I don't want to bake the full thesis into a base case. At a streaming discount rate near 6%, which I use instead of a full equity cost so the gold risk shows up in the scenarios rather than buried in the rate, gold held at today's spot is worth about $116, gold normalizing to $4,500 is about $146, a sustained $3,400 is about $90, and the bull deck reaches the high $180s. None of those is the valuation of WPM, because there isn't one, and a different rate, multiple or method moves every figure. What I trust is the order: the market near $139, my conservative base around $146, the Street at $173 to $178. The stock has already climbed most of the way to my base, which was the cautious one, so I'm not trimming into it. The leg I'm positioned for is the gap to the Street, as the re-rate runs.
 
 The honest risk runs the other way on the same dials. If the turn is late and gold stays washed out, the desks capitulate and cut their decks toward spot. Then the cash-flow forecast comes down, and WPM falls even if the multiple never moves. So this is a race as much as a bet: the macro has to turn before the Street marks the deck down. That is what I'm actually exposed to, far more than the daily price.
 
@@ -85,7 +97,7 @@ The discipline is that the only thing that makes me sell is the thesis breaking.
 
 ## What breaks it
 
-Rules 1 to 6 carry forward from the gold posts, word for word, with only the status updated. Rules 7 and 8 are new and specific to the vehicle. I grade them as written, and I never delete a row.
+Rules 1 to 6 carry forward from the gold posts, word for word, with only the status updated. Rules 7 to 9 are new and specific to the vehicle. I grade them as written, and I never delete a row.
 
 1. **Central-bank demand.** Full-year 2026 below 800 tonnes. Set June 2026 on Q2's annualized pace; in September I graded it on H1 and moved the checkpoint to Q3 and the full year. Action: the structural bid is normalizing, stop adding. Not triggered. 675 tonnes through nine months, Q4 needs about 125 to clear, and Q2 and Q3 each ran near 300; the trailing four quarters already sum to about 885.
 2. **Reserve-funding mix.** The next WGC survey shows the share of central banks funding gold by selling other reserves rising materially above 38%. Set June 2026. Action: review, the buyer is working harder to fund the same trade. Not triggered, and no new survey until mid-2027.
@@ -95,12 +107,13 @@ Rules 1 to 6 carry forward from the gold posts, word for word, with only the sta
 6. **Inflation path.** CPI reaccelerates or oil spikes and pushes the Fed's turn further out. Set November 2026. A watch, not a break: it moves the timing of the upside, not whether the floor holds.
 7. **Funded growth.** The 1.2 million GEO by 2030 target loses "funded and permitted," meaning Antamina, about 18% of 2030 output, or another of the six growth assets slips, or WPM has to raise new equity or debt to reach it. Set November 2026. Action: the volume engine is impaired, re-underwrite the business apart from gold. Not triggered.
 8. **Counterparty and stream integrity.** A top counterparty defaults, or a core stream is renegotiated below its contracted terms. Set November 2026. Action: the fixed-cost, low-risk cash-flow claim is damaged, so the premium multiple is no longer earned. Not triggered.
+9. **The cash-flow deck.** Consensus 2027 operating cash flow is cut more than 10% from today's level, the sign the Street is marking its own gold deck down toward spot before the macro turned. Set December 2026. Action: the first engine is weakening, not just the multiple, so reassess the base. Not triggered.
 
 If any break rule triggers, I pause the monthly buy while I review. The share price and the multiple are not on this list. A cheaper WPM on an intact thesis is an entry, not an exit.
 
 ## The close
 
-I'm not holding WPM because I think gold goes up tomorrow. I'm holding a business that grows while I wait, priced as if the metal it earns on is about to roll back and stay there. If the floor I've written about for six months holds, that's the mispricing. If it doesn't, I was wrong about gold, and the ticker was never the point.
+I'm not holding WPM because I think gold goes up tomorrow. I'm holding a business that grows while I wait, still priced below what its own analysts think it's worth. It has started to come around, from $130 toward $140, and the gap up to the Street is the part I'm here for. If the floor I've written about for six months holds, that gap closes. If it doesn't, I was wrong about gold, and the ticker was never the point.
 
 If you don't hold the floor thesis, you shouldn't own this. You should own nothing here. If you do, I think this is the exact shape of the trade, and I'd rather own the volatile version and let the washouts set my entries.
 
@@ -110,4 +123,4 @@ One question back to you: if you own a gold vehicle, is it the metal, a miner, o
 
 _Disclosure. I hold a position in Wheaton Precious Metals and add to it on a fixed monthly schedule. This is for information, not investment advice. It does not guarantee a profit, and a streamer can fall harder than the metal it tracks._
 
-_Sources. Prices (WPM, gold, silver) to early December 2026. Company figures, portfolio, margins, counterparties, growth pipeline and net-cash timing: WPM Q3-2026 results and MD&A (November 5, 2026), Analyst/Investor Day (September 16, 2026), 2026/27 Guidebook. Miner all-in sustaining costs: WGC / Metals Focus, Gold Miners Q2 2026. Central-bank demand: WGC Gold Demand Trends Q3 2026 and "Where floor art thou?" (November 5, 2026). Consensus estimates: LSEG. Scenario decks, the discount-rate judgment and the valuation are my own._
+_Sources. Prices (WPM, gold, silver) to early December 2026. Company figures, portfolio, margins, counterparties, growth pipeline and net-cash timing: WPM Q3-2026 results and MD&A (November 5, 2026), Analyst/Investor Day (September 16, 2026), 2026/27 Guidebook. Miner all-in sustaining costs: WGC / Metals Focus, Gold Miners Q2 2026. Central-bank demand: WGC Gold Demand Trends Q3 2026 and "Where floor art thou?" (November 5, 2026). Consensus estimates and Newmont figures: LSEG and company filings. Scenario decks, the discount-rate judgment and the valuation are my own._
