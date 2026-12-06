@@ -49,17 +49,17 @@ Here's the part that matters when gold falls. A miner's costs grind higher almos
 
 WPM carries none of it. Its cost is contractual and low, blended near $600 an ounce: older streams like Salobo pay a fixed price around $400 that rises 1% a year, newer ones like Antamina pay about 20% of spot, a less generous rate that comes with doing deals while gold is high. Either way the cost never climbs with the industry's cost inflation the way a miner's does. The market knows the difference, which is why it pays streamers roughly three times the earnings multiple it pays big producers. Barrick trades near 9 times earnings, WPM near 31.
 
-Put the two side by side at today's prices and the gap is the argument. Last quarter Newmont, the biggest gold miner, realized about $4,291 an ounce at a cash cost near $1,360 and an all-in cost closer to $1,800. WPM's cost was about $600. Now walk the gold price down, holding each cost flat:
+Put the two side by side at today's prices and the gap is the argument. Last quarter Newmont, the biggest gold miner, realized about $4,291 an ounce at a cash cost near $1,360, and an all-in cost closer to $1,800 once you include the sustaining capital a mine needs just to keep producing. WPM's cost was about $600, and with no mines it has almost no sustaining capital, so its cash margin and its all-in margin are basically the same number. Now walk the gold price down, holding each cost flat:
 
-| Gold | WPM margin | Newmont all-in margin |
-|---|---|---|
-| $4,300 | 86% | ~58% |
-| $3,780 | 84% | ~52% |
-| $3,000 | 80% | ~40% |
-| $2,500 | 76% | ~28% |
-| $2,000 | 70% | ~10% |
+| Gold | WPM | Newmont cash | Newmont all-in |
+|---|---|---|---|
+| $4,300 | 86% | 68% | 58% |
+| $3,780 | 84% | 64% | 52% |
+| $3,000 | 80% | 55% | 40% |
+| $2,500 | 76% | 46% | 28% |
+| $2,000 | 70% | 32% | 10% |
 
-Both lose the same dollars an ounce as gold falls, but WPM starts with a far bigger cushion, so the miner runs out first. By $2,000 gold Newmont is near breakeven while the streamer still keeps 70%. That is the asymmetry I'm paying for.
+Even on its cash cost, before the capital it has to keep spending, Newmont keeps far less than WPM, and the all-in column is the fairer comparison. Both lose the same dollars an ounce as gold falls, but WPM starts with a far bigger cushion, so the miner runs out first. By $2,000 gold Newmont is near breakeven all-in while the streamer still keeps 70%, and holding WPM flat at $600 is conservative, since its percent-of-spot streams get cheaper as the metal falls. That is the asymmetry I'm paying for.
 
 So the ladder of ways to own my thesis looks like this. Physical gold or GLD gives me the floor and nothing else, no growth and no business. A gold miner actually gives me more raw leverage to the price in a clean rip, because it earns off a thinner margin, so each dollar of gold is a bigger percentage gain. The catch is that its costs climb into the bull, a single mine can break a quarter, and it has no funded growth, so I'd be adding a second bet on operations to get that extra torque. A streamer gives me the price leverage without operating the mine. Among streamers, Franco-Nevada is the defensive one, about 70% gold, lower beta, and it held up better than WPM through the worst of the drawdown. WPM is the one with torque: 100% metals, about half silver, more upside when gold runs and a deeper hole when it doesn't.
 
@@ -85,7 +85,7 @@ That is the valuation in two dials. The cash-flow forecast is already full, buil
 
 My own model sits below the Street on purpose, because I don't want to bake the full thesis into a base case. At a streaming discount rate near 6%, which I use instead of a full equity cost so the gold risk shows up in the scenarios rather than buried in the rate, gold held at today's spot is worth about $116, roughly 16% below the stock and the real downside if the thesis fails; gold normalizing to $4,500 is about $146; a sustained $3,400 is about $90; and the bull deck reaches the high $180s. None of those is the valuation of WPM, because there isn't one, and a different rate, multiple or method moves every figure. What I trust is the order: the market near $139, my conservative base around $146, the Street at $173 to $178. The stock has already climbed most of the way to my base, which was the cautious one, so I'm not trimming into it. The leg I'm positioned for is the gap to the Street, and closing it takes gold momentum actually returning, not just the floor holding.
 
-There's a version where this runs past a normal re-rate. The whole reason the multiple sits low is that the market treats high gold as temporary. If the fiscal-dominance thesis is right and gold's higher level holds instead of reverting, that assumption flips, and a durable high-gold streamer with funded growth and a price-insensitive central-bank bid underneath it can earn a multiple above its own history, not just back to it. I'm not banking on that, but it's the upside if I'm more right than my base case.
+There's a version where this runs past a normal re-rate. The whole reason the multiple sits low is that the market is unsure whether high gold holds. If the fiscal-dominance thesis is right and gold's higher level holds instead of reverting, that assumption flips, and a durable high-gold streamer with funded growth and a price-insensitive central-bank bid underneath it can earn a multiple above its own history, not just back to it. I'm not banking on that, but it's the upside if I'm more right than my base case.
 
 The honest risk runs the other way on the same dials. If the turn is late and gold stays washed out, the desks capitulate and cut their decks toward spot. Then the cash-flow forecast comes down, and WPM falls even if the multiple never moves. So this is a race as much as a bet: the macro has to turn before the Street marks the deck down. That is what I'm actually exposed to, far more than the daily price.
 
@@ -125,4 +125,4 @@ One question back to you: if you own a gold vehicle, is it the metal, a miner, o
 
 _Disclosure. I hold a position in Wheaton Precious Metals and add to it on a fixed monthly schedule. This is for information, not investment advice. It does not guarantee a profit, and a streamer can fall harder than the metal it tracks._
 
-_Sources. Prices (WPM, gold, silver) to early December 2026. Company figures, portfolio, margins, counterparties, growth pipeline and net-cash timing: WPM Q3-2026 results and MD&A (November 5, 2026), Analyst/Investor Day (September 16, 2026), 2026/27 Guidebook. Miner all-in sustaining costs: WGC / Metals Focus, Gold Miners Q2 2026. Central-bank demand: WGC Gold Demand Trends Q3 2026 and "Where floor art thou?" (November 5, 2026). Consensus estimates and Newmont figures: LSEG and company filings. Scenario decks, the discount-rate judgment and the valuation are my own._
+_Sources. Prices (WPM, gold, silver) to early December 2026. Company figures, portfolio, margins, counterparties, growth pipeline and net-cash timing: WPM Q3-2026 results and MD&A (November 5, 2026), Analyst/Investor Day (September 16, 2026), 2026/27 Guidebook. Stream pricing (Salobo's lesser of about $400 an ounce or spot with a 1% escalator, Antamina's 20% of spot), the 40-year stream life, and the 70%-plus repeat-counterparty figure are from WPM and BHP disclosures, SEC filings and that Investor Day. Miner all-in sustaining costs: WGC / Metals Focus, Gold Miners Q2 2026. Central-bank demand: WGC Gold Demand Trends Q3 2026 and "Where floor art thou?" (November 5, 2026). Consensus estimates and Newmont figures: LSEG and company filings. Scenario decks, the discount-rate judgment and the valuation are my own._
