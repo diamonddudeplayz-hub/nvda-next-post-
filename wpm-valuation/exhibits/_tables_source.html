@@ -1,0 +1,62 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  body{margin:0;background:#ffffff;font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;}
+  .wrap{padding:28px;display:inline-block;}
+  .card{width:780px;background:#fff;border:1px solid #e5e9f0;border-radius:10px;overflow:hidden;
+        box-shadow:0 1px 3px rgba(20,40,80,.08);}
+  .title{background:#21436b;color:#fff;padding:16px 22px;}
+  .title h2{margin:0;font-size:20px;font-weight:700;letter-spacing:.2px;}
+  .title p{margin:5px 0 0;font-size:13px;color:#c3d2e6;font-weight:400;}
+  table{width:100%;border-collapse:collapse;}
+  thead th{background:#2d4f78;color:#fff;font-size:13px;font-weight:700;text-align:right;
+           padding:11px 22px;}
+  thead th.l{text-align:left;}
+  tbody td{font-size:15px;color:#1b2536;padding:12px 22px;text-align:right;}
+  tbody td.l{text-align:left;font-weight:600;}
+  tbody tr:nth-child(odd){background:#eef2f8;}
+  tbody tr:nth-child(even){background:#ffffff;}
+  tr.sum td{background:#fbead9;color:#b45f16;font-weight:700;font-size:14px;}
+  .cap{width:780px;margin:9px 2px 0;font-size:12px;color:#7a8699;font-style:italic;line-height:1.4;}
+</style></head>
+<body>
+
+<div class="wrap" id="a">
+  <div class="card">
+    <div class="title"><h2>Same stock, cheaper gold</h2>
+      <p>WPM has sat near $130 all year while gold stepped down underneath it.</p></div>
+    <table>
+      <thead><tr><th class="l">Date (2026)</th><th>WPM</th><th>Gold</th></tr></thead>
+      <tbody>
+        <tr><td class="l">Mar 18</td><td>$128.75</td><td>$4,818</td></tr>
+        <tr><td class="l">May 28</td><td>$130.07</td><td>$4,492</td></tr>
+        <tr><td class="l">Aug 13</td><td>$131.86</td><td>$4,350</td></tr>
+        <tr><td class="l">Oct 14</td><td>$129.58</td><td>$4,105</td></tr>
+        <tr><td class="l">Nov 13</td><td>$131.45</td><td>$3,880</td></tr>
+        <tr><td class="l">Nov 27</td><td>$131.02</td><td>$3,651</td></tr>
+        <tr class="sum"><td class="l">Change</td><td>+2%</td><td>&minus;24%</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="cap">WPM close vs COMEX gold on selected 2026 dates. Gold fell 24% while WPM barely moved. Source: LSEG.</div>
+</div>
+
+<div class="wrap" id="b">
+  <div class="card">
+    <div class="title"><h2>A fixed cost against a rising one</h2>
+      <p>Cash margin as the gold price falls, holding each company&rsquo;s cost flat.</p></div>
+    <table>
+      <thead><tr><th class="l">Gold price</th><th>WPM</th><th>Newmont (cash)</th><th>Newmont (all-in)</th></tr></thead>
+      <tbody>
+        <tr><td class="l">$4,300</td><td>86%</td><td>68%</td><td>58%</td></tr>
+        <tr><td class="l">$3,780</td><td>84%</td><td>64%</td><td>52%</td></tr>
+        <tr><td class="l">$3,000</td><td>80%</td><td>55%</td><td>40%</td></tr>
+        <tr><td class="l">$2,500</td><td>76%</td><td>46%</td><td>28%</td></tr>
+        <tr><td class="l">$2,000</td><td>70%</td><td>32%</td><td>10%</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="cap">WPM cost ~$600/oz vs Newmont ~$1,360 cash and ~$1,800 all-in (Q3 2026 realized $4,291). Source: company filings, LSEG; author&rsquo;s calculations.</div>
+</div>
+
+</body></html>
