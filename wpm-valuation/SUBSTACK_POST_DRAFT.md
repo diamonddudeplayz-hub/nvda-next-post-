@@ -1,4 +1,4 @@
-# Gold Fell 13%. My Gold Position Rose 18%.
+# Gold Fell 12%. My Gold Position Rose 18%.
 
 _My gold thesis is a position in Wheaton Precious Metals rather than the metal itself. Why the streamer, why I want the drawdowns, and what would make me sell._
 
@@ -22,7 +22,7 @@ So when gold fell 37% from its January peak, I read it the way the World Gold Co
 
 ## What surprised me
 
-Gold is down about 13% this year. WPM is up about 18%. Silver, which is half of WPM's revenue, is down about 36%. A stock whose cash flows come from selling gold and silver rose while both metals fell hard.
+Gold is down about 12% this year. WPM is up about 18%. Silver, which is half of WPM's revenue, is down about 36%. A stock whose cash flows come from selling gold and silver rose while both metals fell hard.
 
 It gets stranger up close. WPM sat near $130 for most of the year while the metal stepped down underneath it.
 
