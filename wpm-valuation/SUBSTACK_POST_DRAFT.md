@@ -60,7 +60,7 @@ The first engine is cash flow, and it grows two ways. Because the cost is a low 
 
 The second engine is the multiple, and this is where I had to be honest with myself. WPM trades near 19x its next twelve months of cash flow, its NTM P/OCF. Last month's washout took it to about 15x, and the Street's $173 to $178 target sits around 24x. So from here the multiple can climb from 19x into the mid-20s, and well beyond that if gold runs, since that is where it has gone in past rips. That is upside, not a discount sitting in the price today.
 
-_[ EXHIBIT: P/OCF-vs-gold chart: "Gold tripled. The multiple barely moved." ]_
+_[ EXHIBIT: P/OCF-vs-gold chart: "Gold more than tripled. The multiple didn't follow." ]_
 
 The temptation is to call that climb a second guaranteed source of return. I don't think it's guaranteed, and the reason is specific to streamers. A multiple only expands like that if the cash flow is trusted, and the cash flow is high partly because gold is high. Whether that part stays is the gold thesis. So the re-rate is real upside, but it's optionality that needs gold momentum to return, not a cheapness already in the stock. The multiple follows gold's momentum more than its level, which is why it sank toward 15x at last month's low even though the business never changed.
 
