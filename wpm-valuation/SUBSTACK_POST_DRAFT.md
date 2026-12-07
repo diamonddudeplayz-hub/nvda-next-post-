@@ -24,16 +24,11 @@ So when gold fell 37% from its January peak, I read it the way the World Gold Co
 
 Gold is down about 12% this year. WPM is up about 18%. Silver, which is half of WPM's revenue, is down about 36%. A stock whose cash flows come from selling gold and silver rose while both metals fell hard.
 
-It gets stranger up close. WPM sat near $130 for most of the year while the metal stepped down underneath it.
+_[ EXHIBIT: decoupling chart — "Gold fell 12% this year. WPM rose 18%." ]_
 
-| Date | WPM | Gold |
-|---|---|---|
-| Mar 18 | $128.75 | $4,818 |
-| May 28 | $130.07 | $4,492 |
-| Aug 13 | $131.86 | $4,350 |
-| Oct 14 | $129.58 | $4,105 |
-| Nov 13 | $131.45 | $3,880 |
-| Nov 27 | $131.02 | $3,651 |
+It gets stranger up close. WPM kept returning to about $130 while the metal stepped down underneath it.
+
+_[ EXHIBIT: "Same stock, cheaper gold" table ]_
 
 Gold fell about 24% across those dates. WPM swung plenty in between, from the low $120s into the $150s, with a 52-week range of roughly $102 to $166, but it kept coming back to about $130 at gold prices that were nowhere near each other. The market is not marking WPM to spot, and working out what it is marking it to is most of the investment case. It has since risen to about $139 as gold bounced toward $3,780, which is roughly its usual torque to a gold up-move, not yet the re-rating the rest of this post is about.
 
@@ -51,13 +46,7 @@ WPM carries none of it. Its cost is contractual and low, blended near $600 an ou
 
 Put the two side by side at today's prices and the gap is the argument. Last quarter Newmont, the biggest gold miner, realized about $4,291 an ounce at a cash cost near $1,360, and an all-in cost closer to $1,800 once you include the sustaining capital a mine needs just to keep producing. WPM's cost was about $600, and with no mines it has no sustaining capital to add, so on a cash basis its margin is already all-in. Now walk the gold price down on that cash basis, holding each cost flat:
 
-| Gold | WPM | Newmont cash | Newmont all-in |
-|---|---|---|---|
-| $4,300 | 86% | 68% | 58% |
-| $3,780 | 84% | 64% | 52% |
-| $3,000 | 80% | 55% | 40% |
-| $2,500 | 76% | 46% | 28% |
-| $2,000 | 70% | 32% | 10% |
+_[ EXHIBIT: "A low cost against a rising one" table ]_
 
 Even on its cash cost, before the capital it keeps spending, Newmont keeps far less than WPM, and the all-in column is the fairer comparison. Both lose the same dollars an ounce as gold falls, but WPM's cushion is far bigger, so the miner runs out first: by $2,000 gold Newmont is near breakeven all-in while the streamer still keeps 70%. One caveat, since these are cash figures: both carry a big non-cash charge on top, WPM depleting the deposits it paid up front, Newmont depreciating its mines. On that reported GAAP basis WPM's gross margin is about 74% against Newmont's about 56%, so the gap holds either way. I lead with the cash because that's what funds the dividend and the growth. And holding WPM flat at $600 is conservative, since its percent-of-spot streams get cheaper as the metal falls. That is the asymmetry I'm paying for.
 
@@ -70,6 +59,8 @@ If I only wanted the floor, I'd own bullion. I want the floor plus growth plus t
 The first engine is cash flow, and it grows two ways. Because the cost is a low share of spot, the dollar margin widens as the metal rises, so cash flow climbs faster than the price. And volume is contracted to grow about 50%, from roughly 800,000 GEOs last year to 1.2 million by 2030, from nine assets management calls funded and permitted, six already in construction, Antamina alone about 18% of 2030 output. No new capital, no acquisitions, net cash by the end of 2027. That last part is what people miss when they call WPM a gold proxy. Even if gold only holds, a constant multiple on a cash-flow base that is 50% larger is a higher share price with no re-rating at all.
 
 The second engine is the multiple, and this is where I had to be honest with myself. WPM trades near 19x its next twelve months of cash flow, its NTM P/OCF. Last month's washout took it to about 15x, and the Street's $173 to $178 target sits around 24x. So from here the multiple can climb from 19x into the mid-20s, and well beyond that if gold runs, since that is where it has gone in past rips. That is upside, not a discount sitting in the price today.
+
+_[ EXHIBIT: P/OCF-vs-gold chart — "Gold tripled. The multiple barely moved." ]_
 
 The temptation is to call that climb a second guaranteed source of return. I don't think it's guaranteed, and the reason is specific to streamers. A multiple only expands like that if the cash flow is trusted, and the cash flow is high partly because gold is high. Whether that part stays is the gold thesis. So the re-rate is real upside, but it's optionality that needs gold momentum to return, not a cheapness already in the stock. The multiple follows gold's momentum more than its level, which is why it sank toward 15x at last month's low even though the business never changed.
 
