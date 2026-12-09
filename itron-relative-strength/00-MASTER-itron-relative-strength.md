@@ -77,6 +77,8 @@ This is the heart of your question. The rolling **6-month relative return (ITRI 
 - Itron is ahead only **~44% of the time**; the mean 6-month relative return is **slightly negative (−1pp)**. So "beats small caps" is the *exception*, not the base case.
 - **The signal in it:** the extremes mean-revert. The deepest *under*performance troughs (2010–11, 2021, and **April 2026 at −54pp**) have each been followed by sharp Itron recoveries. We just had that: relative performance bottomed in spring 2026, turned up, and **crossed zero in October 2026**. Current reading **+28pp and rising** — early-to-mid in a typical up-cycle, but no longer cheap/oversold on a relative basis.
 
+> **Important refinement — see [`09-rising-floor-regime-test.md`](09-rising-floor-regime-test.md).** This oscillator and its "fade the extreme" reading are calibrated on the 2008–2021 regime, when Itron's relative-strength mean was *declining*. That mean **inverted at mid-2022** (ITRI÷IJR trend went −9%/yr → +8%/yr; absolute price now makes higher lows $42→$57→$82). So the reversion now happens around a *rising* mean — the "past the oversold part" caution below should be held loosely, and the real add/trim signal is whether the *next* relative pullback makes a **higher low** (regime intact) or breaks the 2022–26 washout zone (regime in question).
+
 ### Annual scorecard — the lumpiness in one picture
 ![Annual bars](charts/05_annual_bars.png)
 
@@ -116,9 +118,9 @@ Daily-return correlations (since 2018):
 ## 5. So, net-net (for someone who owns ITRI)
 
 1. **Recently outperforming the market? Yes — but only since ~October 2026.** For most of the prior year it was lagging. The win is real but young and momentum-driven.
-2. **Beating small-caps?** Right now by a lot (6M +28pp), but historically that's a *minority* state that mean-reverts. We're past the oversold trough, so the easy part of the relative trade may be behind.
+2. **Beating small-caps?** Right now by a lot (6M +28pp). Historically that's a *minority* state that mean-reverts — **but** the mean it reverts around turned up at mid-2022 (14-yr relative downtrend → uptrend; higher absolute lows). So treat it as reversion around a *rising* floor, not a spike to fade (see `09-rising-floor-regime-test.md`). Still choppy — vol and drawdowns have not compressed, so the reversions remain violent.
 3. **Same story across the sector?** Only for the **AMI-meter trio (ITRI/BMI/Landis)** and only in this window. Badger is the long-run winner; Xylem and Landis march to their own drums. Treat it as a **sub-theme**, not a monolith.
-4. **It is not defensive.** High beta both directions; it fell *more* than small-caps on down days this year. The current "holds up when market falls" behavior is thematic strength, which can reverse fast.
+4. **It is not defensive — and for an accumulator that's fine.** High beta both directions; it fell *more* than small-caps on down days this year. If you're adding on dips (not looking for ballast), the volatility is the feature — and the dips have been bottoming at progressively higher prices ($42→$57→$82).
 5. **What to watch as the signal:** the 6-month ITRI−IJR oscillator (chart 4 / `data/rolling6m_itri_minus_ijr.csv`). History says fade it near **+40 to +60pp** extremes and get interested near deep-negative troughs. We're at +28 and rising.
 
 ---
