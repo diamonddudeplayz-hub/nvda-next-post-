@@ -1,0 +1,532 @@
+
+
+LSEG StreetEvents Event Transcript
+E D I T E D  V E R S I O N
+
+Q1 2026 Badger Meter Inc Earnings Call
+April 17, 2026 / 3:00PM UTC
+
+================================================================================
+Corporate Participants
+================================================================================
+
+ * Barbara Noverini
+   Badger Meter Inc - Sr. Director of Investor Relations
+ * Kenneth Bockhorst
+   Badger Meter Inc - Chairman of the Board, President, Chief Executive Officer
+ * Robert Wrocklage
+   Badger Meter Inc - Executive Vice President, North America Municipal Utility
+ * Daniel Weltzien
+   Badger Meter Inc - Chief Financial Officer, Vice President, Treasurer
+
+================================================================================
+Conference Call Participants
+================================================================================
+
+ * Operator
+   
+ * Nathan Jones
+   Stifel Nicolaus & Company Inc - Analyst
+ * Jeffrey Reive
+   RBC Capital Markets Inc - Equity Analyst
+ * Quinn Fredrickson
+   Baird - Analyst
+ * Andrew Krill
+   Deutsche Bank AG - Research Analyst
+ * Bobby Zolper
+   Raymond James - Analyst
+ * Jae Hyun (James) Ko
+   Jefferies - Analyst
+ * Michael Fairbanks
+   JPMorgan Chase & Co - Analyst
+ * William Grippin
+   Barclays Services Corp - Analyst
+ * Robert Scott Graham
+   Seaport Research Partners - Analyst
+
+================================================================================
+presentation
+--------------------------------------------------------------------------------
+Operator,     [1]
+--------------------------------------------------------------------------------
+Ladies and gentlemen, welcome to the Q1 2026 Badger Meter earnings conference call. (Operator Instructions). As a reminder, today's conference is being recorded. It is now my pleasure to turn the conference over to Barbara Noverini, Head of Investor Relations. Please go ahead, Ms. Noverini.
+--------------------------------------------------------------------------------
+Barbara Noverini, Badger Meter Inc - Sr. Director of Investor Relations    [2]
+--------------------------------------------------------------------------------
+Thank you, operator. Thank you for joining the Badger Meter first quarter 2026 earnings conference call. I'm here today with Ken Bockhorst, our Chairman, President and Chief Executive Officer; Bob Wrocklage, our Executive Vice President of North America Municipal Utility; and Dan Weltzien, our Chief Financial Officer.
+This morning, we made the earnings release acquisition announcement and related slide presentation available on our website at investors.badgermeter.com.
+As a reminder, any forward-looking statements made on this call are subject to various risks and uncertainties and the most important of which are outlined in our news release and SEC filings. On today's call, we may refer to certain non-GAAP financial metrics.
+Our earnings presentation provides a reconciliation between the most directly comparable GAAP measure and any non-GAAP financial measures discussed.
+With that, I'll turn the call over to Ken.
+--------------------------------------------------------------------------------
+Kenneth Bockhorst, Badger Meter Inc - Chairman of the Board, President, Chief Executive Officer    [3]
+--------------------------------------------------------------------------------
+Thanks, Barb, and good morning. Before getting into the specifics of the quarter, I'd like to start this morning by setting the stage for a more detailed discussion on our Q1 results and how we're thinking about our metering business more broadly.
+We operate in the market supported by strong long-term macro drivers, recurring replacement cycles and increasing adoption of advanced technologies ranging from our ultrasonic meters to industry-leading cellular AMI beyond the meter solutions and recurring and analytics.
+These durable factors, combined with solid execution, have driven consistent value creation over time. At the same time, it has always been true that our business can be uneven quarter-to-quarter and year-to-year.
+Over the 2023 to 2025 time period, robust revenue growth driven by multiyear cellular AMI share gains and overlapping project activity reduced the visibility of this inherent unevenness.
+In mid2025, we began to signal that the revenue contribution from certain historical AMI projects would decline as deployments concluded ahead of awarded but not yet started AMI projects.
+As a result of this project pacing and backlog normalization dynamic, we previously communicated that our 2026 revenues would be weighted toward the back half of the year.
+On Page 3 of our earnings slide deck, you can see the impact from project pacing in our first quarter 2026 revenue.
+In addition, short-cycle order rates for which visibility is always more limited, were weaker than we anticipated, resulting in approximately $15 million to $20 million of lower revenue versus our internal expectations.
+As a result of those combined headwinds first quarter sales were down 9% year-over-year to $202 million. While our expectations for a solid second half have not changed, the softer start up to the year prompts us to anticipate full year 2026 organic revenue to be on balance with 2025.
+Normally, I would turn the call over to Dan at this point to walk through the financial results in detail. However, in light of the below-expectation sales results, I'm going to turn it over to Bob to walk through greater detail on this multilayered customer dynamic.
+In short, Bob will explain our view that this first quarter outcome is timing related and does not reflect a structural change in either market demand, our broader competitive position or the long-term market drivers of our business.
+Bob will walk through a subset of anonymized details related to several awarded but not yet started AMI projects that are expected to begin deployment in the back half of 2026.
+This isn't the level of project detail we'd normally provide each quarter, but these awarded projects, along with others in the funnel helped to inform our outlook for the rest of 2026 and support our expected momentum into 2027.
+With that, I'll turn it over to Bob.
+--------------------------------------------------------------------------------
+Robert Wrocklage, Badger Meter Inc - Executive Vice President, North America Municipal Utility    [4]
+--------------------------------------------------------------------------------
+Thanks, Ken, and good morning, everyone. Please turn to Slide 4. To put the first quarter results into context, it's helpful to briefly revisit the 2023 to 2025 time period.
+During this multiyear time frame, we consistently described backlog as elevated in 2023 and 2024, with normalization progressing through 2025. That backdrop supported strong but moderating revenue growth.
+As shown on the slide, 4 sizable AMI projects that began deployment in 2023 were meaningful contributors during the same time period, collectively representing nearly 800,000 connections.
+These were not the only AMI projects ongoing or completed during this multiyear time frame, rather this selected cohort of projects represents the most significant project revenue contributors for illustrative purposes.
+Two of these projects, JEA and OUC were supply-only projects with our involvement limited to the shipment of our meters, endpoints and recurring BEACON SaaS revenue rather than full deployment execution.
+PCU and Galveston were turnkey projects for which the scope of work included Badger Meter products and SaaS plus installation labor and ancillary equipment such as meter boxes and lit.
+As previously noted, both project size and scope matter. Turnkey projects generate significantly greater revenue than equivalently sized supply-only projects. That relationship is illustrated in the stacked bar chart and is one of several drivers of revenue unevenness.
+These projects ramped in 2023 off a prior year consolidated revenue base of $566 million. They peaked in 2024 and declined through 2025 as the projects approached completion. Over the same period, our generalized order backlog moved from elevated to more normalized levels.
+Together, the size and scope of projects combined with backlog normalization supported strong results over this three-year period, while muting the impact of underlying short-cycle order variability, which was always present, just not visible in our results against this positive backdrop.
+Within these four AMI projects, you can see the revenue contribution is uneven with meaningful variability quarter-to-quarter based upon project and customer specifics that are not related to underlying demand competitive dynamics or long-term market drivers. We entered 2026 with these projects largely completed and a normalized backlog.
+Against this 2026 backdrop, short-cycle order rates where we have the least amount of visibility were weaker than expected and thus the below expectation revenue outcome.
+Now to the facts that have and will continue to inform our forward revenue outlook. Slide 5 highlights our forward look at awarded AMI projects that are expected to begin deployment in the back half of 2026.
+Importantly, this is not a top projects list but rather a snapshot that illustrates several important characteristics of our business, competitive positioning and technology leadership. Many of these awards have been known to us for some time, in some cases, years, with typical lags between initial award indication and deployment driven by a number of factors.
+These timing differences are common in our industry, and contribute to revenue unevenness and they also represent just one layer of the multi-stage opportunity funnel that informs our view of future growth. This list also reflects a wide range of funding sources, including capital budgets, rate cases, grants, with loans and other financing, underscoring broad funding availability and sources.
+Also illustrated here is additional information on competitive conversions, diverse deployment types and technology adoption across both municipal and investor-owned utilities. Most importantly, this project set represents between $2.6 million and $3.6 million connections over multiple years, meaningfully larger than the prior project cohort of 800,000 connections, that supported growth from 2023 to 2025.
+Turning to the PRASA project.
+We received the first significant purchase order for the project in the first quarter, and we expect the utilities installation partners to begin deployment activity around midyear. PRASA, together with the successful completion of the projects previously discussed on the call, and others not announced underscore our continued AMI success with customers of any size and complexity.
+In summary, while the first quarter results stand out relative to recent history, we view the first half of 2026 as a short pause, not a break in our trajectory.
+As we move into the next phase of growth, we expect continued expand of our AMI installed base and this, in turn, will emphasize Orion cellular AMI as the market standard for AMI, which creates opportunities for further meter share gain, recurring software revenue and broader adoption of our beyond the meter solutions.
+With that, I'll turn the call back over to Ken.
+--------------------------------------------------------------------------------
+Kenneth Bockhorst, Badger Meter Inc - Chairman of the Board, President, Chief Executive Officer    [5]
+--------------------------------------------------------------------------------
+Thanks, Bob. In addition to the project awards described by Bob, we continue to see constructive market and customer activity across our extended opportunity funnel including pending RFPs and early utility engagement with consultants, which remains healthy as utilities continue to prioritize modernization, efficiency and visibility across their water networks.
+These long-term secular drivers remain intact. Despite the soft start to the year, I'm encouraged by the consistency we've delivered in gross margin performance, overall, SEA discipline and cash flow which speaks to the strength of our team's execution around the world and the resilience of our business model.
+From a near-term cost perspective, we've implemented measured cost reduction actions including a 10% salary reduction for our executive officers for the next six months to maintain spending discipline and protect margin integrity as we navigate revenue pacing throughout the year.
+I'll come back at the end to talk about our outlook and the exciting announcement we made this morning around the acquisition of UD Live.
+But before I do that, I'll turn the call over to Dan to talk more about the numbers.
+--------------------------------------------------------------------------------
+Daniel Weltzien, Badger Meter Inc - Chief Financial Officer, Vice President, Treasurer    [6]
+--------------------------------------------------------------------------------
+Thanks, Ken. The contrast between the first quarter of 2026 and the first quarter of 2025 is clear. So let's get into those details. Turning to Slide 6. Total sales were $202 million, representing a 9% decline year-over-year.
+Utility water sales declined 10% year-over-year, reflecting the project pacing and weaker short cycle order rates referenced by both Ken and Bob Lower metering product revenue was partially offset by increased BEACON SaaS, smart cover, water quality and network monitoring product revenues.
+Collectively, beyond the meter product line growth was a bright spot in the quarter that should not be lost in the broader revenue headline.
+Sales for the flow instrumentation product line were down 4% year-over-year. Turning to profitability. Gross margin was 41.7%, down 120 basis points against a record gross margin in the first quarter of 2025, primarily reflecting product and project mix.
+Gross margins remained robust and near the top end of our normalized range, which reinforces the durability of our pricing discipline and structural mix benefits despite lower year over year values.
+Selling, engineering and administrative expenses were $49.2 million, increasing $3.1 million year-over-year, driven primarily by $1.2 million in transaction costs associated with the UD Live acquisition, higher personnel costs and an additional month of smart cover SCA costs, offset by reduced incentive compensation expense based upon the first quarter results. SCA as a percentage of sales increased by 360 basis points year-over-year, primarily due to the deleveraging effect of lower volumes in the quarter, which we expect will be temporary.
+As a result, operating earnings were approximately $35.2 million and operating margin was 17.4% compared to a record 22.2% in the prior year period.
+As awarded projects begin in the second half, we expect operating leverage to improve while maintaining our typical level of cost discipline. The effective income tax rate was 24.8% and compared to 24.4% last year. Diluted earnings per share were $0.93 compared to $1.30 in the prior year period.
+Primary working capital as a percentage of sales decreased from 20.9% at year-end to 20.0% as of March 31, 2026. We generated strong free cash flow in the quarter of about $30 million, in line with the first quarter of 2025.
+As is normal, our first quarter reflected typical seasonality with incentive compensation and retirement plan contributions paid out for the previous year. In the first quarter of 2026, we repurchased 256,000 shares for a total of $38 million and have $115 million left on our share repurchase authorization.
+With that, I'll turn it back over to Ken.
+--------------------------------------------------------------------------------
+Kenneth Bockhorst, Badger Meter Inc - Chairman of the Board, President, Chief Executive Officer    [7]
+--------------------------------------------------------------------------------
+Thanks, Dan. Before I give the outlook, I want to highlight the acquisition we announced this morning. Please turn to Slide 7.
+We signed a definitive agreement to acquire UD Live for $100 million funded with cash on hand plus contingent consideration. Duty Live, a UK-based provider of hardware-enabled software solutions for sewer line monitoring, complement Smart cover by extending our sewer monitoring capabilities across a broader range of use cases, network conditions and geographies.
+Much like Smart cover in the US, UD Live has built a leading position in the UK pairing low power, easy-to-install sensors with proprietary analytics software that delivers continuous real time insight into sewer network conditions.
+The value and differentiation of UD Live's sewer line monitoring technology is evidenced by a 90% tender success rate since inception and routinely high technology assessment scores from utilities and consultants.
+Please turn to Slide 8.
+The combination of Smart cover and UD live within our Blue Edge suite of solutions positions Badger Meter as a global leader in sewer line monitoring, offering customers options across hardware-enabled software platforms and communications configurations consistent with our Choice matters approach.
+For those familiar with our history, there's a clear parallel to our acquisitions of ATI and scan which together created a comprehensive water quality platform and extended our geographic reach. The strategic rationale for UD Live and Smart Cover is similar within the sewer line monitoring market.
+In the trailing 12-month period ended February 2026, UD Live generated approximately $22 million in revenue and delivered positive operating profit. The transaction will be accretive to EPS in year one, and we anticipate to close at the end of April.
+We believe our global channels can further accelerate UD Live's growth and enhance operating leverage over time. Now looking ahead, we continue to expect 2026 activity to be back-half weighted as awarded AMI projects advance into deployment. As you're aware, we typically don't provide formal guidance.
+However, we recognize that investors are navigating this project pacing dynamic for the first time in several years.
+With that in mind, we are offering additional transparency to our current view, informed by today's inputs of revenue pacing for the remainder of the year.
+As awarded projects enter deployment and short-cycle orders recover from first quarter levels, we expect sequential improvement in absolute quarterly revenue dollars as the year progresses, resulting in full year 2026 revenue, excluding the UD Live acquisition to be in line with 2025, more specifically.
+We expect second quarter 2026 organic revenue dollars to sequentially improve from the trough of Q1 and but expect them to be down year-over-year against the highest quarterly revenue figure in the company's history.
+In the near term, our focus remains on disciplined execution to manage near-term variability, while building momentum throughout the year.
+Importantly, our financial model is built to support our capital allocation priorities across uneven operating conditions, enabling continued investment in the business, returning cash to shareholders and value-enhancing M&A while maintaining a strong balance sheet.
+With that, operator, please open the line for questions.
+
+================================================================================
+q-and-a
+--------------------------------------------------------------------------------
+Operator,     [1]
+--------------------------------------------------------------------------------
+We will now begin the question-and-answer session. Please limit yourself to one question and one follow-up. (Operator Instructions) Nathan Jones, Stifel.
+--------------------------------------------------------------------------------
+Nathan Jones, Stifel Nicolaus & Company Inc - Analyst    [2]
+--------------------------------------------------------------------------------
+Good morning, everyone. Good morning, everyone.
+--------------------------------------------------------------------------------
+Kenneth Bockhorst, Badger Meter Inc - Chairman of the Board, President, Chief Executive Officer    [3]
+--------------------------------------------------------------------------------
+Hey, good morning.
+--------------------------------------------------------------------------------
+Nathan Jones, Stifel Nicolaus & Company Inc - Analyst    [4]
+--------------------------------------------------------------------------------
+I guess you said -- I'll start with the cycle orders first. You talked about maybe $15 million or $20 million less than expected on that, which is half of domestic consensus during the quarter. I have been around with Badger for long enough to remember the volatility in some of those. Is there any color you can give us on what the underlying reasons for that were.
+I mean, there was some pretty bad weather in the Northeast during the quarter. Is it weather related or something else? Any kind of color you can give us on that?
+--------------------------------------------------------------------------------
+Kenneth Bockhorst, Badger Meter Inc - Chairman of the Board, President, Chief Executive Officer    [5]
+--------------------------------------------------------------------------------
+Yeah, so I think the key to maybe remind the group some people newer to the story, maybe the unevenness that you have recognized because you've followed us for a long time, is not new as we talked about. And there's really not one underlying thing.
+It's selling to 50,000 utilities across the country through various different replacement cycles. The variability has always been there, and we've talked about this a few times, sometimes the variability is there in an equal amount to the high side.
+But when it's to the high side, it doesn't really affect people's view very much because that's all goodness. But in this particular case, I wouldn't limit it to one thing. It's just happened at this particular time and unfortunate timing, given what Bob had just talked about on where we are in the midst of this air pocket, but not really 1 thing and relatively normal.
+--------------------------------------------------------------------------------
+Robert Wrocklage, Badger Meter Inc - Executive Vice President, North America Municipal Utility    [6]
+--------------------------------------------------------------------------------
+I would just add to say, certainly, we're not chalking it up to geographic weather by any means and while it is generalized, if we look at where -- from our look at customer segmentation, where the weakness came from, it's definitely indicative more of timing aspects than certainly anything related to our positioning in the market or share or other things. So this is absolutely timing based.
+--------------------------------------------------------------------------------
+Nathan Jones, Stifel Nicolaus & Company Inc - Analyst    [7]
+--------------------------------------------------------------------------------
+I guess I'll ask one on Prasa. You talked about how you got the first PO for that, which is awesome and expecting the first installations to start midyear a more confident today that, that project will ramp up on time and ramp up in the second half?
+I guess investors are bit concerned that the Puerto Rican government not hasn't been exactly the most reliable in terms of getting things done, not for bad year, but just overall over the last few years. So just your level of confidence that, that really does ramp up in the back half of the year.
+--------------------------------------------------------------------------------
+Kenneth Bockhorst, Badger Meter Inc - Chairman of the Board, President, Chief Executive Officer    [8]
+--------------------------------------------------------------------------------
+Yeah. So Bob will probably have something to add here as well since he's managing that very closely. But the fact that we brought it up last month, I think it shows that we already had quite a bit of confidence in it. The fact that we have a PO, the fact that we know that installation partners are lined up. The confidence is higher today than it was before. So Bob put his hands up, so he agrees.
+--------------------------------------------------------------------------------
+Nathan Jones, Stifel Nicolaus & Company Inc - Analyst    [9]
+--------------------------------------------------------------------------------
+Okay, fair enough. I'll pass it on. Thank you very much.
+--------------------------------------------------------------------------------
+Kenneth Bockhorst, Badger Meter Inc - Chairman of the Board, President, Chief Executive Officer    [10]
+--------------------------------------------------------------------------------
+All right, thank you.
+--------------------------------------------------------------------------------
+Operator,     [11]
+--------------------------------------------------------------------------------
+Jeff Reive, RBC Capital Markets.
+--------------------------------------------------------------------------------
+Jeffrey Reive, RBC Capital Markets Inc - Equity Analyst    [12]
+--------------------------------------------------------------------------------
+Hey, good morning. Appreciate all the color thus far. For your updated guidance, what's the risk that some of the late to starts push into 2027? And like is this guidance appropriately conservative now?
+--------------------------------------------------------------------------------
+Kenneth Bockhorst, Badger Meter Inc - Chairman of the Board, President, Chief Executive Officer    [13]
+--------------------------------------------------------------------------------
+So I would say this additional transparency before I agreed its guidance because, again, given the variability, it's hard to guide from quarter-to-quarter or year-to-year. But as the year progresses and we get closer to each of these projects, getting into deployment mode.
+We see more activity on some of these that you can see on the list are turnkey. We're actively engaged with them on the upfront planning. For those that are supply only, in some cases, we have POs in some cases, they're still planning. So as we get closer and closer to that, our confidence level is better today than it was 90 days ago.
+--------------------------------------------------------------------------------
+Jeffrey Reive, RBC Capital Markets Inc - Equity Analyst    [14]
+--------------------------------------------------------------------------------
+Appreciate that. And then can you just remind us what specifically is in that short-cycle mix? Maybe what percent of sales? And is that muni budget driven? Is it macro-driven? Kind of what drives that?
+--------------------------------------------------------------------------------
+Kenneth Bockhorst, Badger Meter Inc - Chairman of the Board, President, Chief Executive Officer    [15]
+--------------------------------------------------------------------------------
+Yeah. So I think a lot of people, even though we talk about the short-term variability, we talk about why we don't necessarily size or talk much about backlog is because the majority of the business is short cycle.
+So distribution is very short cycle. Individual utilities that we sell directly to that are just doing the ordinary buying that aren't an in-flight AMI project they're oftentimes ordering and those tend to be short cycle and utilities order them when they want them.
+Everybody in the industry is at normal lead times. So we basically reverted back to normalized lead times for before normalized lead times and backlog for before the supply and COVID and the whole situation. And even when backlog was elevated, frankly, it isn't like it was elevated to something. It was -- went from a short visibility to slightly more visibility. It wasn't like we had a huge backlog that we were chunking through.
+--------------------------------------------------------------------------------
+Jeffrey Reive, RBC Capital Markets Inc - Equity Analyst    [16]
+--------------------------------------------------------------------------------
+Got it. I appreciate that. I'll pass it on.
+--------------------------------------------------------------------------------
+Operator,     [17]
+--------------------------------------------------------------------------------
+Quinn Fredrickson, Baird.
+--------------------------------------------------------------------------------
+Quinn Fredrickson, Baird - Analyst    [18]
+--------------------------------------------------------------------------------
+Hi, excuse me. Good morning. Thanks for taking my questions. I wanted to build on your commentary there about short-cycle order weakness being timing related. Does the flat organic outlook contemplate any recovery opportunity relative to that $15 million to $20 million? Or does it assume that, that short cycle weakness persists here?
+--------------------------------------------------------------------------------
+Kenneth Bockhorst, Badger Meter Inc - Chairman of the Board, President, Chief Executive Officer    [19]
+--------------------------------------------------------------------------------
+Well, so by definition that it is short cycle, we don't have a tremendous amount of -- it isn't like we've seen a few weeks of excess purchase orders coming through that would change our view.
+But our view is informed by talking to our distributors and hearing what they're saying in the field because they're out talking directly to people. It is informed by the direct sales relationships that we have with our direct sales force.
+We are not getting from the market in any way that people are constraining budgets for the normal replacement demand that comes with metering. It just -- it's just happens to be an air pocket at the same time that there's a project air pocket.
+--------------------------------------------------------------------------------
+Quinn Fredrickson, Baird - Analyst    [20]
+--------------------------------------------------------------------------------
+Sure. Okay.
+--------------------------------------------------------------------------------
+Robert Wrocklage, Badger Meter Inc - Executive Vice President, North America Municipal Utility    [21]
+--------------------------------------------------------------------------------
+Thank you. I think the thing I'll reinforce here is -- the variability that we're talking about specific to Q1 that is now more visible has always existed, inclusive of 2023 to 2025 time frame.
+It's just that it was less visible in the revenue outcomes because of the backlog condition combined with the projects in flight. And so I just want to make it clear that this variability is and has always existed. It's just happening to be more visible. In this particular first quarter of 2026.
+--------------------------------------------------------------------------------
+Quinn Fredrickson, Baird - Analyst    [22]
+--------------------------------------------------------------------------------
+Okay. And then on the flat organic outlook for the year. I just wanted to see if we could dial in 2Q versus the second half a little bit more. Ken, you mentioned 2Q would be down year-over-year? Should we assume kind of a similar decline to.
+--------------------------------------------------------------------------------
+Kenneth Bockhorst, Badger Meter Inc - Chairman of the Board, President, Chief Executive Officer    [23]
+--------------------------------------------------------------------------------
+Well, again, given the short cycle nature of the largest portion of the business, I'm not going to get into sizing it. I wanted to give you enough detail to make sure that everyone understands that we don't just snap back to growth. on a year-over-year quarter basis, especially against an all-time record quarter. So we're just trying to be realistic. I don't think I'm looking to size it to a number in between, but we absolutely expect sequential growth that is likely below last year.
+--------------------------------------------------------------------------------
+Quinn Fredrickson, Baird - Analyst    [24]
+--------------------------------------------------------------------------------
+All right. Thank you very much.
+--------------------------------------------------------------------------------
+Kenneth Bockhorst, Badger Meter Inc - Chairman of the Board, President, Chief Executive Officer    [25]
+--------------------------------------------------------------------------------
+Sure.
+--------------------------------------------------------------------------------
+Operator,     [26]
+--------------------------------------------------------------------------------
+Andrew Krill, Deutsche Bank.
+--------------------------------------------------------------------------------
+Andrew Krill, Deutsche Bank AG - Research Analyst    [27]
+--------------------------------------------------------------------------------
+Hi, thanks. Good morning, everyone. I want to ask on gross margins, they've held up well in the first quarter, considering anything you'd call out there? And then could you give us some help on how they should trend the rest of the year? Do you think still near the higher end of your 39% to 42% target range. Or could there be some sequential pressure as these projects ramp.
+--------------------------------------------------------------------------------
+Daniel Weltzien, Badger Meter Inc - Chief Financial Officer, Vice President, Treasurer    [28]
+--------------------------------------------------------------------------------
+Yeah. I think the important thing to point out here is a couple of things. Number one, the 39% to 42% range, we still have confidence in, and that's still where we anticipate operating for the rest of the year. In terms of the Q1 result, as we pointed out in the prepared remarks, some of the areas where we saw strength in the first quarter were in those around the meter technologies.
+Of course, our BEACON SaaS revenue continuing to chunk along in the recurring nature that it is and all of those things being above line average margin, which helped us to get to this blended rate in the first quarter.
+So certainly, as we progress throughout the year, again, our expectation is to continue to operate within that range.
+We've talked about previously when you think about things like turnkey projects, they may have different margin profiles than sales through distribution, for example. So all of those mix factors may exist. But again, just reiterating that range that we talked about historically is still within what we think is reasonable.
+--------------------------------------------------------------------------------
+Kenneth Bockhorst, Badger Meter Inc - Chairman of the Board, President, Chief Executive Officer    [29]
+--------------------------------------------------------------------------------
+Yeah, and just to add to that, when we think about it from an operating point of view, your question was, what do we see as these projects ramp? Well, first of all, our value-based pricing principles all remain intact. So we're extracting all the price that we deserve for providing this value that at a price that customers see the value to invest in. So whether it's a little lower on the front side on gross margin, it feels really good on the SEA leverage side and vice versa. So operating profit in any of these cases is something we're good with.
+--------------------------------------------------------------------------------
+Andrew Krill, Deutsche Bank AG - Research Analyst    [30]
+--------------------------------------------------------------------------------
+That's helpful. And then switching to Section 232 tariffs has been a big debate the past couple of weeks with some of the changes to how those are implemented.
+Just can you give us any color on how that impacts Badger Meter in particular, the Nogales facility I think if everything or most of what you are bringing back into the US used to be excluded under USMCA. Is that now a headwind you have to deal with? And maybe how are you going about doing that?
+--------------------------------------------------------------------------------
+Daniel Weltzien, Badger Meter Inc - Chief Financial Officer, Vice President, Treasurer    [31]
+--------------------------------------------------------------------------------
+Yeah, the team in Nogales and, frankly, here in the that's managing this for us continues to do a great job in terms of managing the supply chain to continue to optimize cost of our products, and that includes the tariff situation.
+The short answer is if we look at our tariff exposure over the last 12 months, it hasn't really changed, even in light of recent news as we sit here on April 17, always subject to change. But as we sit here today, I don't think about tariffs differently than I have over the last couple of quarters.
+--------------------------------------------------------------------------------
+Andrew Krill, Deutsche Bank AG - Research Analyst    [32]
+--------------------------------------------------------------------------------
+Thank you.
+--------------------------------------------------------------------------------
+Operator,     [33]
+--------------------------------------------------------------------------------
+Bobby Zolper, Raymond James.
+--------------------------------------------------------------------------------
+Bobby Zolper, Raymond James - Analyst    [34]
+--------------------------------------------------------------------------------
+Thanks for taking the question. I had come to the conclusion that your overall volumes of meters might be in the neighbourhood of 20% elevated versus pre-COVID. What are your thoughts on that statement?
+--------------------------------------------------------------------------------
+Kenneth Bockhorst, Badger Meter Inc - Chairman of the Board, President, Chief Executive Officer    [35]
+--------------------------------------------------------------------------------
+I don't have a lot of thoughts on your statement on that, and I don't mean that to be a snarky response. It's just that our revenue is so different. And not that we want to go into this much detail, but when you look at what Bob just talked about on projects between being between turnkey or supply only or the other dynamics that roll through or the new products that we've added beyond the meter. I don't know how you draw that conclusion. We have gained meter share over the past few years. So that is that I'll agree to. But in terms of specific sizing, I don't think I'll get into that.
+--------------------------------------------------------------------------------
+Bobby Zolper, Raymond James - Analyst    [36]
+--------------------------------------------------------------------------------
+Okay, fair enough. Appreciate it. And then, sorry, just one clarifying question on the 232 tariffs. Does that get applied to the full value of either the meter or the cellular device when they go in and out of Mexico? So.
+--------------------------------------------------------------------------------
+Daniel Weltzien, Badger Meter Inc - Chief Financial Officer, Vice President, Treasurer    [37]
+--------------------------------------------------------------------------------
+We don't -- we certainly don't talk about tariffs on individual product line item levels. Any exposures that we do have are on the component side of our business as we're procuring materials generally.
+--------------------------------------------------------------------------------
+Bobby Zolper, Raymond James - Analyst    [38]
+--------------------------------------------------------------------------------
+I appreciate it. Thank you.
+--------------------------------------------------------------------------------
+Daniel Weltzien, Badger Meter Inc - Chief Financial Officer, Vice President, Treasurer    [39]
+--------------------------------------------------------------------------------
+And Bobby, just to point out, that's because of USMCA and our position within USMCA.
+--------------------------------------------------------------------------------
+Bobby Zolper, Raymond James - Analyst    [40]
+--------------------------------------------------------------------------------
+Okay, so I'm assuming like because you're getting your copper, like your brass bodies in Milwaukee, those aren't getting care of themselves. It would just be the electrical equipment that's going into the meter and the cellular devices.
+--------------------------------------------------------------------------------
+Daniel Weltzien, Badger Meter Inc - Chief Financial Officer, Vice President, Treasurer    [41]
+--------------------------------------------------------------------------------
+Yeah, I'll remind you, the majority of the copper that we used is recycled brass, which is primarily in the US because you're not going to ship that around the world typically.
+So yes, that's not where we have exposure, it's on things like electronics and other things that may be sourced elsewhere in the world. But again, as we're shipping products in and out of Mexico, USMCA provides us protections there from a tariff perspective. All right.
+--------------------------------------------------------------------------------
+Bobby Zolper, Raymond James - Analyst    [42]
+--------------------------------------------------------------------------------
+Thank you very much. I appreciate it.
+--------------------------------------------------------------------------------
+Operator,     [43]
+--------------------------------------------------------------------------------
+James Ko, Jefferies Financial Group.
+--------------------------------------------------------------------------------
+Jae Hyun (James) Ko, Jefferies - Analyst    [44]
+--------------------------------------------------------------------------------
+Good morning. Thanks for taking questions here. I just wanted to kind of ask a question on the, what's it, the awarded project that you guys put on the slide. So it seems like seven out of nine awarded projects involve kind of full or partial competitive middle conversions.
+So that's pretty impressive. So what do you think is driving that like success given the strong kind of incumbent bias in the industry? And have you experienced any meaningful losses of your incumbent positions to competitors? Like, yeah, just wanted to ask that.
+--------------------------------------------------------------------------------
+Kenneth Bockhorst, Badger Meter Inc - Chairman of the Board, President, Chief Executive Officer    [45]
+--------------------------------------------------------------------------------
+Yeah. So thanks, James, for the question. Yes. So One of the dynamics that we've explained over the past several years is that our portfolio, the resiliency of the cellular AMI, the leadership position that we've taken in software. We've been saying now for a few years that we have been converting market share.
+When you look at some of the projects that we highlighted today, two of them are Generation one fixed network combo utilities that used to be someone else's meter and someone else's radio and during generation the utilities, the water utilities decided that they no longer wanted to be on a fixed network.
+They went out to RFP, and we won that. And then after winning the AMI RFP because it wasn't a full product RFP, then we also converted the meters afterward.
+We have two other products on here that were one where we were the meter incumbent but someone else's AMR radio was on it. And because of our relationship, our cellular technology leadership, we were able to convert someone from a competitive AMR drive by to our ORION Cellular with BEACON SaaS revenue.
+We have others where we converted both meters and radios. But for the most part, it's been because we've already been 121-year great leader in the industry for meters. Now we're also the leader in the industry for AMI and we're pulling in both ways.
+--------------------------------------------------------------------------------
+Jae Hyun (James) Ko, Jefferies - Analyst    [46]
+--------------------------------------------------------------------------------
+Got it. Great. Yes. That's very helpful. And I guess I wanted to ask one more clarification question on short cycle orders here. So it seems like there's no particular reason that kind of caused the slowdown. It's more kind of just inherent variability here.
+So if this like inherent variability kind of continues in a negative way like throughout the year, like does that like post downside risk to the guidance? Or does the guidance just kind of assume what is it, improvement? Or yes, I just wanted to kind of understand the dynamic a little bit better for the remainder of the year.
+--------------------------------------------------------------------------------
+Kenneth Bockhorst, Badger Meter Inc - Chairman of the Board, President, Chief Executive Officer    [47]
+--------------------------------------------------------------------------------
+Yeah, so the first thing that's important to remember in the metering industry. Is that nothing gets cancelled. So things only move right because eventually you have to replace your meter if you want to improve non-revenue water or conservation and frankly, 80% of the market has a radio attached to it.
+And once the radio goes dark, you can't read the meter at all, and you'd have to go out and do it manually. So the dynamics of the business are it only moves right. So we have this timing issue here. We do expect some recovery. We don't expect it to stay on the weaker side of uneven.
+But to that degree, it's still where we have the least amount of visibility, but we do expect some upside compared to the current quarter.
+--------------------------------------------------------------------------------
+Jae Hyun (James) Ko, Jefferies - Analyst    [48]
+--------------------------------------------------------------------------------
+Got it.
+--------------------------------------------------------------------------------
+Kenneth Bockhorst, Badger Meter Inc - Chairman of the Board, President, Chief Executive Officer    [49]
+--------------------------------------------------------------------------------
+Thank you. It looks like Bob wants to.
+--------------------------------------------------------------------------------
+Robert Wrocklage, Badger Meter Inc - Executive Vice President, North America Municipal Utility    [50]
+--------------------------------------------------------------------------------
+I'm just going to say, just at the risk of being overly pedantic, just realize what we're saying for the whole year is flat-ish.
+Okay, so don't hear flat-ish as flat, hear flat-ish. So in there, there's some variability, right, but not a wide degree of variability, but just. To your points on what are you expecting and how does the short cycle play out in future quarters, we're giving you the direction, but know that there's some variability to count it in that descriptor.
+--------------------------------------------------------------------------------
+Operator,     [51]
+--------------------------------------------------------------------------------
+Michael Fairbanks, JP Morgan.
+--------------------------------------------------------------------------------
+Michael Fairbanks, JPMorgan Chase & Co - Analyst    [52]
+--------------------------------------------------------------------------------
+Hey, thanks for taking our questions. As we look at this new project level disclosure, how should we think about the 800,000 connections over the last three years kind of relative to overall volumes? And then same question as we look ahead to the 2.6% to 3.6%, just overall in terms of expectations.
+--------------------------------------------------------------------------------
+Kenneth Bockhorst, Badger Meter Inc - Chairman of the Board, President, Chief Executive Officer    [53]
+--------------------------------------------------------------------------------
+Yes. So projects, again, with the variability between turnkey revenue driving much higher than supply only and some of the other pieces. So we're not going to size the revenue of what they were, but certainly from what you can see, they were largely impactful.
+As you compare that, I would just tell you that $2.6 million, obviously, simple math is 3times the size of 800,000. Now don't go take a ruler and draw 300% up, but we do expect the next three to five years of these projects to be more than the last three years of those projects.
+--------------------------------------------------------------------------------
+Daniel Weltzien, Badger Meter Inc - Chief Financial Officer, Vice President, Treasurer    [54]
+--------------------------------------------------------------------------------
+I think the other thing I'll point out is, again, we've provided this additional level of detail this quarter given what the result was. And we felt like it was important for analysts and investors to understand what's informing our view toward the forward look of the high single-digit outlook that we've continued to talk about consistently across the business.
+And it's having had this visibility over the last number of years, frankly, as we saw these projects moving throughout that multiyear funnel that we talk about, and that's what's informed our view.
+--------------------------------------------------------------------------------
+Michael Fairbanks, JPMorgan Chase & Co - Analyst    [55]
+--------------------------------------------------------------------------------
+Great. Thanks. I'll leave it there.
+--------------------------------------------------------------------------------
+Operator,     [56]
+--------------------------------------------------------------------------------
+William Grippin, Barclays.
+--------------------------------------------------------------------------------
+William Grippin, Barclays Services Corp - Analyst    [57]
+--------------------------------------------------------------------------------
+Good morning. I appreciate the time here. And congrats on the UD Live acquisition. Just wanted to maybe focus in on that and your thoughts and strategy in the connected tower line market. I guess, first, do you have a view on sort of how penetrated that market is today? And could you elaborate a little bit on maybe what are some of the driving forces underpinning adoption of those products? And how do you think utilities are thinking about the value proposition or typical paybacks.
+--------------------------------------------------------------------------------
+Kenneth Bockhorst, Badger Meter Inc - Chairman of the Board, President, Chief Executive Officer    [58]
+--------------------------------------------------------------------------------
+Yeah. So what we really enjoyed about Smart cover, which we acquired just slightly more than a year ago, is that it's the leader in the US market, which is a fantastic smart water market, as you know, adoption is very early, but the problems are very real. So by adoption being early meeting it's less than 0.5% of the manhole covers in the US have monitoring on it.
+The payback is really quite simple. And if you've experienced any of the rain falls in the Midwest this week combined sewer overflows is a significant and real problem that nobody wants. Influent infiltration is something that's a real problem.
+Cleaning sewer optimization, the ability to save a lot of money. There's almost an immediate payback on cleaning optimization by having that in place. So the dynamics are extremely real, and every utility understands the value of implementing this technology. In the UK, it's also very early in adoption. Bob and I like using baseball analogies, but being early in the early innings doesn't play in the UK.
+So let's just say they're very, very early in adoption as well. These two markets though, in particular, are the absolute markets that we want to be in because they're already the largest, albeit early and fastest growing at the same time.
+Within both markets and in particular, in the UK regulation is really driving this. So it's not even just that a utility who already knows they should do it needs it. They're being mandated to do it and then if you look inside the UK.
+AMP spending cycle, there is massive amounts of investment allocated, Actually demanded, to be spent in this area. So acquiring the two premier brands in the two already largest fastest growing regulated markets with an absolute understanding of why they should have it feels really good to us.
+--------------------------------------------------------------------------------
+William Grippin, Barclays Services Corp - Analyst    [59]
+--------------------------------------------------------------------------------
+Thanks for that and just another one here on the -- I appreciate some of the incremental disclosure you've provided around some of the project wins I'm just curious, once the project actually starts to ship, how predictable typically is the timing around that in terms of shipping the rest of those units in the deployment. Does it follow a fairly typical deployment timeline?
+--------------------------------------------------------------------------------
+Kenneth Bockhorst, Badger Meter Inc - Chairman of the Board, President, Chief Executive Officer    [60]
+--------------------------------------------------------------------------------
+Yeah. So I'd refer you back to, I think, it's Slide 4, where you can see even on these four projects, even within the four projects, there's variability throughout those three years. So Oftentimes, it will come down to what available labor that they have? Or do they have some other issue that maybe they find a priority for a few weeks. So while it's generally over a three-year or four-year period, going to be pretty predictable over a three-month period, it's really not.
+--------------------------------------------------------------------------------
+Daniel Weltzien, Badger Meter Inc - Chief Financial Officer, Vice President, Treasurer    [61]
+--------------------------------------------------------------------------------
+That's an important reason why in Prasa, for example, we point out it's to hurricanes. And as a hurricane might come by, that might impact a quarter or two of shipments that we've had. So you can't just draw a straight line on that project, in particular, but it applies across the board.
+--------------------------------------------------------------------------------
+William Grippin, Barclays Services Corp - Analyst    [62]
+--------------------------------------------------------------------------------
+Understood. Appreciate the color. That's all for me.
+--------------------------------------------------------------------------------
+Operator,     [63]
+--------------------------------------------------------------------------------
+Scott Graham, Seaport.
+--------------------------------------------------------------------------------
+Robert Scott Graham, Seaport Research Partners - Analyst    [64]
+--------------------------------------------------------------------------------
+Hey, good morning. Thanks for taking a question and thanks for all the additional detail. I have one and then a follow-up.
+So the incremental margin for the year, I guess we can see what the decremental was, of course, for the first quarter. I would assume something similar in the second quarter. But does the second half with implied top-line growth kind of get us back to that 25%, 30% level that we've seen from you guys for incremental margin, or does Prasa hurt that?
+--------------------------------------------------------------------------------
+Daniel Weltzien, Badger Meter Inc - Chief Financial Officer, Vice President, Treasurer    [65]
+--------------------------------------------------------------------------------
+Yeah. As we've talked about, and we've described -- let me answer the second part of your question first on Prasa. We've described because this is one of the -- it's the largest project we've ever done and a competitively bid very attractive opportunity. The gross margins on that, of course, are not quite at the line average level as other projects that we've been awarded.
+However, the SEA leverage on a project like that is still very interesting to us and gets us back to an OP leverage that's in line with the rest of the business.
+And I would say, generally, as we think about the business and getting back to this flattish top line result, we don't have any different view in terms of the gross margins, like I talked about and we're managing our SCA such that it should be flattish to where we were a year ago as well, which results in incremental that kind of look the way that it does this year.
+So that's more information than we've given historically. We don't give guidance, but I just wanted to sort of connect some of those dots that we've tried to paint throughout the script.
+--------------------------------------------------------------------------------
+Robert Scott Graham, Seaport Research Partners - Analyst    [66]
+--------------------------------------------------------------------------------
+It is indeed. When you say SEA flats, you mean in dollars?
+--------------------------------------------------------------------------------
+Daniel Weltzien, Badger Meter Inc - Chief Financial Officer, Vice President, Treasurer    [67]
+--------------------------------------------------------------------------------
+If you look over the last number of quarters, our SEA dollars have been relatively flat, and that expectation isn't different moving forward.
+--------------------------------------------------------------------------------
+Kenneth Bockhorst, Badger Meter Inc - Chairman of the Board, President, Chief Executive Officer    [68]
+--------------------------------------------------------------------------------
+Well, and keeping in mind, we're closing the UD Live acquisition in April, so there's more SEA work to be done there. So if you're talking, if you're asking on organic basis, that answer was more for that.
+--------------------------------------------------------------------------------
+Robert Scott Graham, Seaport Research Partners - Analyst    [69]
+--------------------------------------------------------------------------------
+Got it. Thank you and then my quick follow-up is, so you've talked about ad nauseam about high single is the way to look at you guys' long-term with 2026 rolling out the way it does in your indicating that you're going to exit the year with really a lot more momentum fourth quarter this year versus fourth quarter last year.
+Can we get back to that high single next year or perhaps higher?
+--------------------------------------------------------------------------------
+Kenneth Bockhorst, Badger Meter Inc - Chairman of the Board, President, Chief Executive Officer    [70]
+--------------------------------------------------------------------------------
+Well, so I will talk to you about sentiment and things that we think we know. We're stopping short of telling you a number. But I think as we progress through the year, as these projects head into deployment, and again, while they may be uneven, they will be en route. So we certainly will feel better coming into '27 than we did coming into '26.
+But our views on the long-term health of the market. Do remain unchanged, Scott. So, I'm not going to give you a number for '27, but I do expect us to be back into a momentum period coming out of this.
+--------------------------------------------------------------------------------
+Robert Scott Graham, Seaport Research Partners - Analyst    [71]
+--------------------------------------------------------------------------------
+Appreciate that. Thank you.
+--------------------------------------------------------------------------------
+Kenneth Bockhorst, Badger Meter Inc - Chairman of the Board, President, Chief Executive Officer    [72]
+--------------------------------------------------------------------------------
+Sure thing.
+--------------------------------------------------------------------------------
+Operator,     [73]
+--------------------------------------------------------------------------------
+(Operator Instructions) There are no further questions at this time. We have reached the end of the Q&A session. I will now turn the call back to Barbara for closing remarks.
+Correction, apologies. We have one more question from Bobby Zolper with Raymond James. Your line is open. Please go ahead.
+--------------------------------------------------------------------------------
+Bobby Zolper, Raymond James - Analyst    [74]
+--------------------------------------------------------------------------------
+Yeah, thanks for letting me jump back in. I just had a question on price and maybe related also price cost. In tracking some of the larger like competitively bid projects, specifically like Charlotte, Glendale, it seems like some of that pricing is below maybe what it was in 2022 and 2023.
+How does that look, I guess, throughout your business? Can I extrapolate that trend to the rest of the business?
+--------------------------------------------------------------------------------
+Kenneth Bockhorst, Badger Meter Inc - Chairman of the Board, President, Chief Executive Officer    [75]
+--------------------------------------------------------------------------------
+Well, first of all, Bobby, we're not going to comment on price project to project because there's so many different variables. And due to respecting our customers, we won't talk about price from project to project either.
+--------------------------------------------------------------------------------
+Bobby Zolper, Raymond James - Analyst    [76]
+--------------------------------------------------------------------------------
+All right. Thank you. I appreciate it.
+--------------------------------------------------------------------------------
+Kenneth Bockhorst, Badger Meter Inc - Chairman of the Board, President, Chief Executive Officer    [77]
+--------------------------------------------------------------------------------
+You're welcome.
+--------------------------------------------------------------------------------
+Operator,     [78]
+--------------------------------------------------------------------------------
+There are no further questions at this time. We have reached the end of the Q&A session. So now I will turn the call back to Barbara for closing remarks.
+--------------------------------------------------------------------------------
+Barbara Noverini, Badger Meter Inc - Sr. Director of Investor Relations    [79]
+--------------------------------------------------------------------------------
+Thank you, operator. As a reminder, Badger Meter's Inaugural Investor Day will take place on May 21 in New York City. Virtual participants may access the event through a live webcast accessible on the Badger Meter Investor Relations website.
+During the event, we will provide greater color and tangible examples of the evolution of our Blue Edge portfolio, along with a discussion of the key drivers, enabling growth of our comprehensive suite of smart water management solutions.
+In addition, Badger Meter's Second quarter 2026 earnings release is tentatively scheduled for July 22, 2026. Thanks for your interest in Badger Meter, and have a great day
+--------------------------------------------------------------------------------
+Operator,     [80]
+--------------------------------------------------------------------------------
+This concludes today's call. Thank you for attending, and you may now disconnect.
+
+
+
+
+
+
+--------------------------------------------------------------------------------
+Definitions
+--------------------------------------------------------------------------------
+Preliminary Transcript: "Preliminary Transcript" indicates that the 
+Transcript has been published in near real-time by an experienced 
+professional transcriber.  While the Preliminary Transcript is highly 
+accurate, it has not been edited to ensure the entire transcription 
+represents a verbatim report of the call.
+
+EDITED TRANSCRIPT: "Edited Transcript" indicates that a team of professional 
+editors have listened to the event a second time to confirm that the 
+content of the call has been transcribed accurately and in full.
+
+--------------------------------------------------------------------------------
+Disclaimer
+--------------------------------------------------------------------------------
+THE LONDON STOCK EXCHANGE GROUP AND ITS AFFILIATES (COLLECTIVELY, "LSEG") RESERVES THE RIGHT TO MAKE CHANGES TO DOCUMENTS, CONTENT, OR OTHER INFORMATION ON THIS WEB SITE WITHOUT OBLIGATION TO NOTIFY ANY PERSON OF SUCH CHANGES. NO CONTENT MAY BE MODIFIED, REVERSE ENGINEERED, REPRODUCED, OR DISTRIBUTED IN ANY FORM BY ANY MEANS, OR STORED IN A DATABASE OR RETRIEVAL SYSTEM, WITHOUT THE PRIOR WRITTEN PERMISSION OF LSEG. THE CONTENT SHALL NOT BE USED FOR ANY UNLAWFUL OR UNAUTHORIZED PURPOSES. LSEG DOES NOT GUARANTEE THE ACCURACY, COMPLETENESS, TIMELINESS, OR AVAILABILITY OF THE CONTENT. LSEG IS NOT RESPONSIBLE FOR ANY ERRORS OR OMISSIONS, REGARDLESS OF THE CAUSE, FOR THE RESULTS OBTAINED FROM THE USE OF THE CONTENT. IN NO EVENT SHALL LSEG BE LIABLE TO ANY PARTY FOR ANY DIRECT, INDIRECT, INCIDENTAL, EXEMPLARY, COMPENSATORY, PUNITIVE, SPECIAL, OR CONSEQUENTIAL DAMAGES, COSTS, EXPENSES, LEGAL FEES, OR LOSSES (INCLUDING, WITHOUT LIMITATION, LOST INCOME OR LOST PROFITS AND OPPORTUNITY COSTS OR LOSSES CAUSED BY NEGLIGENCE) IN CONNECTION WITH ANY USE OF THE CONTENT EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+--------------------------------------------------------------------------------
+Copyright 2026 LSEG. All Rights Reserved.
+--------------------------------------------------------------------------------
