@@ -1,6 +1,6 @@
-# 2027 Is Committed. 2028 Is the Question.
+# 2027 Is Already Paid For. Nobody Has Signed for 2028.
 
-*AI capex is the swing factor in US growth and 2027 is largely committed, so the question is 2028, when the returns are due. The capex line is the trigger, the equity wealth effect the real exposure. I hold cash, gold, and Google.*
+*AI capex is the swing factor in US growth and 2027 is already contracted, so the question is 2028, the first year that is still a decision. The capex line is the trigger, the equity wealth effect the real exposure. I hold cash, gold, and Google.*
 
 I sold the majority of my NVIDIA position at about $200 this quarter. In October I wrote that it was a hold on one condition, that the labs keep paying for the compute, and that the place to watch was the credit tape rather than the rent on a used GPU. That is the thing that cracked. I sold, and the stock traded down to about $125 before it bounced. I still think the October read was right. What I underrated was how quickly the market would re-ask the question, and what re-asking it does to a multiple when the current business underneath still looks fine and the future is more under scrutiny.
 
@@ -76,7 +76,7 @@ What the target is sensitive to is not the level of growth but the rate of chang
 
 ![AI revenue at end-2028 under three growth rates](macro-2028/exhibits/chart2_breakeven.png)
 
-*$200 billion of annualized AI revenue compounded from Q2 2026 at three quarterly growth rates, against the $1.5 to $2 trillion the build requires by the end of 2028. A steady 22% lands at $1.46 trillion, just short of the low end, which takes 22.3%. OpenAI and Anthropic together grew 8.3% in the month to end-October, a pace near 27% a quarter if it holds. Source: Apollo (Torsten Slok) for the base and the requirement; the compounding is my calculation.*
+*$200 billion of annualized AI revenue compounded from Q2 2026 at four quarterly growth rates, against the $1.5 to $2 trillion the build requires by the end of 2028. A steady 22% lands at $1.46 trillion, just short of the low end. The green line applies the labs' latest monthly pace to the whole layer, which is a scenario rather than a forecast. Source: Apollo (Torsten Slok) for the base and the requirement; OpenAI and Anthropic run-rates via reporting; the compounding is my calculation.*
 
 A steady 22% lands at $1.46 trillion, just under the low end, and each point of quarterly growth between 15% and 22% is worth roughly $100 billion of end-2028 revenue, so the question was never whether AI revenue is growing. It is how fast it is slowing, and from what level. That 44% is the whole application layer on Slok's series; the labs are a narrower and more current read on the same question.
 
