@@ -62,7 +62,7 @@ ax.yaxis.set_major_formatter(FuncFormatter(lambda v,_:f'${v:.1f}T'))
 ax.grid(axis='y',color=GRID,lw=1,zorder=0)
 head(fig,'The build needs 22% a quarter, and gives way fast below it',
      'Where $200B of annualized AI revenue lands by end-2028. The delivered pace has been near 44%.',
-     'Base and requirement: Apollo (Torsten Slok). The compounding is my calculation.')
+     'Base and requirement: Apollo. The compounding is my calculation.')
 fig.subplots_adjust(left=0.115,right=0.975,top=0.800,bottom=0.115)
 fig.savefig('chart2_breakeven.png',facecolor='white'); plt.close(fig)
 
