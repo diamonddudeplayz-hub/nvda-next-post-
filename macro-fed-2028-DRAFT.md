@@ -2,6 +2,10 @@
 
 *AI capex is the swing factor in US growth and 2027 is largely committed, so the question is 2028, when the returns are due. The capex line is the trigger, the equity wealth effect the real exposure. I hold cash, gold, and Google.*
 
+I sold NVIDIA this quarter. In October I wrote that it was a hold as long as the labs kept paying for the compute, and that the shortage ending would barely touch the business. I still think both of those were right. What I underrated was how quickly the market would re-ask the question, and what re-asking it does to a multiple when the current business underneath still looks fine and the future is the part in question.
+
+So this post is about the year that question actually gets answered. 2027 is already paid for. 2028 is not, and at the four largest buyers it is not even written down.
+
 **The short version**
 
 - **What happened:** The Fed hiked on December 9 into inflation still at 3.7%, and in the same week AI-linked credit repriced. The selloff sorted by who owes money rather than by who sells chips, which is the same ordering I wrote about in October, one layer up.
@@ -98,13 +102,13 @@ One thing I checked before writing that, because it is the obvious objection. Go
 
 What I keep coming back to is the size. Google's contingent exposure comes to about $98 billion against roughly $510 billion of annualized revenue, or 19%. NVIDIA's worst case, the figure I built in October, was $164.5 billion against about $385 billion, or 43%. Smaller in dollars, and less than half as large against the revenue carrying it, at a company whose cash generation is spread across several businesses. That does not make it nothing, and rule 1 below is partly there to catch it. It does make it a different order of problem. Google is also a hyperscaler, so in the bust branch it takes a first loss with the rest of mega-cap tech, and I own it to come out the other side with more share, not to dodge the drawdown. The real question on it is whether AI is eroding its search revenue, which deserves its own post.
 
-I have exited NVIDIA. In October I called it a hold on one condition, that the labs keep paying, and when the financing question became the whole story the multiple moved well before the business did. A business can be fine for years and still lose a third of its multiple while the market re-asks the question, which is what happened to the market's confidence in those consensus estimates. I sold most of it near $200, ahead of my own trigger firing, then sold the stub into the bounce after the CEO returned, on China GPU risk that is its own post. The rules did not fire, but they did tell me where to look, which is most of what they are for.
+I have exited NVIDIA, for the reason at the top of this post. I sold most of it near $200, ahead of my own trigger firing, then sold the stub into the bounce after the CEO returned, on China GPU risk that is its own post. The rules did not fire, but they did tell me where to look, which is most of what they are for.
 
 ## Break conditions
 
 Rules 1 to 11 from the NVIDIA posts retire with the position. None of them had fired when I sold, which is the honest record: I acted on the financing question ahead of the rules I had written for it, and rules 10 and 11 from October, on neocloud financing and OpenAI's raise, are the ones I would now argue were set too loose. Rules 1 to 6 below carry forward from this post's first version. Rule 7 is new and grades the arithmetic the post turns on. I grade each as written.
 
-1. Hyperscaler committed spend. Two of Microsoft, Amazon, Meta, Alphabet or Oracle guide 2027 or 2028 capital spending flat or down, or cut disclosed leases not yet commenced, on the Q4 2026 and Q1 2027 calls. Set December 13, 2026. Action: trim risk toward the contraction branch. Not triggered, the calls land late January to April 2027.
+1. Hyperscaler committed spend. Two of Microsoft, Amazon, Meta or Alphabet guide 2027 or 2028 capital spending flat or down, or cut disclosed leases not yet commenced, on the Q4 2026 and Q1 2027 calls. Set December 13, 2026. Action: trim risk toward the contraction branch. Not triggered, the calls land late January to April 2027.
 2. AI-lab revenue. The labs' net-new annual recurring revenue falls below $33 billion again, confirming the roll-over, or rises back above $35 billion, breaking it. Set December 13, 2026. Action: a confirmed roll-over holds the bear case, a break lifts cash into the survivors. Not triggered. $35B in Q2, $33B in Q3. Anthropic re-accelerating on its own would be the clearest break.
 3. Neocloud failure. A neocloud failure whose assets are not absorbed by a larger buyer, or a disclosed refinancing that fails to clear, meaning a withdrawn or downsized offering in an 8-K, prospectus or company statement rather than a widening spread. Set December 13, 2026. Action: add to cash, this is the cascade trigger. Not triggered. Nscale paused its West Virginia build on December 9 and is still seeking financing.
 4. Credit. Oracle's five-year implied default probability, with data-center ABS spreads alongside. Set December 13, 2026. Action: below about 15% I lean back toward the clean branch, above about 40% I raise cash. About 29% now, risk-neutral, up from under 10% a year ago.
