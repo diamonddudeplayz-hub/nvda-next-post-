@@ -47,7 +47,7 @@ So the chain runs like this: the spending slows, the market reprices the compani
 
 ## 2027 is committed, 2028 is the question
 
-Every one of those scenarios turns on whether the spending actually slows, which makes the thing to look at what is already committed and what is not. Much of next year's spending is already contracted. I went through the four largest hyperscalers' third-quarter filings to find out how much, and ran into a more useful fact first: only one of them tells you when the money lands.
+Every one of those scenarios turns on whether the spending actually slows, so the thing to look at is what is already committed and what is not. Much of next year's spending is already contracted. I went through the four largest hyperscalers' third-quarter filings to find out how much, and ran into a more useful fact first: only one of them tells you when the money lands.
 
 ![Only one of the four tells you when the money lands](macro-2028/exhibits/table2_disclosure.png)
 
@@ -121,7 +121,7 @@ The three things I own do different jobs across those branches, and only one of 
 
 Cash is the hedge and the dry powder. Its job is the one-in-four. When a real liquidation comes it shows up as yields falling while gold, silver, and equities all drop together for cash, and that is when I want to be adding to the survivors rather than fully invested. It still costs something. If 2027 is as good as I think it will be, the cash misses that, which is a real giveaway rather than a free option. With the funds rate above 4% it is a small one.
 
-Wheaton carries the gold thesis, on the three legs I have written about elsewhere: a Fed pivot the dot plot already carries for 2028 and 2029 that the rate market has not pulled forward, central-bank buying that has kept adding through gold's drawdowns, and fiscal dominance keeping the long end elevated, which is related pressure to the one behind the AI financing squeeze rather than the same thing. The honest caveat is that gold is not the bust hedge. A streamer falls with equities in a liquidation and rallies after, so it is the post-pivot position, not the day-of-the-crash one. That is what the cash is for.
+Wheaton carries the gold thesis, on the three legs I have written about elsewhere: a Fed pivot the dot plot already carries for 2028 and 2029 that the rate market has not pulled forward, central-bank buying that has kept adding through gold's drawdowns, and fiscal dominance keeping the long end elevated, which is related to the pressure behind the AI financing squeeze rather than the same thing. The honest caveat is that gold is not the bust hedge. A streamer falls with equities in a liquidation and rallies after, so it is the post-pivot position, not the day-of-the-crash one. That is what the cash is for.
 
 Google is the consolidation position, and the reasoning runs out of the depreciation problem. If the cash coming in only partly covers the depreciation on five-year hardware, I want the builder that pays for most of its chips out of its own operating cash flow, across several businesses, and raises the rest at the cheapest rates in the market, rather than the neocloud that borrowed the whole bill at junk spreads. Google clears that test. I used to watch custom silicon as a risk to NVIDIA, and Google's TPU is the clearest version of it, so I now own the maker rather than the chip it competes with.
 
