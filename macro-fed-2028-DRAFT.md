@@ -4,9 +4,9 @@
 
 I sold the majority of my NVIDIA position at about $200 this quarter. In October I wrote that it was a hold on one condition, that the labs keep paying for the compute, and that the place to watch was the credit tape rather than the rent on a used GPU. That is what cracked, and the stock was already sliding on it by the time I sold.
 
-What came after was not my call. Sentiment turned much harder when Jensen Huang was removed, taking the stock to about $125. It bounced to about $170 when he was reinstated and has since filled the gap back to the mid-$120s. The direction was the thing I had written about. The speed was not, and I would rather say so than let an exit price imply I saw the whole move. What I underrated is how quickly the market re-asks the question, and what re-asking does to a multiple when the business underneath still looks fine and the future is the part under scrutiny.
+What decided it was not any single headline. It was that bad news kept landing on the exact items I had written down as the ones to watch, and once that run started the risk against the reward at those prices was no longer one I wanted. What I underrated is how fast sentiment turns on a single name when the bad news keeps coming. It turned harder still when Jensen Huang was removed, taking the stock to about $125, before it bounced to about $170 on his reinstatement and filled the gap back to the mid-$120s. I had written about where the pressure would come from, not how fast it would arrive.
 
-So this post is about the year that question actually gets answered. 2027 is already paid for. 2028 is not, and at the four largest buyers it is not even written down.
+The condition I set in October was whether the labs keep paying for the compute. This post is about the year that gets answered. 2027 is already paid for. 2028 is not, and at the four largest buyers it is not even written down.
 
 **The short version**
 
