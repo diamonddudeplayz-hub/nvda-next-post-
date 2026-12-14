@@ -14,6 +14,16 @@ So this post is about the year that question actually gets answered. 2027 is alr
 - **What I hold:** cash as dry powder, Wheaton (a gold streamer), and Google. I have exited NVIDIA.
 - **What would change my mind:** the hyperscalers' committed 2027 and 2028 spend holding on their next calls, the labs' revenue re-accelerating (Anthropic is already outgrowing OpenAI), and real wages turning positive while the labour market holds.
 
+**Three things to watch**
+
+If you hold none of what I hold, these are still the numbers that decide it, and all three are public.
+
+1. **Hyperscaler capital spending, on the Q4 calls from late January.** Microsoft, Amazon, Meta and Alphabet are growing it more than 90% year over year. Flat or falling is the investment channel turning, and it is the line the whole argument runs through.
+2. **The labs' growth rate, not their revenue.** OpenAI and Anthropic need about 22.3% a quarter, measured against where each quarter started, to pay for the build by the end of 2028. They ran about 39% last quarter and about 71% the quarter before, so the level is comfortable and the direction is the open question.
+3. **Credit, which moves before either of the other two.** A neocloud refinancing that fails to clear, or Oracle's implied default odds going from about 29% toward 40%, would show up months ahead of any change in a capex guide.
+
+Those are rules 1, 3, 4 and 7 in the ledger at the end, where they are dated and graded as written. If you read no further, that is the part worth keeping.
+
 ## The week the sort arrived
 
 The S&P 500 fell 3.2% over the week to December 11, closing at 7,066. Underneath that, the market sorted rather than fell as one. CoreWeave dropped about 15% on the week and Nebius about 17%, while Broadcom rose 11%, Micron 7%, and Meta 10%. The companies that borrowed to build lost the most, the companies selling chips and memory into the build held up, and the chipmaker in the middle, NVIDIA, fell about 8%. Treasury yields came down as equities sold off, the ten-year to 4.88% and the thirty-year to 5.27%, a move toward safety rather than any easing from the Fed.
