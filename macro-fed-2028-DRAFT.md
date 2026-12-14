@@ -106,7 +106,7 @@ Set the closest analog, 2001, directly against 2028:
 | | 2001 telecom | 2028 AI |
 |---|---|---|
 | Capex scale, software and computers | 2.6% of GDP at the 2000 peak | above 4% of GDP now, less net of imports |
-| Who takes the loss | debt-funded carriers and bondholders | cash-rich hyperscalers first, neoclouds and private credit second |
+| Who takes the loss | debt-funded carriers and bondholders | credit losses at the levered neoclouds, equity write-downs at the cash-rich hyperscalers |
 | Fed room to cut | 6.5% down to 1.75% | 4.00 to 4.25%, with CPI at 3.7% |
 | Consumer going in | real wages rising | real wages down 0.7%, with the Fed still hiking |
 
