@@ -87,25 +87,4 @@ head(fig,'The capex line is not the big number. The stock market is.',
 fig.subplots_adjust(left=0.265,right=0.975,top=0.790,bottom=0.155)
 fig.savefig('chart3_channels.png',facecolor='white'); plt.close(fig)
 
-# ---------- 4. Gross vs net capex contribution ----------
-fig,ax=plt.subplots(figsize=(W,4.9),dpi=200)
-ax.bar([0],[1.6],0.46,color=NAVY,zorder=3)
-ax.bar([1],[0.5],0.46,bottom=1.1,color=SLATE,zorder=3)
-ax.bar([2],[1.1],0.46,color=ORANGE,zorder=3)
-ax.plot([0.23,0.77],[1.6,1.6],color=MUT,lw=1,ls=':',zorder=2)
-ax.plot([1.23,1.77],[1.1,1.1],color=MUT,lw=1,ls=':',zorder=2)
-for i,(v,t,c) in enumerate([(1.6,'+1.6',NAVY),(1.6,'−0.5',SLATE),(1.1,'+1.1',ORANGE)]):
-    ax.annotate(t,(i,v),xytext=(0,6),textcoords='offset points',ha='center',
-                fontsize=12.5,fontweight='bold',color=c,zorder=5)
-ax.set_xticks(range(3))
-ax.set_xticklabels(['Equipment and\ndata-center build','Less net\ncomputer imports','Net contribution\nto growth'],fontsize=11)
-ax.set_ylim(0,2.0); ax.set_yticks([0,0.5,1.0,1.5,2.0])
-ax.set_ylabel('Points of third-quarter growth')
-ax.yaxis.set_major_formatter(FuncFormatter(lambda v,_:f'{v:.1f}'))
-ax.grid(axis='y',color=GRID,lw=1,zorder=0)
-head(fig,'A third of the capex contribution leaves on the import line',
-     'Imported hardware is subtracted from GDP when it arrives, so the gross figure overstates it.',
-     'RBC Capital Markets accounting, third quarter 2026. The chart is mine.')
-fig.subplots_adjust(left=0.115,right=0.975,top=0.790,bottom=0.175)
-fig.savefig('chart4_gross_net.png',facecolor='white'); plt.close(fig)
-print("rendered 4")
+print("rendered 3")
