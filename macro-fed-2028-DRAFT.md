@@ -4,9 +4,9 @@
 
 I sold the majority of my NVIDIA position at about $200 this quarter. In October I wrote that it was a hold on one condition, that the labs keep paying for the compute, and that the place to watch was the credit tape rather than the rent on a used GPU. That is what cracked, and the stock was already sliding on it by the time I sold.
 
-What decided it was not any single headline. It was that bad news kept landing on the exact items I had written down as the ones to watch, and once that run started the risk against the reward at those prices was no longer one I wanted. What I underrated is how fast sentiment turns on a single name when the bad news keeps coming. It turned harder still when Jensen Huang was removed, taking the stock to about $125, before it bounced to about $170 on his reinstatement and filled the gap back to the mid-$120s. I had written about where the pressure would come from, not how fast it would arrive.
+What decided it was not any single headline. It was that bad news kept landing on the financing items I had written down as the ones to watch, and once that run started the risk against the reward at those prices was no longer one I wanted. What came next was not mine to claim. Jensen Huang was removed, sentiment turned far harder than the credit story on its own would have taken it, and the stock fell to about $125 before bouncing to about $170 on his reinstatement and filling the gap back to the mid-$120s. I had written about where the pressure would come from. What I underrated is how fast sentiment turns on a name once bad news starts compounding, whatever the source of it.
 
-The condition I set in October was whether the labs keep paying for the compute. This post is about the year that gets answered. 2027 is already paid for. 2028 is not, and at the four largest buyers it is not even written down.
+The condition I set in October was whether the labs keep paying for the compute. 2028 is when that gets settled, and for a specific reason. It is the first year of this build where the spending is a choice rather than a contract, and the choice turns on whether the revenue has arrived by then to justify it. 2027 is already paid for. 2028 is not, and at the four largest buyers it is not even written down.
 
 **The short version**
 
