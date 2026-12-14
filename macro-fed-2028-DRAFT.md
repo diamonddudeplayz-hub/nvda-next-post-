@@ -24,11 +24,15 @@ The credit market did the clearest talking. Fortune reported on December 12 that
 
 The build has become a large share of measured growth, which is why a slowdown matters beyond the tech complex. On RBC's accounting, business investment in software and computers passed 4% of GDP in the third quarter, above its 2000 peak near 2.6%, and with data-center construction it added about 1.6 points to third-quarter growth. That gross figure overstates the contribution, because imported hardware is subtracted from GDP when it arrives, and RBC puts net computer imports at about 0.5 point over the past four quarters. On a net basis the direct hit from a capex slowdown is modest.
 
-[CHART 4: gross vs net capex contribution]
+![Gross against net capex contribution to growth](macro-2028/exhibits/chart4_gross_net.png)
+
+*Contribution to third-quarter US growth in points, gross and net of imported hardware. Source: RBC Capital Markets accounting; the chart is mine.*
 
 The second-order number is the one that matters. A one-year capex pause costs about half a point of growth and a 20% bust about 1.1 points. A 25% fall in the S&P costs about two, because stocks are a record share of household wealth, the saving rate has slipped to 4.1% from 4.9% a year ago, and the Atlanta Fed estimate RBC uses leaves real consumption about 3% below its path. Together they take about 3.1 points off growth, which against four-quarter growth near 2.3% is a contraction. The Fed has named the same channel: Chair Warsh's November 16 speech war-games an outcome where "expected returns could turn down and equity valuations could fall." So the capex line is what cracks first, and the equity wealth effect decides how far the crack spreads.
 
-[CHART 3: the two damage channels against 2.3% trend growth]
+![The two damage channels against trend growth](macro-2028/exhibits/chart3_channels.png)
+
+*Points off US growth by channel, against four-quarter growth near 2.3%. Source: RBC Capital Markets and the Atlanta Fed consumption estimate; the chart is mine.*
 
 ## 2027 is committed, 2028 is the question
 
@@ -47,7 +51,9 @@ I don't read that as concealment, and I think the reason it isn't there is the w
 
 Amazon's schedule is worth reading closely, since it is the only one there is, and it says two things.
 
-[CHART 1: Amazon committed spend by year, leases against equipment]
+![Amazon's committed spend by year, buildings against chips](macro-2028/exhibits/chart1_amazon_commitments.png)
+
+*Amazon's contractual commitments by year. Committed equipment purchases fall about 60% after 2027 and then flatten, while 70% of the lease commitments fall beyond 2030 against 1.4% of equipment. Source: Amazon Form 10-Q, quarter ended September 30, 2026, Note 4.*
 
 The first is that 2027 is a bulge. Committed equipment purchases fall about 60% after it and then flatten, which is not a cliff and also not a forecast. It is the floor Amazon has already signed for, and the gap between that floor and what it actually spends in 2028 is the discretion the filings cannot show you. The second is the duration split. About 70% of the leases it has signed but not yet commenced fall beyond 2030, against 1.4% of the equipment purchases. The leases are the buildings and the power, committed for a decade or more. The equipment is the chips, and almost none of it is committed past four years. That is the same split I wrote about in October, showing up as a maturity schedule rather than a depreciation policy.
 
@@ -59,7 +65,9 @@ The build is being financed against revenue that has to keep compounding, and th
 
 What the target is sensitive to is deceleration, and it gives way faster than that cushion suggests.
 
-[CHART 2: end-2028 revenue at 15%, 20%, 22% and 44% a quarter, against the $1.5-2T requirement]
+![AI revenue at end-2028 under three growth rates](macro-2028/exhibits/chart2_breakeven.png)
+
+*Where $200 billion of annualized AI revenue lands by the end of 2028 at three quarterly growth rates, against the $1.5 to $2 trillion the build requires. Source: Apollo (Torsten Slok) for the base and the requirement; the compounding is my calculation.*
 
 Each point of quarterly growth between 15% and 22% is worth roughly $100 billion of end-2028 revenue, so the question was never whether AI revenue is growing. It is how fast it is slowing, and from what level.
 
