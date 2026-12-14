@@ -49,12 +49,9 @@ So the chain runs like this: the spending slows, the market reprices the compani
 
 Much of next year's spending is already contracted. I went through the four largest hyperscalers' third-quarter filings to find out how much, and ran into a more useful fact first: only one of them tells you when the money lands.
 
-| As of September 30, 2026 | Purchase commitments | By-year schedule | Committed for 2028 |
-|---|---|---|---|
-| Amazon | $159.6B equipment, $94.8B other | full, to 2030 and beyond | $25.2B equipment |
-| Meta | $454.5B non-cancelable | 2026 and 2027 only | not disclosed |
-| Alphabet | $924.4B, $213.4B within a year | within 12 months only | not disclosed |
-| Microsoft | no figure given in the 10-Q | none | not disclosed |
+![Only one of the four tells you when the money lands](macro-2028/exhibits/table2_disclosure.png)
+
+*Purchase commitments and what each company discloses for 2028. Amazon is the only one with a full by-year schedule. Source: Amazon, Meta, Alphabet and Microsoft Forms 10-Q for the quarter ended September 30, 2026.*
 
 Amazon gives a full maturity schedule in Note 4. Meta gives 2026 and 2027 and stops. Alphabet gives only the portion due within twelve months, and says its commitments reflect "pricing and volumes at the maximum contractual limits," with certain contracts carrying "the ability to partially reduce committed volumes," so the $924.4 billion is a ceiling rather than a plan. Microsoft discloses $364.6 billion of leases it has signed but not yet commenced and no purchase commitment figure at all. Three of the four largest buyers of AI infrastructure in the world tell you nothing about 2028.
 
@@ -104,14 +101,11 @@ A positive paycheck can cushion a capex slowdown. Whether it can catch one this 
 
 The encouraging precedent is the 2000 to 2002 telecom bust. Carriers poured over $500 billion, mostly borrowed, into fibre on the belief that traffic was doubling every few months. Capacity overshot revenue, wholesale bandwidth prices fell around 90%, and WorldCom and Global Crossing were among the failures. The 2001 recession still lasted eight months and was among the shallowest on record, because real wages kept rising, the Fed cut from 6.5% to 1.75%, and households were not over-levered. The discouraging precedents are the ones where the bust reached credit: the railroad-bond defaults behind the Panic of 1873, and the fragile banks that turned the 1929 investment plateau into a collapse. When the loss stays in equity multiples and builder margins, wages save GDP. When it freezes bank credit, they do not.
 
-Set the closest analog, 2001, directly against 2028:
+Set the closest analog, 2001, directly against 2028.
 
-| | 2001 telecom | 2028 AI |
-|---|---|---|
-| Capex scale, software and computers | 2.6% of GDP at the 2000 peak | above 4% of GDP now, less net of imports |
-| Who takes the loss | debt-funded carriers and bondholders | credit losses at the levered neoclouds, equity write-downs at the cash-rich hyperscalers |
-| Fed room to cut | 6.5% down to 1.75% | 4.00 to 4.25%, with CPI at 3.7% |
-| Consumer going in | real wages rising | real wages down 0.7%, with the Fed still hiking |
+![The AI build is bigger, and the Fed has less room](macro-2028/exhibits/table1_2001_vs_2028.png)
+
+*The 2001 telecom bust against 2028, on capex scale, who absorbs the loss, the Fed's room to cut and the consumer's starting position. Sources: RBC Economics; Brookings for the telecom investment share of GDP; BLS.*
 
 That first row is RBC's series, software and computers and peripheral equipment, measured the same way in both eras, and most of it in either era is not the headline technology. Telecom specifically was narrower: Brookings puts private fixed investment in communications equipment and structures at 1.39% of GDP at its 2000 peak and 1.10% on average across the 1996 to 2003 boom. So the AI build is the larger of the two on a like-for-like measure, and by more than the telecom-only figures suggest.
 
