@@ -4,9 +4,9 @@
 
 **The short version**
 
-- **What happened:** The Fed raised rates to 4.00 to 4.25% on December 9, its second hike of 2026, into inflation still at 3.7%. In the same week AI-linked credit repriced. The cost of insuring Oracle against default implies about 29% odds over five years (risk-neutral, so it carries a fear premium), up from under 10% a year ago, hyperscaler bond issuance went quiet, CoreWeave sold stock because it could not place bonds, and Nscale paused its West Virginia build.
+- **What happened:** The Fed hiked on December 9 into inflation still at 3.7%, and in the same week AI-linked credit repriced. The selloff sorted by who owes money rather than by who sells chips, which is the same ordering I wrote about in October, one layer up.
 - **The one question:** 2027 capital spending is largely committed, and three of the four largest buyers disclose nothing at all about 2028, because most of it is not contracted yet. 2028 is the first year of this build that is still a decision rather than a contract. The revenue meant to pay for it has to compound at about 22% a quarter to reach what Apollo says the build needs, against the 44% it has been running, and the labs' net-new revenue fell this quarter while OpenAI's run-rate went flat around $50 billion.
-- **Where the exposure is:** not the capex line, which nets out smaller than it looks once imported hardware is subtracted, but the equity wealth effect. On RBC's work, a capex pause costs about half a point of growth while a 25% equity drawdown costs about two. Capex is the trigger. The wealth effect is the size of the fall.
+- **Where the exposure is:** not the capex line, which nets out smaller than it looks once imported hardware is subtracted. On RBC's work a one-year capex pause costs about half a point of growth, while a 25% equity drawdown costs about two, and stocks are a record share of household wealth.
 - **What I hold:** cash as dry powder, Wheaton (a gold streamer), and Google. I have exited NVIDIA.
 - **What would change my mind:** the hyperscalers' committed 2027 and 2028 spend holding on their next calls, the labs' revenue re-accelerating (Anthropic is already outgrowing OpenAI), and real wages turning positive while the labour market holds.
 
@@ -20,7 +20,7 @@ The credit market did the clearest talking. Fortune reported on December 12 that
 
 The build has become a large share of measured growth, which is why a slowdown in it matters beyond the tech complex. On RBC's accounting, business investment in software and computers passed 4% of GDP in the third quarter, above its 2000 peak near 2.6%, and together with data-center construction it added about 1.6 points to third-quarter growth, close to 40% of it. That gross figure overstates the true contribution, because the imported hardware is subtracted from GDP when it arrives. RBC estimates net computer imports took about 0.5 point off growth over the past four quarters, roughly what the equipment added. On a net basis the direct hit from a capex slowdown is modest.
 
-The larger number is the second-order one. RBC splits the likely damage into two channels. The investment channel is the mild one, a one-year capex pause costing about half a point of growth and a 20% bust about 1.1 points, softened by the import offset. The wealth channel is the dangerous one. Stocks are a record share of household wealth and the saving rate has slipped to 4.1% from 4.9% a year ago, so a return shortfall that forces write-downs across mega-cap tech reaches consumption directly. RBC uses an Atlanta Fed estimate that a 25% fall in the S&P leaves real consumption about 3% below its path, roughly two points of growth with the consumer at 68% of GDP, and a bust together with a 25% bear market would take about 3.1 points off growth, which against four-quarter growth near 2.3% is a contraction. The capex line is what cracks first. The equity wealth effect is how far the crack spreads.
+The larger number is the second-order one. RBC splits the likely damage into two channels. The investment channel is the mild one, a one-year capex pause costing about half a point of growth and a 20% bust about 1.1 points, softened by the import offset. The wealth channel is the dangerous one. Stocks are a record share of household wealth and the saving rate has slipped to 4.1% from 4.9% a year ago, so a return shortfall that forces write-downs across mega-cap tech reaches consumption directly. RBC uses an Atlanta Fed estimate that a 25% fall in the S&P leaves real consumption about 3% below its path, roughly two points of growth with the consumer at 68% of GDP, and a bust together with a 25% bear market would take about 3.1 points off growth, which against four-quarter growth near 2.3% is a contraction. So the capex line is what cracks first, and the equity wealth effect decides how far the crack spreads.
 
 ## 2027 is committed, 2028 is the question
 
@@ -55,6 +55,14 @@ Those numbers are also not evenly spread. Anthropic has kept growing, and SemiAn
 
 None of that settles the return. If the build earns, say, half of what it needs by 2030, the hyperscalers and the neoclouds still carry hundreds of billions in annual depreciation on five-year hardware against cash flows that do not match it, which on the unit economics I worked through in October lands a new chip near operator break-even. The question the market has collapsed into is that gap, and the first read on it comes when the hyperscalers talk to their 2028 budgets on the calls early next year.
 
+## Who is at the wheel
+
+Three things could slow this build: demand, credit, or the government. The government has taken itself out. The December 3 permitting overhaul, which the administration says could unlock $1.5 trillion in energy investment, clears the approvals that were the slowest administrative brake on new power. It does nothing about the physical ones, and those are the binding constraint in the near term: the turbine and transformer lead times I pulled from a16z's deck in October run years out, so equipment, not paperwork, sets how fast anything gets built before 2028.
+
+Where permitting reform does bite is the ceiling further out, and it bites in the direction that makes 2028 harder rather than easier. More power clearing faster means more capacity arriving to chase the same monetization, which is the overbuild risk SemiAnalysis named when it cut its 2028 forecast. A build whose only governor is the market overshoots further before it corrects, and the correction is the thing I am trying to size.
+
+So the only brakes that can bind before 2028 are demand and credit. This is the first build of its scale financed almost entirely by private firms racing one another, with the state underwriting the permits rather than the risk. The discipline comes from whether the money keeps showing up, which is why I watch the credit tape first.
+
 ## Can wages catch it
 
 A positive paycheck can cushion a capex slowdown. Whether it can catch one this large is the part I keep testing, because history runs both ways.
@@ -75,10 +83,6 @@ The build is larger and the Fed has far less room to cut into a crack than it ha
 There is a side hypothesis I hold about the Fed, which I flag as a hypothesis because nothing I own depends on it. Real wages are negative, with average hourly earnings up 2.97% over the year to November against CPI at 3.7%, and labour's share of output is 52.7%, the lowest since the series began in 1947. I think the Fed is hiking into the strength to force that crossover, so the consumer has room to carry the economy if the build slows, and Chair Warsh's November 16 speech, which war-games an outcome where "expected returns could turn down and equity valuations could fall," reads like contingency planning for it. It changes nothing in my positioning, because positive real wages would cushion the investment channel and do nothing for the wealth channel I actually fear.
 
 Weighing all of that, I put the modal outcome, a slowdown the consumer absorbs closer to 2001 than to 1929, at roughly half. I put the bust-plus-bear contraction at about one in four, higher than it was a year ago, and a clean path where the build keeps compounding at the remaining quarter. The condition that keeps the base case the base case is that the credit market stays open while the hyperscalers eat the first loss from cash, which is why I watch credit rather than the rent on a used GPU.
-
-## Who is at the wheel
-
-Three things could slow this build, demand, credit, or the government. The government has chosen to accelerate it, with a December 3 permitting overhaul the administration says could unlock $1.5 trillion in energy investment, so demand and credit are the only real brakes. This is the first build of its scale run and financed almost entirely by private firms racing one another, with the state underwriting the permits rather than the risk, so the discipline comes from whether the money keeps showing up.
 
 ## What I hold, and the weights
 
