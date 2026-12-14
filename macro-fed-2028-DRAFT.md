@@ -1,8 +1,10 @@
 # 2027 Is Already Paid For. Nobody Has Signed for 2028.
 
-*AI capex is the swing factor in US growth and 2027 is already contracted, so the question is 2028, the first year that is still a decision. The capex line is the trigger, the equity wealth effect the real exposure. I hold cash, gold, and Google.*
+*A one-year pause in AI investment costs about half a point of growth. A 25% fall in the market costs two. What I'm watching into the winter calls, and why I sold NVIDIA.*
 
-I sold the majority of my NVIDIA position at about $200 this quarter. In October I wrote that it was a hold on one condition, that the labs keep paying for the compute, and that the place to watch was the credit tape rather than the rent on a used GPU. That is the thing that cracked. I sold, and the stock traded down to about $125 before it bounced. I still think the October read was right. What I underrated was how quickly the market would re-ask the question, and what re-asking it does to a multiple when the current business underneath still looks fine and the future is more under scrutiny.
+I sold the majority of my NVIDIA position at about $200 this quarter. In October I wrote that it was a hold on one condition, that the labs keep paying for the compute, and that the place to watch was the credit tape rather than the rent on a used GPU. That is what cracked, and the stock was already sliding on it by the time I sold.
+
+What came after was not my call. Sentiment turned much harder when Jensen Huang was removed, taking the stock to about $125. It bounced to about $170 when he was reinstated and has since filled the gap back to the mid-$120s. The direction was the thing I had written about. The speed was not, and I would rather say so than let an exit price imply I saw the whole move. What I underrated is how quickly the market re-asks the question, and what re-asking does to a multiple when the business underneath still looks fine and the future is the part under scrutiny.
 
 So this post is about the year that question actually gets answered. 2027 is already paid for. 2028 is not, and at the four largest buyers it is not even written down.
 
