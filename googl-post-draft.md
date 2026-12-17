@@ -57,7 +57,7 @@ Against roughly $403 billion of 2025 revenue, that is real. Where I agree with t
 
 Two arguments against this are strong enough that I track them as the whole call.
 
-**One: AI answers erode the money per query.** This is not a future risk. It is in the Q3 print. Search sessions grew an estimated 36% year on year while paid clicks grew only 9 to 10% (Wells Fargo, October 29, 2026). That spread is revenue-per-session falling inside Google's own funnel. Services operating margin printed 40.7% against a roughly 43.5% estimate, and JPMorgan tied it straight to the format: "AI Mode lags traditional search in both coverage and ad load, resulting in lower overall monetization" (JPMorgan, October 29, 2026).
+**One: AI answers erode the money per query.** This is not a future risk. It is in the Q3 print. Search sessions grew an estimated 36% year on year while paid clicks grew only 9 to 10% (Wells Fargo, October 29, 2026), which is revenue-per-session falling inside Google's own funnel. Services operating margin printed 40.7% against a roughly 43.5% estimate, and JPMorgan tied it straight to the format: "AI Mode lags traditional search in both coverage and ad load, resulting in lower overall monetization" (JPMorgan, October 29, 2026).
 
 The red-team I commissioned sized it. On its assumptions, a monetization break on half of commercial queries at a moderate haircut costs mid-teens billions of operating income, and the severe corner is about a quarter of Search's whole operating income, even after a generous cost offset (the full grid is in the Evidence). The cost defense is too small to matter, because shaving serving cost cannot offset a revenue hit an order of magnitude larger. The Q3 spread is the first number that lets a bear say the format shift is already here, and they are right that it is.
 
@@ -98,7 +98,7 @@ Even in the severe case Google trades around 12x, below its own history and belo
 
 ## The ledger
 
-Five rules, in Google's own disclosures. The kill-switch moved this quarter: I was watching global search share, which stays green on volume while the money per query bleeds, and query volume is a third-party estimate anyway. I track the disclosed money now. Lines are my proposed set, graded as written.
+Five rules, in Google's own disclosures. The kill-switch moved this quarter: I was watching global search share, which stays green on volume while the money per query bleeds. I track the disclosed money now. Lines are my proposed set, graded as written.
 
 | Rule | Latest reading | Line | Check by |
 |---|---|---|---|
