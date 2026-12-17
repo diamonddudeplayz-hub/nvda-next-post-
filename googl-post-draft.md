@@ -2,19 +2,19 @@
 
 *I sold NVIDIA and bought Alphabet at the 52-week low. The de-rate prices a Search collapse the usage data does not show. I am wrong if the money Google earns per search keeps falling while its Services margin erodes.*
 
-I sold most of my NVIDIA position around $200 this quarter and moved the conviction into Alphabet at around $265. I now own the company that can fund its own chips out of operating cash, at roughly 10x next year's EBITDA, because the market has priced it for a Search collapse that its own usage data contradicts.
+I sold most of my NVIDIA position at around $200 this quarter. The last post has the full reason and the ledger behind it ([2027 Is Already Paid For. Nobody Has Signed for 2028.](https://darrenleung1.substack.com/p/2027-is-already-paid-for-nobody-has)), and it named what I kept: cash, Wheaton, and Google. This is the deep-dive on the Google half. I own Alphabet at around $265, roughly 10x next year's EBITDA, because the de-rate prices a Search collapse its own usage data contradicts.
 
-The October note held NVIDIA on one condition: the labs keep paying for the compute, and the place I said to watch was the credit tape behind the deals, long before anyone would need to look at the resale price of a used GPU. The financing items I had written down as the ones to watch are the ones that cracked, and the stock was already sliding on them when I sold.
+The whole call is one question: as search shifts to AI answers, does Google still turn a query into money? People still search, at 91% of the world's queries and rising, so usage was never the worry. The open question is conversion, and Google's agents are how it is trying to close it. Cloud holds up the floor. The reason to own the stock is the core cash cow converting AI usage into revenue, and that is the number I am underwriting.
 
-What came after was not mine to claim. Jensen Huang was removed, sentiment turned far harder than the credit story alone warranted, the stock fell to about $125 and bounced to about $170 on his reinstatement. I had the pressure points right. I underrated how fast a name turns once bad news starts compounding. I used to watch Google's TPU as the risk to the chip I owned. So I bought the thing doing the eating.
+I used to watch Google's TPU as the risk to the chip I owned. I sold the chip for the reasons in that post, the credit tape and the governance shock. I bought the thing doing the eating.
 
 ## The short version
 
-- **What the market fears:** AI assistants answer the query, Google's biggest profit pool stops monetizing, and the more than $1 trillion it has committed to data centers never earns its keep.
-- **What I think:** Google is coming out of a Search slowdown holding more share than it went in with (91% globally, up 100bps year on year), and the live question has moved off demand and onto how much money each search still makes.
+- **What the market fears:** AI assistants answer the query, Google's biggest profit pool stops converting those queries to revenue, and the more than $1 trillion it has committed to data centers never earns its keep.
+- **What I think:** Google is coming out of a Search slowdown holding more share than it went in with (91% globally, up 100bps year on year), so usage was never the risk. The live question is conversion, and Google is pushing agents and multiturn ads into AI Mode to close it while the core stays the cash cow.
 - **The one number:** forward P/E went from about 29x to about 18x while earnings estimates kept rising. The multiple de-rated while the business kept growing.
 - **What I hold:** a starter bought at the 52-week low, sized as core, unlevered, with powder kept for a flush toward $230 to $240.
-- **What would make me sell:** Google Services operating margin and the gap between search sessions and paid clicks keep widening with no monetization offset over the H1 2027 prints.
+- **What would make me sell:** Google Services operating margin and the gap between search sessions and paid clicks keep widening through H1 2027, with agents and AI-Mode ads failing to close it. I watch conversion on the internal business now, and I have retired search share as the gauge.
 
 ## The gap: who survives if the revenue lags the depreciation
 
@@ -32,7 +32,7 @@ Here is Google's side of it. Operating cash flow is accelerating while capex fro
 | 2028E | $363.6B | ~$396B | −$32.0B |
 | 2029E | $444.5B | ~$380B | +$64.4B |
 
-I want to be straight about what this table does and does not say, because it cuts against the title. Google is not paying for its chips out of leftover cash today. Free cash flow is negative, it raised roughly $147 billion across equity, preferred and debt in nine months, and it took buybacks to zero to do it. The title claims capacity, and capacity is what the table shows. The operating engine throws off enough cash, and the balance sheet is clean enough, that Google can fund this build on its own terms and at the cheapest rates in the complex. It is choosing to raise on top of that to go faster. A neocloud has no such choice.
+One thing the table cuts against is the title. Google is not paying for its chips out of leftover cash today. Free cash flow is negative, it raised roughly $147 billion across equity, preferred and debt in nine months, and it took buybacks to zero to do it. The title claims capacity, and capacity is what the table shows: the operating engine throws off enough cash, and the balance sheet is clean enough, that Google can fund this build on its own terms and at the cheapest rates in the complex. It is choosing to raise on top of that to go faster. A neocloud has no such choice.
 
 [NEED: Google's average investment-grade cost of debt, and the neoclouds' borrowing cost or CDS spread, to put a hard number on "borrows cheapest." Not in the googl folder. The folder has Google's new 6.25% mandatory convertible preferred and +$79B of net debt issued in 9mo, but no comparable neocloud cost figure.]
 
@@ -73,7 +73,11 @@ The bottom-right corner is about a quarter of Search's operating income. I agree
 
 ## Why I still hold
 
-Because the value case does not live on the thing the bear is attacking. The bear's model is a Search and Services model. I am paying the multiple on consolidated EBITDA, and that is diversified. Run the red-team's own Search bear through the group number:
+Because the reason to own this is the core cash cow converting AI usage into revenue, and that engine is working. Search is the highest-margin profit pool Google has, and the AI transition changes the format of the answer while the user stays on Google either way. Google is now placing ads inside AI Overviews and AI Mode, has taken that monetization international for the first time, runs multiturn ads, and is building shopping that an agent completes on its own surfaces (agentic commerce across hundreds of thousands of merchants; Gemini's "Tasks" consumer agent, Morgan Stanley, November 18, 2026).
+
+Management says sponsored-versus-organic click-through in AI Mode is "already similar" (Q3 2026 call, October 28, 2026), and AI Mode queries run about 3x longer with more commercial intent. If the agents convert those queries toward parity, the cash cow keeps minting, and that is the return I am actually underwriting.
+
+Cloud holds up the floor beneath that bet. I pay the multiple on consolidated EBITDA, which is diversified, so a Search dent does not set the price on its own. Run the red-team's own Search bear through the group number:
 
 | FY27 EBITDA scenario | EBITDA | EV/EBITDA at $265 |
 |---|---|---|
@@ -81,9 +85,9 @@ Because the value case does not live on the thing the bear is attacking. The bea
 | Moderate Search bear | ~$289B | ~10.9x |
 | Severe Search bear | ~$260B | ~12.2x |
 
-Even in the severe case, Google trades around 12x, below its own 14 to 16x range of the past two years and below Microsoft near 15x. Cloud compounding over 90% offsets a Search dent at the group level, which is why the cheapness has a built-in cushion against the exact risk the bear names.
+Even in the severe case, Google trades around 12x, below its own 14 to 16x range of the past two years and below Microsoft near 15x. Cloud compounding over 90% offsets a Search dent at the group level, so the cheapness carries a cushion against the exact risk the bear names.
 
-That is the shape of the whole position. Google captures the AI build wherever the value lands: in the chips through TPU, now in Apple's and Anthropic's own training; in the models through Gemini at a billion users; in the cloud through GCP at 36.2% operating margin and growing; in the ad surface if AI Mode monetization holds. It earns from the build no matter which layer wins. I am holding it to come out the far side of this transition with that franchise intact, and sizing it so a flush to $210 is an add.
+Underneath both is the breadth: Google earns from the AI build wherever the value lands, in the silicon, the models, the cloud, and the ad surface if the agents convert. I am holding to come out the far side with the core still converting, watching the returns on that internal build, and sizing it so a flush to $210 is an add.
 
 ## The ledger
 
