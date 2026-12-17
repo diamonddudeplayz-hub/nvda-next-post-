@@ -4,7 +4,7 @@
 
 I sold most of my NVIDIA position at around $200 this quarter. The last post has the full reason and the ledger ([2027 Is Already Paid For. Nobody Has Signed for 2028.](https://darrenleung1.substack.com/p/2027-is-already-paid-for-nobody-has)), and it named what I kept: cash, Wheaton, and Google. I used to watch Google's TPU as the risk to the chip I owned. I sold the chip, for the reasons in that post, and bought the thing doing the eating, at around $266 and near 10x next year's EBITDA.
 
-I am underwriting two legs, and I need both. The first is that Google can fund this build on its own and come out the other side. The second, the one that decides the payoff, is that the core keeps turning a query into money as search shifts to AI answers. People still search, at 91% of the world's queries and rising, so usage was never the worry. The open question is conversion.
+It comes down to one thing: whether Google still turns a query into money as search shifts to AI answers. That is the whole bet. If the core keeps converting, the cash it throws off funds the build and Google comes out the other side with the franchise intact or stronger; if it stops, no balance sheet saves it. People still search, at 91% of the world's queries and rising, so usage was never the worry. The open question is conversion, and it decides everything downstream.
 
 ## The short version
 
