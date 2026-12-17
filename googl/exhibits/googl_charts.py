@@ -1,0 +1,228 @@
+#!/usr/bin/env python3
+"""GOOGL post exhibits, in Darren's house style (ported from macro-2028/exhibits).
+Reads the repo's xlsx (malformed-styles TIKR/LSEG exports) via a raw-XML parser.
+Run: python3 -I googl/exhibits/googl_charts.py   (from repo root)"""
+import matplotlib; matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+from matplotlib.ticker import FuncFormatter
+from matplotlib.patches import Rectangle
+import numpy as np, zipfile, re, datetime, os
+from xml.etree import ElementTree as ET
+
+HERE=os.path.dirname(os.path.abspath(__file__)); ROOT=os.path.abspath(os.path.join(HERE,'..','..'))
+def R(p): return os.path.join(ROOT,p)
+
+# ---- palette + helpers (Darren's style) ----
+NAVY='#21436b'; SLATE='#6b8cae'; LSLATE='#ccd8e6'; ORANGE='#d9822b'
+INK='#1b2536'; GRID='#dde3ec'; MUT='#7a8699'
+HEADROW='#2d5280'; BAND='#eef2f8'; SUB='#bccbde'; PEACH='#fbead8'; TORANGE='#b8670f'
+plt.rcParams.update({'font.family':'DejaVu Sans','font.size':12,'text.color':INK,
+    'axes.edgecolor':'#c9d2df','axes.labelcolor':INK,'xtick.color':INK,'ytick.color':INK,
+    'axes.spines.top':False,'axes.spines.right':False})
+W=9.0; WB=dict(facecolor='white',edgecolor='none',pad=1.2)
+def head(fig,title,sub,src):
+    fig.text(0.055,0.960,title,fontsize=15.5,fontweight='bold',color=INK,va='top')
+    fig.text(0.055,0.898,sub,fontsize=10.8,color=MUT,va='top')
+    fig.text(0.055,0.028,src,fontsize=9.5,color=MUT,style='italic')
+
+# ---- raw-XML xlsx reader (TIKR files have broken styles.xml) ----
+NS='{http://schemas.openxmlformats.org/spreadsheetml/2006/main}'
+def _col(c):
+    n=0
+    for ch in c:
+        if ch.isalpha(): n=n*26+(ord(ch.upper())-64)
+    return n
+def grid(path):
+    z=zipfile.ZipFile(R(path)); ss=[]
+    if 'xl/sharedStrings.xml' in z.namelist():
+        for si in ET.fromstring(z.read('xl/sharedStrings.xml')):
+            ss.append(''.join(t.text or '' for t in si.iter(NS+'t')))
+    sh=sorted(n for n in z.namelist() if re.match(r'xl/worksheets/sheet\d+\.xml$',n))[0]
+    g={}
+    for row in ET.fromstring(z.read(sh)).find(NS+'sheetData').findall(NS+'row'):
+        for c in row.findall(NS+'c'):
+            m=re.match(r'([A-Z]+)(\d+)',c.get('r')); v=c.find(NS+'v'); t=c.get('t'); isv=c.find(NS+'is')
+            if t=='s' and v is not None: val=ss[int(v.text)]
+            elif v is not None: val=v.text
+            elif isv is not None: val=''.join(tt.text or '' for tt in isv.iter(NS+'t'))
+            else: val=None
+            g[(int(m.group(2)),_col(m.group(1)))]=val
+    return g
+def price_series(path):
+    g=grid(path); rows=[]
+    for r in range(3,4000):
+        d=g.get((r,1)); p=g.get((r,2))
+        if d is None or p is None: continue
+        try: rows.append((datetime.date.fromisoformat(str(d)[:10]),float(p)))
+        except: pass
+    rows.sort(); return [x[0] for x in rows],[x[1] for x in rows]
+def cds_series(path):
+    g=grid(path); ncol=max(c for (_,c) in g); rows=[]
+    for r in range(3,4000):
+        d=g.get((r,1)); sp=g.get((r,ncol))  # bid/par spread is the last column
+        if d is None or sp is None: continue
+        try: rows.append((datetime.date.fromisoformat(str(d)[:10]),float(sp)))
+        except: pass
+    rows.sort(); return [x[0] for x in rows],[x[1] for x in rows]
+
+OUT=HERE
+# ======================================================================
+# 1. The de-rate: price down, multiple down more, estimates up
+# ======================================================================
+pdates,pcl=price_series('Goog_5y.xlsx')
+pe_d=[datetime.date(2025,9,30),datetime.date(2025,12,31),datetime.date(2026,3,31),
+      datetime.date(2026,6,30),datetime.date(2026,9,30),datetime.date(2026,11,5),datetime.date(2026,12,16)]
+pe_v=[24.50,29.40,24.91,28.51,25.01,20.12,18.90]
+fig,ax=plt.subplots(figsize=(W,5.4),dpi=200)
+ax.plot(pdates,pcl,color=NAVY,lw=1.7,zorder=3)
+ax.set_ylabel('GOOGL share price'); ax.set_ylim(100,440)
+ax.yaxis.set_major_formatter(FuncFormatter(lambda v,_:f'${int(v)}'))
+ax.grid(axis='y',color=GRID,lw=1,zorder=0)
+ax.annotate(f'${pcl[-1]:.0f}',(pdates[-1],pcl[-1]),xytext=(-2,8),textcoords='offset points',
+            ha='right',fontsize=10.5,fontweight='bold',color=NAVY,zorder=5,bbox=WB)
+ax2=ax.twinx(); ax2.spines['top'].set_visible(False)
+ax2.plot(pe_d,pe_v,color=ORANGE,lw=1.9,marker='o',ms=4.5,zorder=4)
+ax2.set_ylabel('forward P/E (next 12 months)',color=TORANGE); ax2.set_ylim(10,40)
+ax2.tick_params(axis='y',colors=TORANGE)
+ax2.yaxis.set_major_formatter(FuncFormatter(lambda v,_:f'{int(v)}x'))
+ax2.annotate('29x',(pe_d[1],pe_v[1]),xytext=(0,7),textcoords='offset points',ha='center',
+             fontsize=10,fontweight='bold',color=TORANGE,zorder=6,bbox=WB)
+ax2.annotate('19x',(pe_d[-1],pe_v[-1]),xytext=(2,-14),textcoords='offset points',ha='right',
+             fontsize=10,fontweight='bold',color=TORANGE,zorder=6,bbox=WB)
+head(fig,'A de-rate, not a downgrade',
+     'GOOGL price and its forward P/E. The multiple went from 29x to about 18x while forward EPS kept rising.',
+     'Price: LSEG, through Dec 16, 2026. Forward P/E at quarter-ends: TIKR/LSEG.')
+fig.subplots_adjust(left=0.085,right=0.915,top=0.805,bottom=0.12)
+fig.savefig(os.path.join(OUT,'chart1_derate.png'),facecolor='white'); plt.close(fig)
+
+# ======================================================================
+# 2. CDS: all widened, levels never met  (log scale)
+# ======================================================================
+gd,gv=cds_series('goog_cds_dec.xlsx'); od,ov=cds_series('oracle_cds_dec.xlsx'); cd,cv=cds_series('coreweave_cds_dec.xlsx')
+fig,ax=plt.subplots(figsize=(W,5.4),dpi=200)
+ax.plot(cd,cv,color=ORANGE,lw=1.9,zorder=4)
+ax.plot(od,ov,color=SLATE,lw=1.9,zorder=3)
+ax.plot(gd,gv,color=NAVY,lw=1.9,zorder=3)
+ax.set_yscale('log'); ax.set_ylim(40,1600)
+ax.set_yticks([50,100,200,400,800,1600])
+ax.yaxis.set_major_formatter(FuncFormatter(lambda v,_:f'{int(v)}'))
+ax.set_ylabel('5-year CDS spread, basis points (log)')
+ax.grid(axis='y',color=GRID,lw=1,zorder=0,which='major')
+for d,v,c,nm in [(cd,cv,ORANGE,f'CoreWeave  {cv[-1]:.0f}'),(od,ov,SLATE,f'Oracle  {ov[-1]:.0f}'),(gd,gv,NAVY,f'Google  {gv[-1]:.0f}')]:
+    ax.annotate(nm,(d[-1],v[-1]),xytext=(6,0),textcoords='offset points',va='center',
+                fontsize=10.5,fontweight='bold',color=c,zorder=6)
+ax.set_xlim(min(cd),cd[-1]+datetime.timedelta(days=55))
+head(fig,'They all widened. The levels never met.',
+     'Cost to insure five-year debt, basis points. All widened in the selloff; the baseline level is the signal.',
+     'LSEG CDS, 2026 (Google and CoreWeave bid spread, Oracle par mid).')
+fig.subplots_adjust(left=0.095,right=0.86,top=0.805,bottom=0.12)
+fig.savefig(os.path.join(OUT,'chart2_cds.png'),facecolor='white'); plt.close(fig)
+
+# ======================================================================
+# 3. Quarterly scoreboard: core softens, Cloud inflects
+# ======================================================================
+q=['Q4\'25','Q1\'26','Q2\'26','Q3\'26']
+svc=[41.9,45.3,41.8,40.7]; cld=[30.1,32.9,35.6,36.2]; srch=[17,19,17,12]
+x=np.arange(4)
+fig,ax=plt.subplots(figsize=(W,5.4),dpi=200)
+ax.plot(x,svc,color=NAVY,lw=2.4,marker='o',ms=6.5,zorder=5,label='Google Services op margin')
+ax.plot(x,cld,color=ORANGE,lw=2.4,marker='o',ms=6.5,zorder=5,label='Google Cloud op margin')
+for xi,v in zip(x,svc): ax.annotate(f'{v}%',(xi,v),xytext=(0,9),textcoords='offset points',ha='center',fontsize=10.2,fontweight='bold',color=NAVY,zorder=6,bbox=WB)
+for xi,v in zip(x,cld): ax.annotate(f'{v}%',(xi,v),xytext=(0,-17),textcoords='offset points',ha='center',fontsize=10.2,fontweight='bold',color=TORANGE,zorder=6,bbox=WB)
+ax.set_ylim(27,48); ax.set_yticks([30,35,40,45])
+ax.yaxis.set_major_formatter(FuncFormatter(lambda v,_:f'{int(v)}%'))
+ax.set_ylabel('operating margin')
+ax.grid(axis='y',color=GRID,lw=1,zorder=0)
+ax.set_xticks(x); ax.set_xticklabels(q); ax.set_xlim(-0.4,3.4)
+tr=ax.get_xaxis_transform()
+for xi,s in zip(x,srch):
+    ax.text(xi,-0.135,f'Search +{s}%',transform=tr,ha='center',va='top',fontsize=9.8,color=MUT)
+ax.legend(frameon=False,loc='upper left',bbox_to_anchor=(0.0,1.0),fontsize=10.5)
+head(fig,'The core softened. The second engine inflected.',
+     'Google Services operating margin rolled off its Q1 peak as Search slowed; Cloud margin climbed every quarter.',
+     'Alphabet quarterly earnings releases, Q4 2025 to Q3 2026.')
+fig.subplots_adjust(left=0.085,right=0.975,top=0.805,bottom=0.155)
+fig.savefig(os.path.join(OUT,'chart3_scoreboard.png'),facecolor='white'); plt.close(fig)
+
+# ======================================================================
+# 4. OCF vs capex vs FCF: the desert, then the inflection
+# ======================================================================
+yr=['2025A','2026E','2027E','2028E','2029E','2030E']
+ocf=[164.7,196.5,276.6,363.6,444.5,525.0]
+fcf=[73.3,-20.0,-60.7,-32.0,64.4,140.6]
+capex=[o-f for o,f in zip(ocf,fcf)]
+x=np.arange(6); w=0.40
+fig,ax=plt.subplots(figsize=(W,5.4),dpi=200)
+ax.bar(x-w/2-0.01,ocf,w,color=NAVY,label='Operating cash flow',zorder=3)
+ax.bar(x+w/2+0.01,capex,w,color=SLATE,label='Capex',zorder=3)
+ax.plot(x,fcf,color=ORANGE,lw=2.2,marker='o',ms=6,label='Free cash flow',zorder=5)
+ax.axhline(0,color=INK,lw=1)
+for xi,v in zip(x,fcf):
+    ax.annotate(f'{v:+.0f}',(xi,v),xytext=(0,-14 if v<0 else 8),textcoords='offset points',
+                ha='center',fontsize=9.6,fontweight='bold',color=TORANGE,zorder=6,bbox=WB)
+ax.set_ylim(-120,560); ax.set_yticks([-100,0,100,200,300,400,500])
+ax.yaxis.set_major_formatter(FuncFormatter(lambda v,_:f'${int(v)}B'))
+ax.set_ylabel('$ billion'); ax.set_xticks(x); ax.set_xticklabels(yr)
+ax.grid(axis='y',color=GRID,lw=1,zorder=0)
+ax.legend(frameon=False,loc='upper left',bbox_to_anchor=(0.0,1.0),fontsize=10)
+head(fig,'Free cash flow goes to a desert, then comes back',
+     'Operating cash flow keeps rising while capex front-loads. Consensus has FCF turning positive again in 2029.',
+     'TIKR/LSEG consensus, refreshed Dec 17, 2026. Capex shown as operating cash flow minus free cash flow.')
+fig.subplots_adjust(left=0.095,right=0.975,top=0.805,bottom=0.12)
+fig.savefig(os.path.join(OUT,'chart4_ocf_capex_fcf.png'),facecolor='white'); plt.close(fig)
+
+# ======================================================================
+# tables (Darren's table() helper)
+# ======================================================================
+AL={'l':'left','r':'right','c':'center'}
+def table(fname,title,subtitle,cols,rows,widths,source,aligns,
+          row_h=0.060,head_h=0.064,title_h=0.142,src_h=0.052,fig_w=9.0,highlight=None):
+    body=sum(r.get('h',1) for r in rows)*row_h; total=title_h+head_h+body+src_h; fig_h=total*7.4
+    fig=plt.figure(figsize=(fig_w,fig_h),dpi=200); ax=fig.add_axes([0,0,1,1]); ax.set_xlim(0,1); ax.set_ylim(0,1); ax.axis('off')
+    Y=lambda v: v/total; PAD=0.026
+    def band(y,h,fc,z=2): ax.add_patch(Rectangle((0,Y(y)),1,h/total,facecolor=fc,edgecolor='none',zorder=z))
+    band(total-title_h,title_h,NAVY)
+    ax.text(PAD,Y(total-title_h*0.40),title,fontsize=16,fontweight='bold',color='white',va='center',zorder=4)
+    ax.text(PAD,Y(total-title_h*0.79),subtitle,fontsize=10.2,color=SUB,va='center',zorder=4)
+    hy=total-title_h-head_h; band(hy,head_h,HEADROW); x=PAD
+    for c,wd,a in zip(cols,widths,aligns):
+        xa={'l':x,'r':x+wd-PAD,'c':x+wd/2}[a]
+        ax.text(xa,Y(hy+head_h/2),c,fontsize=10.6,fontweight='bold',color='white',va='center',ha=AL[a],zorder=4); x+=wd
+    yy=hy
+    for i,r in enumerate(rows):
+        h=r.get('h',1)*row_h; yy-=h; hl=(highlight is not None and i==highlight)
+        band(yy,h,PEACH if hl else (BAND if i%2==0 else '#ffffff'))
+        x=PAD
+        for j,(cell,wd,a) in enumerate(zip(r['cells'],widths,aligns)):
+            xa={'l':x,'r':x+wd-PAD,'c':x+wd/2}[a]
+            ax.text(xa,Y(yy+h/2),cell,fontsize=10.4,fontweight='bold' if j==0 else 'normal',
+                    color=INK if j==0 else (TORANGE if hl else INK),va='center',ha=AL[a],zorder=4,linespacing=1.45); x+=wd
+        if i<len(rows)-1: ax.plot([0,1],[Y(yy),Y(yy)],color='#e2e9f1',lw=0.9,zorder=3)
+    band(0,src_h,'#ffffff'); ax.plot([0,1],[Y(src_h),Y(src_h)],color='#dfe6ef',lw=1.0,zorder=3)
+    ax.text(PAD,Y(src_h/2),source,fontsize=9.0,color=MUT,style='italic',va='center',zorder=4)
+    fig.savefig(fname,facecolor='white'); plt.close(fig); print('wrote',fname)
+
+table(os.path.join(OUT,'table_guarantees.png'),
+ 'The builder guarantees its power. The shovel guarantees its buyers.',
+ 'Off-balance-sheet credit support, latest 10-Qs. Same instrument, aimed opposite ways.',
+ ['','Credit guarantees','vs revenue','Biggest single line'],
+ [{'cells':['Alphabet','~$71B\ncredit derivatives + financial guarantees','~14%','$10B to Crux AI\n(its own data-center JV)'],'h':1.6},
+  {'cells':['NVIDIA','$118.0B\ncredit-support guarantees','~a quarter-plus','$105B to SB Energy\n(a customer it backstops)'],'h':1.6}],
+ [0.15,0.37,0.17,0.31],
+ 'Alphabet Q3 2026 10-Q; NVIDIA Q3 FY27 10-Q (filed Dec 9, 2026).',
+ ['l','l','l','l'],highlight=0)
+
+table(os.path.join(OUT,'table_ledger.png'),
+ 'The ledger: what I grade, and the line',
+ 'All disclosed numbers. The kill-switch is Services margin; the rest confirm or deny it.',
+ ['Rule','Latest','The line','Check by'],
+ [{'cells':['Services op margin','40.7%','sell if <38% for two straight quarters','each print'],'h':1.2},
+  {'cells':['Search revenue growth','+12%','sell if \u226410% with margin still falling','each print'],'h':1.2},
+  {'cells':['Paid-clicks value change','+8%','confirms the bear if it keeps sliding','each print'],'h':1.2},
+  {'cells':['Cloud op margin','36.2%','a TPU-mix dip is optionality; flag a break <30%','each print'],'h':1.2},
+  {'cells':['2027 capex guide','~$337B','fine from strength; worry only with margins falling','Feb 3, 2027'],'h':1.2},
+  {'cells':['Google 5-year CDS','~90bp','flag if it sustains >150bp','ongoing'],'h':1.2}],
+ [0.27,0.11,0.44,0.18],
+ 'Latest readings: Alphabet filings/calls and LSEG CDS. Thresholds are the author\u2019s.',
+ ['l','l','l','l'])
+print('done')
