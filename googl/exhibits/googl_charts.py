@@ -67,32 +67,34 @@ def cds_series(path):
 
 OUT=HERE
 # ======================================================================
-# 1. The de-rate: price down, multiple down more, estimates up
+# 1. The de-rate: forward EBITDA estimate UP, EV/EBITDA multiple DOWN
+#    (NTM EBITDA implied from EV and the published NTM EV/EBITDA at each date)
 # ======================================================================
-pdates,pcl=price_series('Goog_5y.xlsx')
-pe_d=[datetime.date(2025,9,30),datetime.date(2025,12,31),datetime.date(2026,3,31),
-      datetime.date(2026,6,30),datetime.date(2026,9,30),datetime.date(2026,11,5),datetime.date(2026,12,16)]
-pe_v=[24.50,29.40,24.91,28.51,25.01,20.12,18.90]
+D=datetime.date
+dts=[D(2025,9,30),D(2025,12,31),D(2026,3,31),D(2026,6,30),D(2026,9,30),D(2026,11,5),D(2026,12,16)]
+evx=[15.1,18.2,15.7,17.8,15.6,11.9,10.6]         # NTM EV/EBITDA
+ebd=[190,205,218,240,264,283,295]                # forward (NTM) EBITDA, $B
 fig,ax=plt.subplots(figsize=(W,5.4),dpi=200)
-ax.plot(pdates,pcl,color=NAVY,lw=1.7,zorder=3)
-ax.set_ylabel('GOOGL share price'); ax.set_ylim(100,440)
-ax.yaxis.set_major_formatter(FuncFormatter(lambda v,_:f'${int(v)}'))
+ax.plot(dts,ebd,color=NAVY,lw=2.3,marker='o',ms=5.5,zorder=4,label='Forward EBITDA estimate (left)')
+ax.set_ylabel('forward EBITDA estimate',color=NAVY); ax.set_ylim(150,330)
+ax.yaxis.set_major_formatter(FuncFormatter(lambda v,_:f'${int(v)}B'))
 ax.grid(axis='y',color=GRID,lw=1,zorder=0)
-ax.annotate(f'${pcl[-1]:.0f}',(pdates[-1],pcl[-1]),xytext=(-2,8),textcoords='offset points',
-            ha='right',fontsize=10.5,fontweight='bold',color=NAVY,zorder=5,bbox=WB)
+ax.annotate(f'${ebd[-1]}B',(dts[-1],ebd[-1]),xytext=(-4,9),textcoords='offset points',ha='right',
+            fontsize=10,fontweight='bold',color=NAVY,zorder=6,bbox=WB)
 ax2=ax.twinx(); ax2.spines['top'].set_visible(False)
-ax2.plot(pe_d,pe_v,color=ORANGE,lw=1.9,marker='o',ms=4.5,zorder=4)
-ax2.set_ylabel('forward P/E (next 12 months)',color=TORANGE); ax2.set_ylim(10,40)
-ax2.tick_params(axis='y',colors=TORANGE)
-ax2.yaxis.set_major_formatter(FuncFormatter(lambda v,_:f'{int(v)}x'))
-ax2.annotate('29x',(pe_d[1],pe_v[1]),xytext=(0,7),textcoords='offset points',ha='center',
+ax2.plot(dts,evx,color=ORANGE,lw=2.3,marker='o',ms=5.5,zorder=5,label='EV/EBITDA multiple (right)')
+ax2.set_ylabel('EV/EBITDA (next 12 months)',color=TORANGE); ax2.set_ylim(8,22)
+ax2.tick_params(axis='y',colors=TORANGE); ax2.yaxis.set_major_formatter(FuncFormatter(lambda v,_:f'{int(v)}x'))
+ax2.annotate('18x',(dts[1],evx[1]),xytext=(0,8),textcoords='offset points',ha='center',
              fontsize=10,fontweight='bold',color=TORANGE,zorder=6,bbox=WB)
-ax2.annotate('19x',(pe_d[-1],pe_v[-1]),xytext=(2,-14),textcoords='offset points',ha='right',
+ax2.annotate('~10x',(dts[-1],evx[-1]),xytext=(-4,-15),textcoords='offset points',ha='right',
              fontsize=10,fontweight='bold',color=TORANGE,zorder=6,bbox=WB)
-head(fig,'A de-rate, not a downgrade',
-     'GOOGL price and its forward P/E. The multiple went from 29x to about 18x while forward EPS kept rising.',
-     'Price: LSEG, through Dec 16, 2026. Forward P/E at quarter-ends: TIKR/LSEG.')
-fig.subplots_adjust(left=0.085,right=0.915,top=0.805,bottom=0.12)
+l1,la1=ax.get_legend_handles_labels(); l2,la2=ax2.get_legend_handles_labels()
+ax.legend(l1+l2,la1+la2,frameon=False,loc='upper left',bbox_to_anchor=(0.0,1.0),fontsize=10)
+head(fig,'The estimate rose. The multiple fell.',
+     'Forward EBITDA kept climbing while the EV/EBITDA multiple fell from 18x to about 10x.',
+     'TIKR/LSEG forward EBITDA and EV/EBITDA at quarter-ends; current at the Dec 16, 2026 close.')
+fig.subplots_adjust(left=0.095,right=0.905,top=0.805,bottom=0.12)
 fig.savefig(os.path.join(OUT,'chart1_derate.png'),facecolor='white'); plt.close(fig)
 
 # ======================================================================
