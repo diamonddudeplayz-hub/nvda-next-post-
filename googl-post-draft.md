@@ -4,7 +4,7 @@
 
 I sold most of my NVIDIA position at around $200 this quarter. The last post has the full reason and the ledger behind it ([2027 Is Already Paid For. Nobody Has Signed for 2028.](https://darrenleung1.substack.com/p/2027-is-already-paid-for-nobody-has)), and it named what I kept: cash, Wheaton, and Google. This is the deep-dive on the Google half. I own Alphabet at around $265, roughly 10x next year's EBITDA, because the de-rate prices a Search collapse its own usage data contradicts.
 
-The whole call is one question: as search shifts to AI answers, does Google still turn a query into money? People still search, at 91% of the world's queries and rising, so usage was never the worry. The open question is conversion, and Google's agents are how it is trying to close it. Cloud holds up the floor. The reason to own the stock is the core cash cow converting AI usage into revenue, and that is the number I am underwriting.
+The whole call comes down to one thing: whether Google still turns a query into money as search shifts to AI answers. People still search, at 91% of the world's queries and rising, so usage was never the worry. The open question is conversion, and Google's agents are how it is trying to close it. Cloud holds up the floor. The reason to own the stock is the core cash cow converting AI usage into revenue, and that is the number I am underwriting.
 
 I used to watch Google's TPU as the risk to the chip I owned. I sold the chip for the reasons in that post, the credit tape and the governance shock. I bought the thing doing the eating.
 
@@ -49,7 +49,7 @@ A fair reader stops me here. Google has signed up for a mountain of forward spen
 | Future payments on leases not yet commenced | $130.5B |
 | Cloud revenue backlog (the contracted demand side) | $567.7B |
 
-Against roughly $403 billion of 2025 revenue, that is real. Where I agree with the bear: the option to be wrong is expensive here, and the filing is the bear case in the company's own words. Where I do not: the demand side of it is contracted, $567.7 billion of Cloud backlog spread across a wide enterprise base, which is a different animal from a guarantee concentrated in two or three customers. The spend is large. The counterparty risk behind it is diversified.
+Against roughly $403 billion of 2025 revenue, that is real. Where I agree with the bear: the option to be wrong is expensive here, and the filing is the bear case in the company's own words. Where I do not: the demand side of it is contracted, $567.7 billion of Cloud backlog spread across a wide enterprise base, which is a different animal from a guarantee concentrated in two or three customers. The spend is large, and the demand contracted against it is spread wide.
 
 [NEED: the "Google ~$98B / ~19% of revenue vs NVIDIA ~32%" guarantee comparison from your thesis anchor is not in the googl folder. The folder has Google's $924.4B purchase commitments and a prior reference to NVIDIA's ~$118B of guarantees plus ~$99B of stakes, but no $98B Google figure, no 19%, and no 32%. Give me the source and I will build the small table you described; until then I have used the filed commitments instead.]
 
@@ -57,7 +57,7 @@ Against roughly $403 billion of 2025 revenue, that is real. Where I agree with t
 
 Two arguments against this are strong enough that I track them as the whole call.
 
-**One: AI answers erode the money per query.** This is not a future risk. It is in the Q3 print. Search sessions grew about 36% year on year while paid clicks grew only 9 to 10%, and AI Overviews reached 79% of US results, up from 35% a quarter earlier (Wells Fargo, October 29, 2026). That spread is revenue-per-session falling inside Google's own funnel. Google Services operating margin printed 40.7% against a roughly 43.5% estimate, and JPMorgan tied it straight to the format: "AI Mode lags traditional search in both coverage and ad load, resulting in lower overall monetization" (JPMorgan, October 29, 2026).
+**One: AI answers erode the money per query.** This is not a future risk. It is in the Q3 print. Search sessions grew about 36% year on year while paid clicks grew only 9 to 10%. AI Overviews reached 79% of US results, up from 35% a quarter earlier (Wells Fargo, October 29, 2026). That spread is revenue-per-session falling inside Google's own funnel. Google Services operating margin printed 40.7% against a roughly 43.5% estimate, and JPMorgan tied it straight to the format: "AI Mode lags traditional search in both coverage and ad load, resulting in lower overall monetization" (JPMorgan, October 29, 2026).
 
 The red-team I commissioned sized the damage. The matrix below is operating-income impact, after a generous $9 billion cost offset from cheaper TPU-based serving, by the share of commercial queries that move to AI answers and the haircut to revenue per query:
 
@@ -73,11 +73,15 @@ The bottom-right corner is about a quarter of Search's operating income. I agree
 
 ## Why I still hold
 
-Because the reason to own this is the core cash cow converting AI usage into revenue, and that engine is working. Search is the highest-margin profit pool Google has, and the AI transition changes the format of the answer while the user stays on Google either way. Google is now placing ads inside AI Overviews and AI Mode, has taken that monetization international for the first time, runs multiturn ads, and is building shopping that an agent completes on its own surfaces (agentic commerce across hundreds of thousands of merchants; Gemini's "Tasks" consumer agent, Morgan Stanley, November 18, 2026).
+The reason to own this is the core cash cow converting AI usage into revenue, and that engine is working. Search is the highest-margin profit pool Google has, and the AI transition changes the format of the answer while the user stays on Google either way. The job is to hold the money per query through that shift, and Google has to keep pushing on every surface to do it: ads inside AI Overviews and AI Mode, that monetization taken international for the first time, multiturn ads, Direct Offers, and shopping an agent can finish on Google's own properties.
 
-Management says sponsored-versus-organic click-through in AI Mode is "already similar" (Q3 2026 call, October 28, 2026), and AI Mode queries run about 3x longer with more commercial intent. If the agents convert those queries toward parity, the cash cow keeps minting, and that is the return I am actually underwriting.
+None of that is proof yet. Management says sponsored-versus-organic click-through in AI Mode is "already similar" (Q3 2026 call, October 28, 2026), and AI Mode queries run about 3x longer with more commercial intent, but the earnings prints are where I find out whether it converts, and the first real reads land across H1 2027.
 
-Cloud holds up the floor beneath that bet. I pay the multiple on consolidated EBITDA, which is diversified, so a Search dent does not set the price on its own. Run the red-team's own Search bear through the group number:
+The cost side helps, with a limit worth stating. Google's own silicon and a falling cost per token lower what it pays to serve Search and Gemini, which supports the margin and doubles as the hedge against NVIDIA's pricing. But revenue per query runs roughly 12x the cost per query, so trimming the serving bill cannot rescue a revenue break. The savings are an order of magnitude smaller than the revenue at stake. I take cheaper compute as a margin tailwind and the NVIDIA hedge, and I do not lean on it as the defense.
+
+At $265 you pay less than the business is doing. On EV/EBITDA, the one lens that needs neither a capex forecast nor a discount rate, Google trades near 10x next year. Its own range over the prior two years was 14 to 16x, on EBITDA now compounding in the low 30s percent. The reverse-DCF is blunter: at this price the model implies growth fades to roughly zero, between about −2% and +2% a year, once the current buildout decade is behind it. For a franchise with a frontier model, the number-two cloud and a merchant-silicon line, that is paying for a business that quits growing, and it puts Cloud and TPU in the stock at almost no premium.
+
+The floor holds even if the core cracks. I pay that multiple on consolidated EBITDA, which is diversified, so run the red-team's own Search bear through the group number:
 
 | FY27 EBITDA scenario | EBITDA | EV/EBITDA at $265 |
 |---|---|---|
@@ -85,9 +89,7 @@ Cloud holds up the floor beneath that bet. I pay the multiple on consolidated EB
 | Moderate Search bear | ~$289B | ~10.9x |
 | Severe Search bear | ~$260B | ~12.2x |
 
-Even in the severe case, Google trades around 12x, below its own 14 to 16x range of the past two years and below Microsoft near 15x. Cloud compounding over 90% offsets a Search dent at the group level, so the cheapness carries a cushion against the exact risk the bear names.
-
-Underneath both is the breadth: Google earns from the AI build wherever the value lands, in the silicon, the models, the cloud, and the ad surface if the agents convert. I am holding to come out the far side with the core still converting, watching the returns on that internal build, and sizing it so a flush to $210 is an add.
+Even in the severe case Google trades around 12x, below its own history and below Microsoft near 15x. Cloud compounding over 90% offsets a Search dent at the group level, which is what holds that floor. I am holding to come out the far side with the core still converting, watching the returns on that internal build, and sizing it so a flush to $210 is an add.
 
 ## The ledger
 
@@ -117,7 +119,7 @@ I sold the shovel because I could no longer price the loans stacked behind it. I
 
 **The de-rate.** NTM P/E 29.4x (Dec 31, 2025) → 20.1x (Nov 5, 2026) on rising forward EPS; NTM EV/EBITDA 18.2x → 11.9x over the same window. Multiple compression with estimates holding.
 
-**Cash flow (from the table above).** Operating cash flow 2025A $164.7B → 2029E $444.5B. Implied capex ~$217B (26) → ~$337B (27) → ~$396B (28) → ~$380B (29). Free cash flow −$20.0B (26), −$60.7B (27), −$31.9B (28), +$64.4B (29), +$140.6B (30). Capex estimate dispersion is wide in the out-years (FY29 range $117B–$461B, 7–8 analysts), so the 2028-peak-then-decline path is the thinnest part of the set; a blended path keeps capex closer to a $310–320B plateau. The reverse-DCF fair value centers around $300–340 on the favorable capex file and a 10% rate, and around $250–285 once you blend the capex files and use an 11% CAPM rate. The value case I lean on is EV/EBITDA, which does not use the capex file or a discount rate.
+**Cash flow (from the table above).** Operating cash flow 2025A $164.7B → 2029E $444.5B. Implied capex ~$217B (26) → ~$337B (27) → ~$396B (28) → ~$380B (29). Free cash flow −$20.0B (26), −$60.7B (27), −$31.9B (28), +$64.4B (29), +$140.6B (30). Capex estimate dispersion is wide in the out-years (FY29 range $117B–$461B, 7–8 analysts), so the 2028-peak-then-decline path is the thinnest part of the set; a blended path keeps capex closer to a $310–320B plateau. The reverse-DCF fair value centers around $300–340 on the favorable capex file and a 10% rate, and around $250–285 once you blend the capex files and use an 11% CAPM rate; terminal value is 60–71% of that EV, so it is sensitive to both. The reverse read is the more robust half: at $265 the implied perpetual growth after the explicit decade is −2.4% at a 9% rate, −0.1% at 10%, +1.9% at 11% (about +1.5–3% on the blended capex path), i.e. GDP-ish at best. The value case I lean on is EV/EBITDA, which uses neither the capex file nor a discount rate.
 
 **Q3 2026 (10-Q filed Oct 29, 2026; call Oct 28, 2026).** Revenue $127.6B (+25%); operating income $40.6B (+30%); operating margin 31.8%. Services revenue $96.3B (+11%), op income $39.2B, margin 40.7%. Search $63.3B (+12%, decelerated from +17% in Q2). Cloud $30.7B (+103%), op income $11.1B, margin 36.2% (from 23.7%). OI&E −$8.2B in Q3 on a SpaceX markdown; nine-month OI&E +$127.5B. Q3 capex $51.4B; Q3 free cash flow −$9.1B. Cash + securities $265.1B; long-term debt $125.1B; new mandatory convertible preferred $18.0B at 6.25%. Buybacks $39.8B (9mo'25) → $0 (9mo'26); stock issued +$42.9B; net debt issued ~+$79B.
 
@@ -126,6 +128,8 @@ I sold the shovel because I could no longer price the loans stacked behind it. I
 **Alt-data (BofA, Nov 13, 2026).** Google global search share 91.0%, +100bps y/y (US 85.5%); web visits +4% y/y to 2.9bn/day. ChatGPT −2% y/y to 195mn/day, about 7% of Google's US web visits and flat month on month. Gemini mobile DAUs 158mn (+244% y/y). BofA's framing: the Search debate "shifts from query growth to monetization."
 
 **Bear notes.** Wells Fargo (Oct 29, 2026): sessions +36% vs paid clicks +9–10%; AI Overviews 79% of US results, up from 35% in Q2. JPMorgan (Oct 29, 2026): "AI Mode lags traditional search in both coverage and ad load, resulting in lower overall monetization"; Services margin 40.7% vs 43.5% estimate.
+
+**Search cost defense, sized (red-team model).** Search ad pool ~$220B; the serving/compute cost TPU efficiency can bend is ~$18B. Revenue per query is ~12x cost per query. A ~50% TPU-driven cut in serving cost saves ~$9B, against operating-income hits of ~$20–60B once revenue-per-query falls on a meaningful share of commercial queries. The cost lever is roughly an order of magnitude smaller than the revenue at stake.
 
 **Commitments (10-Q).** $924.4B material purchase commitments ($213.4B within 12 months); $130.5B leases not yet commenced (terms up to 26 years); revenue backlog $567.7B, of which $560.8B is Cloud.
 
