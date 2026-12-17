@@ -2,7 +2,7 @@
 
 *I sold NVIDIA and bought Alphabet at the 52-week low. The de-rate prices a Search collapse the usage data does not show. I am wrong if the money Google earns per search keeps falling while its Services margin erodes.*
 
-I sold most of my NVIDIA position at around $200 this quarter. The last post has the full reason and the ledger behind it ([2027 Is Already Paid For. Nobody Has Signed for 2028.](https://darrenleung1.substack.com/p/2027-is-already-paid-for-nobody-has)), and it named what I kept: cash, Wheaton, and Google. This is the deep-dive on the Google half. I own Alphabet at around $265, roughly 10x next year's EBITDA, because the de-rate prices a Search collapse its own usage data contradicts.
+I sold most of my NVIDIA position at around $200 this quarter. The last post has the full reason and the ledger behind it ([2027 Is Already Paid For. Nobody Has Signed for 2028.](https://darrenleung1.substack.com/p/2027-is-already-paid-for-nobody-has)), and it named what I kept: cash, Wheaton, and Google. This is the deep-dive on that last one. I own Alphabet at around $265, near 10x next year's EBITDA, because the de-rate prices a Search collapse its own usage data contradicts.
 
 The whole call comes down to one thing: whether Google still turns a query into money as search shifts to AI answers. People still search, at 91% of the world's queries and rising, so usage was never the worry. The open question is conversion, and Google's agents are how it is trying to close it. The reason to own the stock is the core cash cow converting AI usage into revenue, and that is the number I am underwriting.
 
@@ -40,7 +40,7 @@ The number this turns on is coverage: operating cash flow already funds about 90
 
 ## The obvious objection: Google carries commitments too
 
-A fair reader stops me here. Google has signed up for a mountain of forward spend, and if AI ROI disappoints that is a bill with no owner cash behind it and buybacks already off. Its own 10-Q lays it out:
+Google has signed up for a mountain of forward spend, and if AI ROI disappoints that is a bill with no owner cash behind it and buybacks already off. Its own 10-Q lays it out:
 
 | Forward commitment (Alphabet Q3 2026 10-Q, filed Oct 29, 2026) | Amount |
 |---|---|
@@ -98,7 +98,7 @@ Even in the severe case Google trades around 12x, below its own history and belo
 
 ## The ledger
 
-Five rules, in Google's own disclosures. The kill-switch moved this quarter: I was watching global search share, which stays green on volume while the money per query bleeds. I track the disclosed money now. Lines are my proposed set, graded as written.
+Five rules, in Google's own disclosures. The kill-switch moved this quarter: I was watching global search share, which stays green on volume while the money per query bleeds. I track the disclosed money now, in the lines below, graded as written.
 
 | Rule | Latest reading | Line | Check by |
 |---|---|---|---|
