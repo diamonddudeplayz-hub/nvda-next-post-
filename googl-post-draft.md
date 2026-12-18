@@ -1,6 +1,6 @@
 # I Own the Builder That Can Pay for Its Own Chips
 
-*I sold NVIDIA and bought Alphabet near its 52-week low. The de-rate prices a Search collapse the usage data doesn't show, the one bet that decides it. I'm wrong if money-per-search keeps falling while Services margin erodes.*
+*I sold NVIDIA and bought Alphabet near its 52-week low. The de-rate prices a Search problem the usage data doesn't show. Whether it's real depends on money per search, so I own a starter. I'm wrong if money-per-search keeps falling while Services margin erodes.*
 
 I sold most of my NVIDIA position at around $200 this quarter. The last post has the full reason and the ledger ([2027 Is Already Paid For. Nobody Has Signed for 2028.](https://darrenleung1.substack.com/p/2027-is-already-paid-for-nobody-has)), and it named what I kept: cash, Wheaton, and Google. I used to watch Google's TPU as the risk to the chip I owned. I sold the chip, for the reasons in that post, and bought the thing doing the eating, at around $266 and near 10x next year's EBITDA.
 
@@ -70,7 +70,7 @@ None of that is proof yet. Management says sponsored-versus-organic click-throug
 The next three prints are the clock, and each strips away one confound.
 
 - **Q4, early February:** do the AI Mode ads Google just scaled, international and multiturn, pull paid-click growth back above the 8% it printed in Q3?
-- **Q1, late April:** laps the +19% peak of early 2026 and still carries the EU de minimis and FX drags, so read the total company constant-currency line only.
+- **Q1, late April:** laps the +19% peak of early 2026 and still carries the EU de minimis and FX drags, so judge it on the total-company constant-currency line before reading a Search drop as a break.
 - **Q2, late July:** the real test. AI Overviews have run at scale for most of a year, so does Services margin hold above 39% through it?
 
 The genuinely clean comp waits for the EU de minimis to lap in Q3 2027.
