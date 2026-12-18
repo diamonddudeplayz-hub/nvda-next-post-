@@ -174,6 +174,33 @@ fig.subplots_adjust(left=0.095,right=0.975,top=0.805,bottom=0.12)
 fig.savefig(os.path.join(OUT,'chart4_ocf_capex_fcf.png'),facecolor='white'); plt.close(fig)
 
 # ======================================================================
+# 5. Google came down to the market: GOOG vs S&P forward P/E
+# ======================================================================
+import csv
+_rows=list(csv.reader(open(R('spy_pe_10y.csv'))))[1:]
+spd=[(datetime.date.fromisoformat(r[0]),float(r[2])) for r in _rows if r[2]]
+spd=[(d,v) for d,v in spd if d>=datetime.date(2025,6,1)]
+gd=[datetime.date(2025,9,30),datetime.date(2025,12,31),datetime.date(2026,3,31),datetime.date(2026,6,30),datetime.date(2026,9,30),datetime.date(2026,11,5),datetime.date(2026,12,16)]
+gv=[24.5,29.4,24.9,28.5,25.0,20.1,18.9]
+fig,ax=plt.subplots(figsize=(W,5.4),dpi=200)
+ax.plot([d for d,_ in spd],[v for _,v in spd],color=SLATE,lw=2.0,zorder=3,label='S&P 500 forward P/E')
+ax.plot(gd,gv,color=NAVY,lw=2.3,marker='o',ms=6,zorder=5,label='Google forward P/E')
+ax.annotate('a 15–30% premium',(datetime.date(2026,6,30),28.5),xytext=(-6,8),textcoords='offset points',
+            ha='right',fontsize=10.5,fontweight='bold',color=NAVY,zorder=6,bbox=WB)
+ax.annotate('in line',(gd[-1],gv[-1]),xytext=(-4,-16),textcoords='offset points',ha='right',
+            fontsize=10.5,fontweight='bold',color=NAVY,zorder=6,bbox=WB)
+ax.set_ylim(16,32); ax.set_yticks([16,20,24,28,32])
+ax.yaxis.set_major_formatter(FuncFormatter(lambda v,_:f'{int(v)}x'))
+ax.set_ylabel('forward P/E (next 12 months)')
+ax.grid(axis='y',color=GRID,lw=1,zorder=0)
+ax.legend(frameon=False,loc='lower left',bbox_to_anchor=(0.0,0.0),fontsize=10.5)
+head(fig,'Google came down to the market',
+     'Forward P/E. The market re-rated on rates, from 25x to 19x; Google gave back its premium on top.',
+     'S&P 500: LSEG daily forward P/E. Google: TIKR/LSEG forward P/E at quarter-ends.')
+fig.subplots_adjust(left=0.085,right=0.975,top=0.805,bottom=0.12)
+fig.savefig(os.path.join(OUT,'chart5_premium.png'),facecolor='white'); plt.close(fig)
+
+# ======================================================================
 # tables (Darren's table() helper)
 # ======================================================================
 AL={'l':'left','r':'right','c':'center'}

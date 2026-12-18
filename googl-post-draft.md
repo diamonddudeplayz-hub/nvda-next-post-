@@ -1,6 +1,6 @@
 # I Own the Builder That Can Pay for Its Own Chips
 
-*I sold NVIDIA and bought Alphabet. The market de-rated it on a Search-monetization fear; the usage data holds, so the bet is whether the money-per-search does. Fairly valued on today's cash flows, a re-rate if it holds, which is why I own a starter. I'm wrong if money-per-search keeps falling while Services margin erodes.*
+*I sold NVIDIA and bought Alphabet. Rates re-rated the whole market; Google also gave back its premium, on a Search-monetization fear the usage data contradicts. Fairly valued on the cash flows, a re-rate if monetization holds, which is why I own a starter. I'm wrong if money-per-search keeps falling while Services margin erodes.*
 
 I sold most of my NVIDIA position at around $200 this quarter. The last post has the full reason and the ledger ([2027 Is Already Paid For. Nobody Has Signed for 2028.](https://darrenleung1.substack.com/p/2027-is-already-paid-for-nobody-has)), and it named what I kept: cash, Wheaton, and Google. I used to watch Google's TPU as the risk to the chip I owned. I sold the chip, for the reasons in that post, and bought the thing doing the eating, at around $266 and near 10x next year's EBITDA.
 
@@ -75,7 +75,9 @@ Services margin rolled off its Q1 peak as Search decelerated while Cloud's climb
 
 The cost side helps, within a limit. Google's own silicon and a falling cost per token lower what it pays to serve Search and Gemini, which doubles as the NVIDIA hedge. But revenue per query runs roughly 12x the cost per query, so trimming the serving bill cannot rescue a revenue break. I treat cheaper compute as a tailwind and never as the defense.
 
-At $266 the multiple is near 10x forward EV/EBITDA. Its range the prior two years was 14 to 16x. But that 10x is before the depreciation of the build, which is why the same price is 17.8x on earnings. Some of the de-rate is rates; the whole complex came down as the Fed turned hawkish. But Google fell 35% off its high. Microsoft fell 13% and Meta 28%, so most of this one is Google-specific. On a blended-capex DCF the fair value is $250 to $285, about where it trades, so it is fairly valued on the cash flows; the cheapness has to come from growth earning the multiple back, which is the Search bet again.
+At $266 the multiple is near 10x forward EV/EBITDA. Its range the prior two years was 14 to 16x. But that 10x is before the depreciation of the build, which is why the same price is 17.8x on earnings. Most of that de-rate is rates. The S&P's own forward P/E fell from 25.5x at the end of 2025 to 18.8x now as the Fed turned hawkish. Google's premium to the market went from about 1.15x to 1.0x over the same stretch, so it gave back its premium on top, but the bulk of the compression is the market. The Search-specific part is that lost premium, and Google re-earns it if monetization holds. On a blended-capex DCF the fair value is $250 to $285, about where it trades, so it is fairly valued on the cash flows; the cheapness has to come from growth earning the multiple back, which is the Search bet again.
+
+![Google came down to the market: GOOG vs S&P forward P/E](googl/exhibits/chart5_premium.png)
 
 I am holding to come out the far side with the core still converting, and sizing it so a flush to $210 is an add.
 
