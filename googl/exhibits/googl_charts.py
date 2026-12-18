@@ -201,6 +201,29 @@ fig.subplots_adjust(left=0.085,right=0.975,top=0.805,bottom=0.12)
 fig.savefig(os.path.join(OUT,'chart5_premium.png'),facecolor='white'); plt.close(fig)
 
 # ======================================================================
+# 6. The whole group de-rated: forward EV/EBITDA, mega-caps
+# ======================================================================
+_m=[r for r in csv.reader(open(R('multiples_10y.csv'))) if r and r[0][:2]=='20']
+def col(i): return [(datetime.date.fromisoformat(r[0]),float(r[i])) for r in _m if r[i]]
+series={'Google':(col(8),NAVY,2.6),'Microsoft':(col(6),ORANGE,1.9),'Amazon':(col(4),'#9aa7b8',1.9),'Meta':(col(2),SLATE,1.9)}
+fig,ax=plt.subplots(figsize=(W,5.4),dpi=200)
+for nm,(s,c,lw) in series.items():
+    s=[(d,v) for d,v in s if d>=datetime.date(2021,1,1)]
+    ax.plot([d for d,_ in s],[v for _,v in s],color=c,lw=lw,zorder=5 if nm=='Google' else 3)
+    d,v=s[-1]; ax.annotate(f'{nm} {v:.0f}x',(d,v),xytext=(6,0),textcoords='offset points',va='center',
+                           fontsize=10,fontweight='bold',color=c,zorder=6)
+ax.set_ylim(6,26); ax.set_yticks([6,10,14,18,22,26])
+ax.yaxis.set_major_formatter(FuncFormatter(lambda v,_:f'{int(v)}x'))
+ax.set_ylabel('forward EV/EBITDA (next 12 months)')
+ax.grid(axis='y',color=GRID,lw=1,zorder=0)
+ax.set_xlim(datetime.date(2021,1,1),datetime.date(2027,7,1))
+head(fig,'The whole group de-rated. Google sits below Microsoft.',
+     'Forward EV/EBITDA for the mega-caps. All came down on rates; Google now trades under Microsoft.',
+     'LSEG daily forward EV/EBITDA, monthly points.')
+fig.subplots_adjust(left=0.085,right=0.88,top=0.805,bottom=0.09)
+fig.savefig(os.path.join(OUT,'chart6_peers.png'),facecolor='white'); plt.close(fig)
+
+# ======================================================================
 # tables (Darren's table() helper)
 # ======================================================================
 AL={'l':'left','r':'right','c':'center'}
