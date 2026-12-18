@@ -79,8 +79,6 @@ At $266 the multiple is near 10x forward EV/EBITDA. Its range the prior two year
 
 ![Google came down to the market: GOOG vs S&P forward P/E](googl/exhibits/chart5_premium.png)
 
-![The mega-caps all de-rated; Google trades below Microsoft](googl/exhibits/chart6_peers.png)
-
 I am holding to come out the far side with the core still converting, and sizing it so a flush to $210 is an add.
 
 ## The ledger
