@@ -8,21 +8,21 @@ It comes down to one thing: whether Google still turns a query into money as sea
 
 ## The short version
 
-- **What the market fears:** AI assistants answer the query, Google's biggest profit pool stops converting to revenue, and the $1 trillion-plus committed to data centers never earns its keep.
-- **What I think:** Google is exiting a Search slowdown with more share than it went in with (91% globally, +100bps y/y), so usage was never the risk. The live question is conversion, and Google is pushing ads and agents into AI Mode to close it.
-- **The one number:** forward EV/EBITDA fell from 18x to about 10x while the EBITDA estimate kept climbing, and the estimate held through December. The multiple fell on the market's doubt that it converts, before the prints settle it.
-- **What I hold:** a starter at the 52-week low, sized as core, unlevered, with powder for a flush toward $230 to $240.
-- **What would make me sell:** Google Services operating margin keeps sliding and Search revenue growth keeps slowing through H1 2027, with the monetization push failing to show up in either. I watch conversion in the disclosed numbers now, and I have retired search share as the gauge.
+- **What the market fears:** AI answers monetize worse than ten blue links, advertisers put less budget through Search, and the $1 trillion-plus committed to data centers never earns its keep.
+- **What I think:** Google is going through a Search slowdown with query growth at a five-year high and more share than it went in with (91% globally, +100bps y/y), so usage was never the risk. The live question is conversion, and Google is pushing ads and agents into AI Mode to close it.
+- **The one number:** 10x forward EV/EBITDA, which is 17.8x once you count the depreciation the build will throw off. That gap is the whole argument, and it is why growth is the test.
+- **What I hold:** a starter, scaling to core on weakness, unlevered. I add toward $230 to $240 and size so even $210 is an add.
+- **What would make me sell:** Services operating margin below about 39% and Search revenue growth below about 8%, both for two straight prints through H1 2027. That is the monetization gap turning durable. I watch those two now, and retired search share after it stayed green while money-per-query fell.
 
-![GOOGL price and its forward P/E over five years](googl/exhibits/chart1_derate.png)
+![Forward EBITDA rose while the EV/EBITDA multiple fell](googl/exhibits/chart1_derate.png)
 
 ## The gap: who survives if the revenue lags the depreciation
 
 These data centers are full of hardware that depreciates. About 65% of Google's quarterly capex is servers and networking on a six-year life, the rest data centers on much longer lives (Ashkenazi, Q3 2026 earnings call, October 28, 2026). The clock starts the day they are plugged in, whether or not the revenue shows up.
 
-If the revenue lags that depreciation for a year or two, the question is who carries the gap. A company that funds chips from operating cash, holds net cash, and borrows at investment-grade rates can wait. A neocloud that borrowed the whole bill against the chips cannot, its lenders secured on an asset losing value on a schedule. Same demand, financed two different ways.
+If the revenue lags that depreciation for a year or two, the question is who carries the gap. A company that funds chips from operating cash, holds net cash, and borrows at investment-grade rates can wait. A neocloud that borrowed the whole bill against the chips cannot, its lenders secured on an asset losing value on a schedule.
 
-On Google's side, operating cash flow is accelerating while capex front-loads, so free cash flow goes negative for three years by design, then inflects back positive in 2029.
+On Google's side, operating cash flow is accelerating while capex front-loads, so free cash flow goes negative for three years by design, then, on consensus, turns positive again in 2029.
 
 ![Free cash flow goes to a desert, then comes back](googl/exhibits/chart4_ocf_capex_fcf.png)
 
@@ -47,15 +47,15 @@ Against roughly $403 billion of 2025 revenue, that is real, and the option to be
 
 ![Credit guarantees: Alphabet versus NVIDIA](googl/exhibits/table_guarantees.png)
 
-NVIDIA's backstop the debt of the companies that buy its chips, concentrated in a single $105 billion line to SB Energy. Alphabet's sit against the energy and data-center capacity it is building for itself, the largest related-party line $10 billion to Crux AI.
+NVIDIA's guarantees backstop the debt of the companies that buy its chips, concentrated in a single $105 billion line to SB Energy. Alphabet's sit against the energy and data-center capacity it is building for itself, the largest related-party line $10 billion to Crux AI.
 
 ## The bear case at full strength
 
 Two arguments against this are strong enough that I track them as the whole call.
 
-**One: AI answers erode the money per query.** This is not a future risk. It is in the Q3 print. Search sessions grew an estimated 36% year on year while paid clicks grew only 9 to 10% (Wells Fargo, October 29, 2026), which is revenue-per-session falling inside Google's own funnel. Services operating margin printed 40.7% against a roughly 43.5% estimate, and JPMorgan tied it straight to the format: "AI Mode lags traditional search in both coverage and ad load, resulting in lower overall monetization" (JPMorgan, October 29, 2026).
+**One: AI answers erode the money per query.** This is already in the Q3 print. Search sessions grew an estimated 36% year on year while paid clicks grew only 9 to 10% (Wells Fargo, October 29, 2026), which is revenue-per-session falling inside Google's own funnel. Services operating margin printed 40.7% against a roughly 43.5% estimate, and JPMorgan tied it straight to the format: "AI Mode lags traditional search in both coverage and ad load, resulting in lower overall monetization" (JPMorgan, October 29, 2026).
 
-The red-team I commissioned sized it: even after a generous cost offset, a break on half of commercial queries at a moderate haircut costs mid-teens billions of operating income, and the severe corner about a quarter of Search's (grid in the Evidence). The cost defense is too small to matter, because shaving serving cost cannot offset a revenue hit an order of magnitude larger. The Q3 spread is the first number that lets a bear say the format shift is already here, and they are right that it is.
+My own model sized it: even after a generous cost offset, a break on half of commercial queries at a moderate haircut costs mid-teens billions of operating income, and the severe corner about a quarter of Search's (grid in the Evidence). The cost defense is too small to matter, because shaving serving cost cannot offset a revenue hit several times larger. The Q3 spread is the first number that lets a bear say the format shift is already here, and they are right that it is.
 
 **Two: in a real AI bust, Google takes a first loss alongside the rest of mega-cap tech.** More than $1 trillion of forward commitments, free cash flow negative for three years, buybacks at zero, $147 billion raised, and a share count that shrank for years now drifting up on stock and preferred issuance. The balance sheet can carry it. It does not make the drawdown painless if enterprise AI spend slows, a bigger pool than the labs. This is where owning it hurts, and net cash cushions the fall without preventing it.
 
@@ -73,25 +73,23 @@ Services margin rolled off its Q1 peak as Search decelerated while Cloud's climb
 
 The cost side helps, within a limit. Google's own silicon and a falling cost per token lower what it pays to serve Search and Gemini, which doubles as the NVIDIA hedge. But revenue per query runs roughly 12x the cost per query, so trimming the serving bill cannot rescue a revenue break. I treat cheaper compute as a tailwind and never as the defense.
 
-At $266 you pay less than the business is doing. On EV/EBITDA, which needs neither a capex forecast nor a discount rate, Google trades near 10x next year. Its range over the prior two years was 14 to 16x, on EBITDA compounding in the low 30s percent. The reverse-DCF is blunter: at this price the model implies growth fades to roughly zero, −2% to +2% a year, after the buildout decade. For a frontier-model owner with the number-two cloud, that prices a business that quits growing, and puts Cloud and TPU in at almost no premium.
+At $266 the multiple is near 10x forward EV/EBITDA. Its range the prior two years was 14 to 16x. But that 10x is before the depreciation of the build, which is why the same price is 17.8x on earnings, a much smaller discount. Some of the de-rate is rates, since the whole market re-rated as the Fed turned hawkish, yet the S&P held near 20x while Google's earnings multiple fell from the high-20s, so most of this one is Google. On a blended-capex DCF the fair value is $250 to $285, about where it trades, so it is fairly valued on the cash flows. The cheapness has to come from growth earning the multiple back, which is the Search bet again. The buyback sits in the same bucket: it stopped to fund the build and comes back when the build pays.
 
-One real mark against that multiple: EBITDA is measured before the depreciation of the build, and that charge is growing fast. Depreciation has roughly doubled in two years, to an $8.4 billion quarterly run-rate in Q3 2026, and it keeps climbing. It is harmless only if the build earns a return above it. The same question decides the buyback: it stopped to fund the build and comes back when the build pays.
-
-The floor holds even if the core cracks. I pay the multiple on diversified consolidated EBITDA, so run the red-team's own Search bear through the group number:
-
-| FY27 EBITDA scenario | EBITDA | EV/EBITDA at $266 |
-|---|---|---|
-| Consensus | $306B | 10.3x |
-| Moderate Search bear | ~$289B | ~10.9x |
-| Severe Search bear | ~$260B | ~12.2x |
-
-Even in the severe case Google trades around 12x, below its own history and below Microsoft near 15x. Cloud compounding over 90% offsets a Search dent at the group level. I am holding to come out the far side with the core still converting, watching the returns on that internal build, and sizing it so a flush to $210 is an add.
+I am holding to come out the far side with the core still converting, and sizing it so a flush to $210 is an add.
 
 ## The ledger
 
-Six lines, in Google's own disclosures, the credit tripwire added last. The kill-switch moved this quarter: I was watching global search share, which stays green on volume while the money per query bleeds. I track the disclosed money now, graded as written.
+Six lines, in Google's own disclosures, the credit tripwire added last. I moved the kill-switch this quarter: I was grading global search share, but it stays green on volume while money-per-query bleeds, so I grade the disclosed money now.
 
-![The ledger: what I grade, and the line](googl/exhibits/table_ledger.png)
+| Rule | Latest | The line | Check |
+|---|---|---|---|
+| Services operating margin | 40.7% | sell if below ~39% for two prints | each print |
+| Search revenue growth | +12% | sell if below ~8% for two prints | each print |
+| Paid-clicks value change | +8% | confirms the bear if it keeps sliding | each print |
+| Cloud operating margin | 36.2% | a TPU-mix dip is optionality; flag a core break below 30% | each print |
+| 2027 capex guide | ~$337B | fine from strength; worry only with margin falling | Feb 3, 2027 |
+| Google 5-year CDS | ~90bp | flag if it sustains above 150bp | ongoing |
+| ~~Global search share~~ | ~~91%~~ | retired Nov 2026: stayed green while money-per-query fell | n/a |
 
 The capex line needs that condition: a step-up from strength looks identical, on the capex number alone, to one while Search breaks. So I grade it against the Search and margin rows, never on its own.
 
@@ -109,9 +107,9 @@ I sold the shovel because I could no longer price the loans behind it. I bought 
 
 **The de-rate.** NTM P/E 29.4x (Dec 31, 2025) → 20.1x (Nov 5, 2026) on rising forward EPS; NTM EV/EBITDA 18.2x → 11.9x over the same window. Multiple compression with estimates holding, i.e. the market pricing lower confidence in the estimates, with the estimates themselves intact.
 
-**Cash flow (from the table above).** Operating cash flow 2025A $164.7B → 2029E $444.5B. Implied capex ~$217B (26) → ~$337B (27) → ~$396B (28) → ~$380B (29). Free cash flow −$20.0B (26), −$60.7B (27), −$31.9B (28), +$64.4B (29), +$140.6B (30). Capex estimate dispersion is wide in the out-years (FY29 range $117B–$461B, 7–8 analysts), so the 2028-peak-then-decline path is the thinnest part of the set; a blended path keeps capex closer to a $310–320B plateau. The reverse-DCF fair value centers around $300–340 on the favorable capex file and a 10% rate, and around $250–285 once you blend the capex files and use an 11% CAPM rate; terminal value is 60–71% of that EV, so it is sensitive to both. The reverse read is the more robust half: at $265 the implied perpetual growth after the explicit decade is −2.4% at a 9% rate, −0.1% at 10%, +1.9% at 11% (about +1.5–3% on the blended capex path), i.e. GDP-ish at best. The value case I lean on is EV/EBITDA, which uses neither the capex file nor a discount rate.
+**Cash flow (from the table above).** Operating cash flow 2025A $164.7B → 2029E $444.5B. Implied capex ~$217B (26) → ~$337B (27) → ~$396B (28) → ~$380B (29). Free cash flow −$20.0B (26), −$60.7B (27), −$31.9B (28), +$64.4B (29), +$140.6B (30). Capex estimate dispersion is wide in the out-years (FY29 range $117B–$461B, 7–8 analysts), so the 2028-peak-then-decline path is the thinnest part of the set; a blended path keeps capex closer to a $310–320B plateau. The reverse-DCF fair value centers around $300–340 on the favorable capex file and a 10% rate, and around $250–285 once you blend the capex files and use an 11% CAPM rate; terminal value is 60–71% of that EV, so it is sensitive to both. The reverse read is the more robust half: at $265 the implied perpetual growth after the explicit decade is −2.4% at a 9% rate, −0.1% at 10%, +1.9% at 11% (about +1.5–3% on the blended capex path), i.e. GDP-ish at best. On that blended-capex, CAPM-rate DCF the fair value is ~$250–285, so the DCF says fairly valued; the EV/EBITDA cheapness depends on the build earning its return, which is the growth bet.
 
-**Q3 2026 (10-Q filed Oct 29, 2026; call Oct 28, 2026).** Revenue $127.6B (+25%); operating income $40.6B (+30%); operating margin 31.8%. Services revenue $96.3B (+11%), op income $39.2B, margin 40.7%. Search $63.3B (+12%, decelerated from +17% in Q2). Cloud $30.7B (+103%), op income $11.1B, margin 36.2% (from 23.7%). OI&E −$8.2B in Q3 on a SpaceX markdown; nine-month OI&E +$127.5B. Q3 capex $51.4B; Q3 free cash flow −$9.1B. Cash + securities $265.1B; long-term debt $125.1B; new mandatory convertible preferred $18.0B at 6.25%. Buybacks $39.8B (9mo'25) → $0 (9mo'26); stock issued +$42.9B; net debt issued ~+$79B.
+**Q3 2026 (10-Q filed Oct 29, 2026; call Oct 28, 2026).** Revenue $127.6B (+25%); operating income $40.6B (+30%); operating margin 31.8%. Services revenue $96.3B (+11%), op income $39.2B, margin 40.7%. Search $63.3B (+12%, decelerated from +17% in Q2). Cloud $30.7B (+103%), op income $11.1B, margin 36.2% (from 23.7%). OI&E −$8.2B in Q3 on a SpaceX markdown; nine-month OI&E +$127.5B. Q3 capex $51.4B; Q3 free cash flow −$9.1B. Cash + securities $265.1B; long-term debt $125.1B; new mandatory convertible preferred $18.0B at 6.25%. Buybacks $39.8B (9mo'25) → $0 (9mo'26). The ~$147B raised = stock $42.9B + preferred $19.1B proceeds (carried at $18.0B) + debt $85.2B proceeds (~$79B net of repayments).
 
 **Search deceleration drivers (Philipp Schindler, Q3 2026 earnings call, Oct 28, 2026).** FX the "single largest driver"; APAC retail hit by the EU ending the de minimis exemption; a World Cup comp; and AI Mode queries monetizing below traditional search today. Management: query growth the highest in five years; AI Mode queries average 3x longer and are mostly incremental; sponsored-vs-organic click-through in AI Mode "already similar." Ads now scaling into AI Overviews and AI Mode, taken international for the first time, plus multiturn ads.
 
@@ -119,7 +117,7 @@ I sold the shovel because I could no longer price the loans behind it. I bought 
 
 **Bear notes.** Wells Fargo (Oct 29, 2026): sessions +36% vs paid clicks +9–10%; AI Overviews 79% of US results, up from 35% in Q2. JPMorgan (Oct 29, 2026): "AI Mode lags traditional search in both coverage and ad load, resulting in lower overall monetization"; Services margin 40.7% vs 43.5% estimate.
 
-**Search cost defense, sized (red-team model).** Search ad pool ~$220B; the serving/compute cost TPU efficiency can bend is ~$18B. Revenue per query is ~12x cost per query. A ~50% TPU-driven cut in serving cost saves ~$9B, against operating-income hits of ~$20–60B once revenue-per-query falls on a meaningful share of commercial queries. The cost lever is roughly an order of magnitude smaller than the revenue at stake. Operating-income impact by share of commercial queries moving to AI answers (rows) and revenue-per-query haircut (columns), after the ~$9B offset:
+**Search cost defense, sized (my model).** Search ad pool ~$220B; the serving/compute cost TPU efficiency can bend is ~$18B. Revenue per query is ~12x cost per query. A ~50% TPU-driven cut in serving cost saves ~$9B, against operating-income hits of ~$20–60B once revenue-per-query falls on a meaningful share of commercial queries, i.e. the revenue at stake is several times (2–7x) the cost offset. The grid ties at ~79% flow-through on the $220B pool. Operating-income impact by share of commercial queries moving to AI answers (rows) and revenue-per-query haircut (columns), after the ~$9B offset:
 
 | Queries to AI answers | haircut 15% | 30% | 45% |
 |---|---|---|---|
@@ -127,7 +125,7 @@ I sold the shovel because I could no longer price the loans behind it. I bought 
 | 50% | −$4B | −$17B | −$30B |
 | 70% | −$9B | −$27B | −$46B |
 
-**Quarterly trend (earnings calls, Q4'25–Q3'26).** Search growth +17% / +19% / +17% / +12%; Google Services op margin 41.9% / 45.3% / 41.8% / 40.7%; Cloud op margin 30.1% / 32.9% / 35.6% / 36.2%; consolidated op margin 31.6% / 36.1% / 34.0% / 31.8% (Q4'25 carried a $2.1B Waymo SBC charge).
+**Quarterly trend (earnings calls, Q4'25–Q3'26).** Search growth +17% / +19% / +17% / +12%; Google Services op margin 41.9% / 45.3% / 41.8% / 40.7%; Cloud op margin 30.1% / 32.9% / 35.6% / 36.2%; consolidated op margin 31.6% / 36.1% / 34.0% / 31.8% (Q4'25 carried a $2.1B Waymo SBC charge). Q1's 45.3% Services margin looks like an outlier; against a ~42% baseline the Q3 slide is about a point.
 
 **Depreciation.** $15.3B (2024) → $21.1B (2025) → $8.4B in Q3'26 alone (~$33B annualized run-rate), guided higher as the ~$200B+/yr capex depreciates on mostly six-year lives (Q4'25 call; CF export, Dec 17).
 
@@ -137,12 +135,12 @@ I sold the shovel because I could no longer price the loans behind it. I bought 
 
 **Commitments (10-Q).** $924.4B material purchase commitments ($213.4B within 12 months); $130.5B leases not yet commenced (terms up to 26 years); revenue backlog $567.7B, of which $560.8B is Cloud.
 
-**Guarantees (latest 10-Qs).** Alphabet (Q3'26 10-Q): credit derivatives notional $48.0B (up from $16.9B at Dec'25), financial guarantees $22.8B (energy/equipment procurement through 2049), plus ~$21.1B equity-funding derivatives; largest related-party line $10.0B to Crux AI. NVIDIA (10-Q filed Dec 9, 2026, period Oct 25): credit-support guarantees classified as credit derivatives $118.0B, of which SB Energy $105.0B, land/power/shell for neoclouds $3.5B, power/systems $9.5B; separately $390B supply commitments. So Alphabet ~$71B of guarantees (credit derivatives + financial guarantees), ≈ ~14% of annualized revenue; NVIDIA $118.0B, ≈ a quarter-plus (NVDA Q3 revenue $115.8B, 9mo $293.7B). Alphabet's are against its own infrastructure; NVIDIA's backstop its customers.
+**Guarantees (latest 10-Qs).** Alphabet (Q3'26 10-Q): credit derivatives notional $48.0B (up from $16.9B at Dec'25), financial guarantees $22.8B (energy/equipment procurement through 2049), plus ~$21.1B equity-funding derivatives; largest related-party line $10.0B to Crux AI. NVIDIA (10-Q filed Dec 9, 2026, period Oct 25): credit-support guarantees classified as credit derivatives $118.0B, of which SB Energy $105.0B, land/power/shell for neoclouds $3.5B, power/systems $9.5B; separately $390B supply commitments. So Alphabet ~$71B of guarantees (credit derivatives + financial guarantees), ≈ ~14% of annualized revenue; NVIDIA $118.0B, ≈ a quarter-plus (NVDA Q3 revenue $115.8B, 9mo $293.7B). Alphabet's are against its own infrastructure; NVIDIA's backstop its customers. Correction to the Dec 14 post, which cited ~$98B / ~19%: that counted Alphabet's ~$21.1B of equity-funding derivatives too; this figure is credit derivatives + financial guarantees only. NVIDIA's ratio moves with the base: ~25% on annualized Q3 revenue, ~32% on nine-month-annualized.
 
 **Credit (5-year CDS, bps).** Google ~87 (Dec 17, 2026), from ~50 in June; Oracle ~370 (Dec 16), from ~170 in July; CoreWeave ~1,250 (Dec 16), from ~700 in January. All widened in the Q4 selloff; the baseline level is the signal, Google roughly 14x tighter than CoreWeave (LSEG CDS pulls).
 
-**Financing contrast.** Alphabet issued ~$85B net debt in 9mo'26 at investment grade, plus a 6.25% mandatory convertible preferred. Neoclouds raise equity when debt markets close: CoreWeave sold ~$3B of stock (prior post, Dec 14, 2026), and NVIDIA guarantees neocloud leases (10-Q). Broadcom (Q4 FY26 call, Dec 9, 2026) corroborates the custom-silicon ramp: AI-chip revenue guided to $125B FY27 (from $115B), XPUs taking share from merchant GPUs, gross margin easing on memory mix while operating margin holds at ~66%; residual-value guarantees to two customers rising from ~$1.5B now to ~$50B by end-FY27.
+**Financing contrast.** Alphabet issued ~$85B of debt in 9mo'26 (≈$79B net of repayments) at investment grade, plus a 6.25% mandatory convertible preferred. Neoclouds raise equity when debt markets close: CoreWeave sold ~$3B of stock (prior post, Dec 14, 2026), and NVIDIA guarantees neocloud leases (10-Q). Broadcom (Q4 FY26 call, Dec 9, 2026) corroborates the custom-silicon ramp: AI-chip revenue guided to $125B FY27 (from $115B), XPUs taking share from merchant GPUs, gross margin easing on memory mix while operating margin holds at ~66%; residual-value guarantees to two customers rising from ~$1.5B now to ~$50B by end-FY27.
 
 **Targets.** TipRanks consensus Strong Buy, average 12-month target ~$398 (BofA $380, Scotiabank $375, Bernstein the lone Hold near $325). Street targets sit near the bull/base boundary of my own scenario frame.
 
-**Sources.** Alphabet Q3 2026 10-Q (EDGAR, accession 0001652044-26-000084, period 2026-09-30); Alphabet Q3 2026 earnings call (Oct 28, 2026); TIKR/LSEG consensus exports (pulled Nov 21 and refreshed Dec 17, 2026); NVIDIA Q3 FY27 10-Q (EDGAR, filed Dec 9, 2026, period 2026-10-25); Broadcom Q4 FY26 earnings call (Dec 9, 2026); BofA (Nov 13, 2026); JPMorgan and Wells Fargo (Oct 29, 2026); TipRanks (Nov 5–6, 2026). Prices are point-in-time, confirm on a terminal. Exhibits rendered by `googl/exhibits/googl_charts.py` (house style) from the repo's price, CDS and estimate files. This is research for analysis. It is not investment advice.
+**Sources.** Alphabet Q3 2026 10-Q (EDGAR, accession 0001652044-26-000084, period 2026-09-30); Alphabet Q3 2026 earnings call (Oct 28, 2026); TIKR/LSEG consensus exports (pulled Nov 21 and refreshed Dec 17, 2026); NVIDIA Q3 FY27 10-Q (EDGAR, filed Dec 9, 2026, period 2026-10-25); Broadcom Q4 FY26 earnings call (Dec 9, 2026); BofA (Nov 13, 2026); JPMorgan and Wells Fargo (Oct 29, 2026); TipRanks (Nov 5–6, 2026). Prices are point-in-time. Disclosure: I hold Alphabet, started November 2026 near $265, and have largely exited NVIDIA. Research for analysis. Not investment advice.
