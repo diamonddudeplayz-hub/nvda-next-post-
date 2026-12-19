@@ -12,7 +12,7 @@ The lower multiple is the market's belief, that Search won't hold its money as a
 
 - **What the market fears:** AI answers monetize worse than ten blue links, advertisers put less budget through Search, and the $1 trillion-plus committed to data centers never earns its keep.
 - **What I think:** Google is going through a Search slowdown with query growth at a five-year high and more share than it went in with (91% globally, +100bps y/y), so usage was never the risk. The live question is conversion, and Google is pushing ads and agents into AI Mode to close it.
-- **The one number:** 10x forward EV/EBITDA, or 17.8x on earnings once you include depreciation and tax. That gap is the argument, and it is why growth is the test.
+- **The one number:** 10x forward EV/EBITDA, or 17.8x on consensus earnings once you include depreciation and tax. That gap is the argument, and it is why growth is the test.
 - **What I hold:** a starter sized at half the intended core, about two-thirds built, unlevered. Two tranches, two rules: I can complete the starter on a price flush toward $210, but the step from a full starter to the full core goes in only on the prints, never on price alone.
 - **What would make me sell:** Services operating margin below about 39%, or Search growth below about 8% reported with paid-click value growth below about +5%, either one for two straight prints through the July 2027 print. That is the monetization gap turning durable. I thought about watching global search share, but it stays green on volume while money-per-query falls, so I watch the disclosed money instead.
 
@@ -28,7 +28,20 @@ On Google's side, operating cash flow is accelerating while capex front-loads, s
 
 ![Free cash flow goes to a desert, then comes back](googl/exhibits/chart4_ocf_capex_fcf.png)
 
-The title is a claim about capacity. Today Google is not paying for the buildout out of leftover cash: free cash flow is negative, it raised $147 billion and took buybacks to zero. But it can fund the build on its own, at the cheapest rates in the complex, and net cash of about $115 billion roughly covers the whole free cash flow deficit through 2028. The raise just buys speed, and a neocloud has no such option.
+The title is a claim about capacity, and the capacity comes from the cash flow. Google is not funding this from a war chest. Free cash flow is negative, it raised $147 billion this year, and buybacks went to zero. What carries the build is the operating engine and the price of its debt. On consensus, operating cash flow covers about 92% of the peak-capex bill in 2028 and all of it from 2029, so the slice left to finance is small, and Google funds it at investment grade. It raises on top to move faster, and a neocloud raises because borrowed money is the only thing holding its chips.
+
+The cash line is thinner than the headline, too. About $90 billion of the $265 billion in cash and securities is marketable equity, led by the now-public SpaceX stake, which moves with the market instead of sitting as spendable cash.
+
+| Cash bridge (Q3 2026) | |
+|---|---|
+| Cash + securities | $265.1B |
+| less marketable equity (SpaceX etc.) | ($90.4B) |
+| Liquid cash + bonds | $174.7B |
+| less long-term debt | ($125.1B) |
+| less mandatory convertible preferred | ($18.0B) |
+| Net cash | ~$31.6B |
+
+So the liquid cushion is about $175 billion, and roughly $32 billion net of debt and the preferred. That is enough to cover the deficit through 2028 about one and a half times over. The build runs on the cash flow and the credit rating. I carry the equity stake as a risk below, outside this cushion.
 
 Google has signed its own mountain of forward commitments, a bill with no owner cash behind it if AI ROI disappoints. Two things make it carryable. The demand side is contracted, mostly multi-year Cloud deals. And the credit guarantees behind the build are smaller and less concentrated than the chip-maker's, its borrowing far cheaper. NVIDIA's guarantees backstop the debt of the firms that buy its chips, bunched in a single $105 billion line. Alphabet's sit against capacity it is building largely for itself. That gap is what the NVIDIA exit was about, and the numbers are in the Evidence.
 
@@ -42,7 +55,7 @@ The scale depends on two things: how many commercial queries shift to AI answers
 
 Even after a generous offset from cheaper TPU serving, the cost side cannot cover it, because the revenue at stake is several times the saving. The Q3 spread is the first number that lets a bear say the format shift is already here, and they are right.
 
-**Two: in a real AI bust, Google takes a first loss alongside the rest of mega-cap tech.** More than $1 trillion of forward commitments, free cash flow negative for three years, buybacks at zero, $147 billion raised, and a share count that shrank for years now drifting up on stock and preferred issuance. The balance sheet can carry it. It does not make the drawdown painless if enterprise AI spend slows across the board. This is where owning it hurts, and net cash cushions the fall without preventing it.
+**Two: in a real AI bust, Google takes a first loss alongside the rest of mega-cap tech.** The balance sheet can carry more than $1 trillion of forward commitments and three years of negative free cash flow. It does not make the drawdown painless if enterprise AI spend slows across the board. And the cash line works against you here. About $90 billion of it is public-equity stakes, led by SpaceX. That book already marked down $8.2 billion in Q3. Anthropic joins the marketable book after its November IPO, so by Q4 a bigger slice of Alphabet's cash is a tech-equity portfolio that falls in the same risk-off that hits the build. The cushion and the stake move opposite ways when it matters.
 
 ## Why I still hold
 
@@ -66,7 +79,7 @@ Services margin rolled off its Q1 peak as Search decelerated while Cloud's climb
 
 The cost side helps, within a limit. Google's own silicon and a falling cost per token lower what it pays to serve Search and Gemini. But revenue per query runs roughly 12x the cost per query, so trimming the serving bill cannot rescue a revenue break. I treat cheaper compute as a tailwind and never as the defense.
 
-At $266 the multiple is near 10x forward EV/EBITDA on FY27, about 12x on the next twelve months. Its NTM range the prior two years was 14 to 16x. But that multiple is before the depreciation of the build, which is why the same price is 17.8x on earnings, a much smaller discount. On a blended-capex DCF the fair value is $250 to $285, about where it trades, so it is fairly valued on the cash flows. The cheapness has to come from growth earning the multiple back, which is the Search bet again.
+At $266 the multiple is near 10x forward EV/EBITDA on FY27, about 12x on the next twelve months. Its NTM range the prior two years was 14 to 16x. But that multiple is before the depreciation of the build, which is why the same price is 17.8x on consensus earnings, a much smaller discount. On a blended-capex DCF the fair value is $250 to $285, about where it trades, so it is fairly valued on the cash flows. The cheapness has to come from growth earning the multiple back, which is the Search bet again.
 
 Most of the de-rate is rates. The whole market's forward multiple came down, and Google's came down further, so its premium to the market compressed to roughly nothing. That lost premium is the stock-specific part, on Search and capex fears both, and Google re-earns it if monetization holds and the build starts paying. The same rates hit the whole mega-cap group: as of late November, Google trades below Microsoft on both multiples and level with Meta on P/E.
 
@@ -100,9 +113,9 @@ I sold the shovel because I could no longer price the loans behind it. I bought 
 
 ## Evidence
 
-**Price and size.** Multiples struck off the December 16, 2026 close of $266.00 (the November 20 close was $265.29, essentially unchanged), so the 10.3x FY27 EV/EBITDA holds. 12,294M shares, market cap ~$3.27T, net cash ~$115B, EV ~$3.16T. 52-week range roughly $265 to $409, about 35% off the high.
+**Price and size.** Multiples struck off the December 16, 2026 close of $266.00 (the November 20 close was $265.29, essentially unchanged), so the 10.3x FY27 EV/EBITDA holds (EV ~$3.16T, netting all marketable securities). 12,294M shares, market cap ~$3.27T. But the $265.1B cash + securities includes ~$90.4B marketable equity (the SpaceX stake, public since June 12, 2026, marked −$8.2B in Q3), so spendable cash and bonds are ~$174.7B, and spendable net cash ~$31.6B after $125.1B long-term debt and $18.0B preferred. The earlier ~$115B net-cash figure counted the stake as spendable and is corrected here. Anthropic (public Nov 19, 2026) sits in non-marketable securities at Sep 30 and reclassifies to marketable equity in Q4. 52-week range roughly $265 to $409, about 35% off the high.
 
-**Valuation.** FY27 clean EPS $14.88 → 17.8x, FY28 EPS $18.31 → 14.5x. FY26 GAAP EPS of $19.59 is inflated by a +$127.5B nine-month gain on equity marks (OI&E) and is not usable. Consolidated EBITDA FY26E $230.7B → FY27E $305.7B → FY28E $397.8B, compounding low-30s%. EV/EBITDA: FY27 10.3x, FY28 7.9x. NTM EV/EBITDA ran 14–16x over 2024–25, 18x at the December 2025 peak, ~11.7x into December (price flat from late November). Peers on forward NTM EV/EBITDA (late November 2026, the latest cross-section): Google 11.7x, Microsoft 13.6x, Amazon 10.2x, Meta 9.2x. On forward P/E Google 19.3x, Microsoft 22.5x, Amazon 23.7x, Meta 19.0x (LSEG daily series). (TIKR/LSEG consensus, pulled November 21 and refreshed December 17, 2026. EBITDA, OCF and capex all held within a point or two.)
+**Valuation.** FY27 consensus EPS $14.88 (LSEG, stripped of the OI&E equity marks) → 17.8x, FY28 $18.31 → 14.5x. Google reports no adjusted EPS, and FY26 GAAP EPS of $19.59 is inflated by a +$127.5B nine-month gain on those marks (OI&E), so it is not usable, which is why the anchor is EV/EBITDA. Consolidated EBITDA FY26E $230.7B → FY27E $305.7B → FY28E $397.8B, compounding low-30s%. EV/EBITDA: FY27 10.3x, FY28 7.9x (as reported, netting all marketable securities). Alphabet also holds ~$135B of non-marketable stakes on top, so a sum-of-parts crediting all the stakes would read cheaper, but the thesis uses EV/EBITDA as reported. NTM EV/EBITDA ran 14–16x over 2024–25, 18x at the December 2025 peak, ~11.7x into December (price flat from late November). Peers on forward NTM EV/EBITDA (late November 2026, the latest cross-section): Google 11.7x, Microsoft 13.6x, Amazon 10.2x, Meta 9.2x. On forward P/E Google 19.3x, Microsoft 22.5x, Amazon 23.7x, Meta 19.0x (LSEG daily series). (LSEG Workspace consensus, pulled November 21 and refreshed December 17, 2026. EBITDA, OCF and capex all held within a point or two.)
 
 **The de-rate.** NTM P/E 29.4x (Dec 31, 2025) → 18.9x (Dec 16, 2026) on rising forward EPS, NTM EV/EBITDA 18.2x → ~11.7x over the same window. Multiple compression with estimates holding. Most of it is rates: the S&P's forward P/E fell 25.5x → 18.8x over that window while Google's fell 29.4x → 18.9x, so its premium to the market compressed 1.15x → 1.00x. The stock-specific part is that ~13% premium loss (LSEG daily series).
 
@@ -128,9 +141,9 @@ I sold the shovel because I could no longer price the loans behind it. I bought 
 
 **Depreciation.** $15.3B (2024) → $21.1B (2025) → $8.4B in Q3'26 alone (~$33B annualized run-rate), guided higher as the ~$200B+/yr capex depreciates on mostly six-year lives (Q4'25 call, CF export Dec 17).
 
-**Shares outstanding.** 14,077M (2018 peak) → 12,230M (2025A) on steady buybacks. Consensus 12,330M (26E) → 12,451M (27E) → 12,661M (30E), i.e. ~+2.7% by 2028, as buybacks went to zero and equity (+$42.9B 9mo'26) plus a mandatory convertible preferred ($19.1B) were issued (TIKR, Dec 17).
+**Shares outstanding.** 14,077M (2018 peak) → 12,230M (2025A) on steady buybacks. Consensus 12,330M (26E) → 12,451M (27E) → 12,661M (30E), i.e. ~+2.7% by 2028, as buybacks went to zero and equity (+$42.9B 9mo'26) plus a mandatory convertible preferred ($19.1B) were issued (LSEG Workspace, Dec 17).
 
-**Paid clicks.** TIKR "Value of Paid Clicks Change, Total": +8% (Q3'26), +13% (H1'26), +2–7% (2025 quarters), in the zone of Wells Fargo's +9–10%. Google does not disclose query/session volume, so the "sessions +36%" figure is a Wells Fargo estimate rather than a company disclosure. The disclosed monetization gauges are Search revenue growth and Services operating margin.
+**Paid clicks.** LSEG Workspace "Value of Paid Clicks Change, Total": +8% (Q3'26), +13% (H1'26), +2–7% (2025 quarters), in the zone of Wells Fargo's +9–10%. Google does not disclose query/session volume, so the "sessions +36%" figure is a Wells Fargo estimate rather than a company disclosure. The disclosed monetization gauges are Search revenue growth and Services operating margin.
 
 **Commitments (10-Q).** $924.4B material purchase commitments ($213.4B within 12 months). $130.5B leases not yet commenced (terms up to 26 years). Revenue backlog $567.7B, of which $560.8B is Cloud.
 
@@ -146,4 +159,4 @@ I sold the shovel because I could no longer price the loans behind it. I bought 
 
 **Targets.** TipRanks consensus Strong Buy, average 12-month target ~$398 (BofA $380, Scotiabank $375, Bernstein the lone Hold near $325), about +40% to +50% from $266.
 
-**Sources.** Alphabet Q3 2026 10-Q (EDGAR, accession 0001652044-26-000084, period 2026-09-30). Alphabet Q3 2026 earnings call (Oct 28, 2026). TIKR/LSEG consensus exports (pulled Nov 21 and refreshed Dec 17, 2026). NVIDIA Q3 FY27 10-Q (EDGAR, filed Dec 9, 2026, period 2026-10-25). Broadcom Q4 FY26 earnings call (Dec 9, 2026). BofA (Nov 13, 2026). JPMorgan and Wells Fargo (Oct 29, 2026). TipRanks (Nov 5–6, 2026). LSEG daily forward multiples (GOOGL/MSFT/AMZN/META) and S&P 500 forward P/E. Prices are point-in-time. Disclosure: I hold Alphabet (started November 2026 near $265), Wheaton Precious Metals and cash, and have largely exited NVIDIA. Research for analysis. Not investment advice.
+**Sources.** Alphabet Q3 2026 10-Q (EDGAR, accession 0001652044-26-000084, period 2026-09-30). Alphabet Q3 2026 earnings call (Oct 28, 2026). LSEG Workspace consensus exports (pulled Nov 21 and refreshed Dec 17, 2026). NVIDIA Q3 FY27 10-Q (EDGAR, filed Dec 9, 2026, period 2026-10-25). Broadcom Q4 FY26 earnings call (Dec 9, 2026). BofA (Nov 13, 2026). JPMorgan and Wells Fargo (Oct 29, 2026). TipRanks (Nov 5–6, 2026). LSEG daily forward multiples (GOOGL/MSFT/AMZN/META) and S&P 500 forward P/E. Prices are point-in-time. Disclosure: I hold Alphabet (started November 2026 near $265), Wheaton Precious Metals and cash, and have largely exited NVIDIA. Research for analysis. Not investment advice.
