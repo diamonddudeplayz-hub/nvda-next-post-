@@ -96,16 +96,18 @@ axb.annotate('~10x',(dts[-1],evx[-1]),xytext=(-4,11),textcoords='offset points',
 head(fig,'The estimate rose. The multiple fell.',
      'Forward EBITDA kept climbing while the EV/EBITDA multiple fell from 18x to about 10x.',
      'LSEG forward EBITDA and EV/EBITDA at quarter-ends; current at the Dec 16, 2026 close.')
-fig.subplots_adjust(left=0.10,right=0.965,top=0.80,bottom=0.085)
+fig.align_ylabels([axa,axb])
+fig.subplots_adjust(left=0.105,right=0.965,top=0.80,bottom=0.125)
 fig.savefig(os.path.join(OUT,'chart1_derate.png'),facecolor='white'); plt.close(fig)
 
 # ======================================================================
 # 2. CDS: all widened, levels never met  (log scale)
 # ======================================================================
 gd,gv=cds_series('goog_cds_dec.xlsx'); od,ov=cds_series('oracle_cds_dec.xlsx'); cd,cv=cds_series('coreweave_cds_dec.xlsx')
-CSTART=datetime.date(2026,7,1)   # common window: all three series overlap from here
-def _clip(ds,vs): z=[(d,v) for d,v in zip(ds,vs) if d>=CSTART]; return [d for d,_ in z],[v for _,v in z]
-gd,gv=_clip(gd,gv); od,ov=_clip(od,ov); cd,cv=_clip(cd,cv)
+def _clip(ds,vs,s): z=[(d,v) for d,v in zip(ds,vs) if d>=s]; return [d for d,_ in z],[v for _,v in z]
+gd,gv=_clip(gd,gv,datetime.date(2026,7,1)); od,ov=_clip(od,ov,datetime.date(2026,7,1)); cd,cv=_clip(cd,cv,datetime.date(2026,7,1))
+CSTART=max(gd[0],od[0],cd[0])    # true common start: the first date all three actually have data
+gd,gv=_clip(gd,gv,CSTART); od,ov=_clip(od,ov,CSTART); cd,cv=_clip(cd,cv,CSTART)
 fig,ax=plt.subplots(figsize=(W,5.4),dpi=200)
 ax.plot(cd,cv,color=ORANGE,lw=2.0,zorder=4)
 ax.plot(od,ov,color=SLATE,lw=2.0,zorder=3)
@@ -169,7 +171,7 @@ for xi,v in zip(x,fcf):
                 ha='center',fontsize=9.6,fontweight='bold',color=TORANGE,zorder=6,bbox=WB)
 ax.set_ylim(-120,560); ax.set_yticks([-100,0,100,200,300,400,500])
 ax.yaxis.set_major_formatter(FuncFormatter(lambda v,_:f'${int(v)}B'))
-ax.set_ylabel('$ billion'); ax.set_xticks(x); ax.set_xticklabels(yr)
+ax.set_xticks(x); ax.set_xticklabels(yr)
 ax.grid(axis='y',color=GRID,lw=1,zorder=0)
 ax.legend(frameon=False,loc='upper left',bbox_to_anchor=(0.0,1.0),fontsize=10)
 head(fig,'Free cash flow goes to a desert, then comes back',
@@ -241,10 +243,11 @@ def table(fname,title,subtitle,cols,rows,widths,source,aligns,
     # clean white header: ink title (chart style), no heavy blue band
     ax.text(PAD,Y(total-title_h*0.42),title,fontsize=15.5,fontweight='bold',color=INK,va='center',zorder=4)
     ax.text(PAD,Y(total-title_h*0.82),subtitle,fontsize=10.0,color=MUT,va='center',zorder=4)
+    USABLE=1-2*PAD   # keep all columns inside [PAD, 1-PAD] so right-aligned cells never clip
     hy=total-title_h-head_h; x=PAD
     for c,wd,a in zip(cols,widths,aligns):
-        xa={'l':x,'r':x+wd-PAD,'c':x+wd/2}[a]
-        ax.text(xa,Y(hy+head_h/2),c,fontsize=10.3,fontweight='bold',color=INK,va='center',ha=AL[a],zorder=4); x+=wd
+        ew=wd*USABLE; xa={'l':x,'r':x+ew,'c':x+ew/2}[a]
+        ax.text(xa,Y(hy+head_h/2),c,fontsize=10.3,fontweight='bold',color=INK,va='center',ha=AL[a],zorder=4); x+=ew
     ax.plot([0,1],[Y(hy),Y(hy)],color=NAVY,lw=1.7,zorder=3)   # single navy rule under header
     yy=hy
     for i,r in enumerate(rows):
@@ -253,9 +256,9 @@ def table(fname,title,subtitle,cols,rows,widths,source,aligns,
         elif i%2==1: band(yy,h,'#f6f8fb')
         x=PAD
         for j,(cell,wd,a) in enumerate(zip(r['cells'],widths,aligns)):
-            xa={'l':x,'r':x+wd-PAD,'c':x+wd/2}[a]
+            ew=wd*USABLE; xa={'l':x,'r':x+ew,'c':x+ew/2}[a]
             ax.text(xa,Y(yy+h/2),cell,fontsize=10.3,fontweight='bold' if j==0 else 'normal',
-                    color=INK if j==0 else (TORANGE if hl else INK),va='center',ha=AL[a],zorder=4,linespacing=1.45); x+=wd
+                    color=INK if j==0 else (TORANGE if hl else INK),va='center',ha=AL[a],zorder=4,linespacing=1.45); x+=ew
         if i<len(rows)-1: ax.plot([0,1],[Y(yy),Y(yy)],color='#e8edf4',lw=0.8,zorder=3)
     ax.plot([0,1],[Y(src_h),Y(src_h)],color='#dfe6ef',lw=1.0,zorder=3)
     ax.text(PAD,Y(src_h/2),source,fontsize=9.0,color=MUT,style='italic',va='center',zorder=4)
@@ -273,16 +276,17 @@ table(os.path.join(OUT,'table_guarantees.png'),
 
 table(os.path.join(OUT,'table_ledger.png'),
  'The ledger: what I grade, and the line',
- 'All disclosed numbers. The kill-switch is Services margin; the rest confirm or deny it.',
- ['Rule','Latest','The line','Check by'],
- [{'cells':['Services op margin','40.7%','sell if below ~39% for two prints','each print'],'h':1.2},
-  {'cells':['Search revenue growth','+12%','sell if below ~8% for two prints','each print'],'h':1.2},
-  {'cells':['Paid-clicks value change','+8%','confirms the bear if it keeps sliding','each print'],'h':1.2},
-  {'cells':['Cloud op margin','36.2%','a TPU-mix dip is optionality; flag a break <30%','each print'],'h':1.2},
-  {'cells':['2027 capex guide','~$337B','fine from strength; worry only with margins falling','Feb 3, 2027'],'h':1.2},
-  {'cells':['Google 5-year CDS','~90bp','flag if it sustains >150bp','ongoing'],'h':1.2}],
- [0.27,0.11,0.44,0.18],
- 'Latest readings: Alphabet filings/calls and LSEG CDS. Thresholds are the author\u2019s.',
+ 'All in Google\u2019s own disclosures. Three levels: scale, sell on a slow bleed, exit on a cliff.',
+ ['Rule','Latest','The line','Check'],
+ [{'cells':['Services op margin','40.7%','scale >41%, sell <39% for two prints,\nout <35% in a single print','each print'],'h':1.7},
+  {'cells':['Search rev. growth','+12% rep.','sell <8% for two prints (clicks <+5% confirm),\nout <4% in a single print','each print'],'h':1.7},
+  {'cells':['Paid-clicks value','+8%','below ~+5% confirms the bear','each print'],'h':1.1},
+  {'cells':['Cloud op margin','36.2%','a TPU-mix dip is optionality, flag a core break <30%','each print'],'h':1.1},
+  {'cells':['2027 capex guide','~$337B','fine from strength, worry only with margin falling','Q4 call, Feb'],'h':1.1},
+  {'cells':['Google 5-year CDS','~90bp','flag if it sustains >150bp','ongoing'],'h':1.1},
+  {'cells':['Global search share','91%','considered, then dropped (green on volume)','retired'],'h':1.1}],
+ [0.235,0.115,0.48,0.17],
+ 'Latest readings from Alphabet filings and LSEG CDS. Thresholds are the author\u2019s.',
  ['l','l','l','l'])
 
 table(os.path.join(OUT,'table_cashbridge.png'),

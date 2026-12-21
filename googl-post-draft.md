@@ -84,15 +84,7 @@ I am holding to come out the far side with the core still converting.
 
 Six lines, in Google's own disclosures, the credit tripwire added last. I considered a global-search-share line, but it stays green on volume while money-per-query bleeds, so I grade the disclosed money instead.
 
-| Rule | Latest | The line | Check |
-|---|---|---|---|
-| Services operating margin | 40.7% | scale above ~41%, sell below ~39% for two prints, out below ~35% in one | each print |
-| Search revenue growth | +12% reported | sell below ~8% reported for two prints (paid clicks below ~+5% confirm), out below ~4% in one | each print |
-| Paid-clicks value change | +8% | below ~+5% confirms the bear | each print |
-| Cloud operating margin | 36.2% | a TPU-mix dip is optionality, flag a core break below 30% | each print |
-| 2027 capex guide | ~$337B consensus | fine from strength, worry only with margin falling | Q4 call, early Feb |
-| Google 5-year CDS | ~90bp | flag if it sustains above 150bp | ongoing |
-| ~~Global search share~~ | 91% | considered but dropped: stays green while money-per-query falls | n/a |
+![The ledger: scale above ~41% Services and low-teens Search, sell on a two-print bleed, exit on a one-print cliff](googl/exhibits/table_ledger.png)
 
 The capex line needs that condition: a step-up from strength looks identical, on the capex number alone, to one while Search breaks, so I only read it alongside the Search and margin rows. Google gives no Search-only constant-currency figure, so I grade Search on reported growth and read the FX direction off the total company constant-currency line.
 
