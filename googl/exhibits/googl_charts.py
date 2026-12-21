@@ -269,7 +269,7 @@ table(os.path.join(OUT,'table_guarantees.png'),
  'Off-balance-sheet credit support, latest 10-Qs. Same instrument, aimed opposite ways.',
  ['','Credit guarantees','vs revenue','Biggest single line'],
  [{'cells':['Alphabet','~$71B\ncredit derivatives + financial guarantees','~14%','$10B to Crux AI\n(its own data-center JV)'],'h':1.6},
-  {'cells':['NVIDIA','$118.0B\ncredit-support guarantees','~a quarter-plus','$105B to SB Energy\n(a customer it backstops)'],'h':1.6}],
+  {'cells':['NVIDIA','$118.0B\ncredit-support guarantees','~a quarter-plus','$105B to SB Energy\n(SoftBank/OpenAI data center)'],'h':1.6}],
  [0.15,0.37,0.17,0.31],
  'Alphabet Q3 2026 10-Q; NVIDIA Q3 FY27 10-Q (filed Dec 9, 2026).',
  ['l','l','l','l'],highlight=0)
