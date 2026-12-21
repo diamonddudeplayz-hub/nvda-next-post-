@@ -1,19 +1,19 @@
 # I Own the Builder That Can Pay for Its Own Chips
 
-*I sold NVIDIA and bought Alphabet near its low. The lower multiple is the market betting Search won't monetize AI, and I think that bet is too gloomy. No proof yet, so I hold a starter with a clock. I'm wrong if money-per-search keeps falling.*
+*I sold NVIDIA and bought Alphabet near its low. The lost premium is the market betting Search won't monetize AI, and I think that bet is too gloomy. No proof yet, so I hold a starter with a clock. I'm wrong if money-per-search keeps falling.*
 
 I sold most of my NVIDIA position at around $200 this quarter. The last post has the full reason and the ledger ([2027 Is Already Paid For. Nobody Has Signed for 2028.](https://darrenleung1.substack.com/p/2027-is-already-paid-for-nobody-has)), and it named what I kept: cash, Wheaton, and Google. I used to watch Google's TPU as the risk to the chip I owned. I sold the chip, for the reasons in that post, and bought the thing doing the eating, at around $266 and near 10x next year's EBITDA.
 
 It comes down to one thing: whether Google still turns a query into money as search shifts to AI answers. That is the whole bet. If the core keeps converting, the cash it throws off funds the build and Google comes out the other side with the franchise intact or stronger. If it stops, no balance sheet saves it. People still search, and they still start on Google. The open question is conversion, and it decides everything downstream.
 
-The lower multiple is the market's belief, that Search won't hold its money as answers move to AI. I think that belief is too gloomy. If conversion holds I get paid twice, as estimates keep rising and the lost premium comes back, though most of that premium went with rates I can't call, so the bigger prize is the earnings. I don't have the proof yet. I have a starter, a clock, and the lines that kill it.
+The lost premium is the market's bet that Search won't hold its money as answers move to AI, and I think that bet is too gloomy. If conversion holds I get paid twice, as estimates keep rising and the premium comes back. But that premium is the smaller leg, since most of the de-rate was rates I can't call, so the bigger prize is the earnings. I don't have the proof yet. I have a starter, a clock, and the lines that kill it.
 
 ## The short version
 
 - **What the market fears:** AI answers monetize worse than ten blue links, advertisers put less budget through Search, and the $1 trillion-plus committed to data centers never earns its keep.
 - **What I think:** Google is going through a Search slowdown with query growth at a five-year high and more share than it went in with (91% globally, +100bps y/y), so usage was never the risk. The live question is conversion, and Google is pushing ads and agents into AI Mode to close it.
 - **The one number:** 10x forward EV/EBITDA, or 17.8x on consensus earnings once you include depreciation and tax. That gap is the argument, and it is why growth is the test.
-- **What I hold:** a starter sized at half the intended core, about two-thirds built, unlevered. Two tranches, two rules: I can complete the starter on a price flush toward $210, but the step from a full starter to the full core goes in only on the prints, never on price alone.
+- **What I hold:** a starter, about a third of the full position I want, unlevered. Two tranches, two rules: I build it out toward half on a price flush toward $210, but the move to a full position goes in only on the prints, never on price alone.
 - **What would make me sell:** Services operating margin below about 39%, or Search growth below about 8% reported with paid-click value growth below about +5%, either one for two straight prints through the July 2027 print. That is the monetization gap turning durable. I thought about watching global search share, but it stays green on volume while money-per-query falls, so I watch the disclosed money instead.
 
 ![Forward EBITDA rose while the EV/EBITDA multiple fell](googl/exhibits/chart1_derate.png)
@@ -42,13 +42,13 @@ Google has signed its own mountain of forward commitments, a bill with no owner 
 
 Two arguments against this are strong enough that I track them as the whole call.
 
-**One: AI answers erode the money per query.** This is already in the Q3 print. Search sessions grew an estimated 36% year on year while paid clicks grew only 9 to 10% (Wells Fargo, October 29, 2026), which is revenue-per-session falling inside Google's own funnel. Services operating margin printed 40.7% against a roughly 43.5% estimate, and JPMorgan tied it straight to the format: "AI Mode lags traditional search in both coverage and ad load, resulting in lower overall monetization" (JPMorgan, October 29, 2026).
+**One: AI answers erode the money per query.** This is already in the Q3 print. Google's disclosed paid clicks grew just 8% while Search sessions grew an estimated 36% (Wells Fargo, October 29, 2026), so revenue per session is falling inside its own funnel. Wells Fargo's own 9-to-10% paid-click estimate backs that read. Services operating margin printed 40.7% against a roughly 43.5% estimate, and JPMorgan tied it straight to the format: "AI Mode lags traditional search in both coverage and ad load, resulting in lower overall monetization" (JPMorgan, October 29, 2026).
 
 The scale depends on two things: how many commercial queries shift to AI answers, and how much less those answers monetize. A middling case, half of commercial queries moving over at a moderate drop in ad dollars per query, costs about $17 billion of operating income, roughly 6% of FY27 EBITDA. A severe case, most of them at a steep drop, costs about $46 billion, roughly 15% of FY27 EBITDA, and about a fifth of the Search ad pool.
 
 Even after a generous offset from cheaper TPU serving, the cost side cannot cover it, because the revenue at stake is several times the saving. The Q3 spread is the first number that lets a bear say the format shift is already here, and they are right.
 
-**Two: in a real AI bust, Google takes a first loss alongside the rest of mega-cap tech.** The balance sheet can carry more than $1 trillion of forward commitments and three years of negative free cash flow. It does not make the drawdown painless if enterprise AI spend slows across the board. And the cash line works against you here. About $90 billion of it is public-equity stakes, led by SpaceX. That book already marked down $8.2 billion in Q3. Anthropic joins the marketable book after its November IPO, so by Q4 a bigger slice of Alphabet's cash is a tech-equity portfolio that falls in the same risk-off that hits the build. The cushion and the stake move opposite ways when it matters.
+**Two: in a real AI bust, Google takes a first loss alongside the rest of mega-cap tech.** The balance sheet can carry more than $1 trillion of forward commitments and three years of negative free cash flow. It does not make the drawdown painless if enterprise AI spend slows across the board. And the cash line works against you here. About $90 billion of it is public-equity stakes, led by SpaceX. That book already marked down $8.2 billion in Q3. Anthropic joins the marketable book after its November IPO, so by Q4 a bigger slice of Alphabet's cash is a tech-equity portfolio that falls in the same risk-off that hits the build. So the cushion thins in the very downturn that would make you reach for it.
 
 ## Why I still hold
 
@@ -88,7 +88,7 @@ Six lines, in Google's own disclosures, the credit tripwire added last. I consid
 
 The capex line needs that condition: a step-up from strength looks identical, on the capex number alone, to one while Search breaks, so I only read it alongside the Search and margin rows. Google gives no Search-only constant-currency figure, so I grade Search on reported growth and read the FX direction off the total company constant-currency line.
 
-The plan follows from the lines, in three levels. Scale when Search holds the low teens and Services holds above about 41%. Sell on a slow bleed, either line broken for two straight prints, which is how I tell erosion from noise. Exit on a cliff, a single print that breaks hard, no second print needed, because the quarter that ends the thesis will not wait for confirmation. In between I hold the starter and don't add beyond it on price alone. Today sits in the hold zone. Services at 40.7% is just under the 41% scale line. It is still above the 39% bleed line, so I hold the starter and wait.
+The plan follows from the lines, in three levels. Scale when Search holds the low teens and Services holds above about 41%. Sell on a slow bleed, either line broken for two straight prints, which is how I tell erosion from noise. Exit on a cliff, a single print that breaks hard, no second print needed, because the quarter that ends the thesis will not wait for confirmation. In between I hold the starter and don't add past half on price alone. Today sits in the hold zone. Services at 40.7% is just under the 41% scale line. It is still above the 39% bleed line, so I hold the starter and wait.
 
 ## Close
 
@@ -116,7 +116,7 @@ I sold the shovel because I could no longer price the loans behind it. I bought 
 
 **TPU dilution to Cloud margin (Wells Fargo, Oct 2026).** External TPU sales ~$4.0B in Q3 (from ~$1.25B in Q2), with compute reallocated toward internal Gemini 4 training (Alphabet-level OI losses stepped up ~$1.9B to $7.7B). WF models Q4 Cloud operating margin falling to ~29.3% (from 36.2% in Q3) on ~$8.8B of TPU revenue at ~20% margins versus core GCP 35–40%, plus a full-quarter headwind from short-term capacity rented from SpaceX. It assumes 0.5 / 4.5 / 7.0 GW of external TPU capacity in 2026 / 2027 / 2028. Dilutive to Cloud margin by design, the merchant-silicon ramp scaling in.
 
-**Search cost defense, sized (my model).** Search ad pool ~$220B, and the serving/compute cost TPU efficiency can bend is ~$18B. Revenue per query is ~12x cost per query. A ~50% TPU-driven cut in serving cost saves ~$9B, against operating-income hits of ~$20–60B once revenue-per-query falls on a meaningful share of commercial queries, i.e. the revenue at stake is several times (2–7x) the cost offset. The grid ties at ~79% flow-through on the $220B pool, operating-income hit by share of commercial queries moving to AI answers against the revenue-per-query haircut, after the ~$9B offset.
+**Search cost defense, sized (my model).** Search ad pool ~$220B, and the serving/compute cost TPU efficiency can bend is ~$18B. Revenue per query is ~12x cost per query. A ~50% TPU-driven cut in serving cost saves ~$9B, against operating-income hits of ~$17–46B once revenue-per-query falls on a meaningful share of commercial queries, i.e. the net hit is roughly 2–5x the cost offset. The grid ties at ~79% flow-through on the $220B pool, operating-income hit by share of commercial queries moving to AI answers against the revenue-per-query haircut, after the ~$9B offset.
 
 ![Operating-income hit by query share moving to AI answers and the ad-dollar haircut, after a ~$9B TPU-serving offset](googl/exhibits/table_costdefense.png)
 
