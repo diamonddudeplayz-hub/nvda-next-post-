@@ -6,7 +6,7 @@ I sold most of my NVIDIA position at around $200 this quarter. The last post has
 
 It comes down to one thing: whether Google still turns a query into money as search shifts to AI answers. That is the whole bet. If the core keeps converting, the cash it throws off funds the build and Google comes out the other side with the franchise intact or stronger. If it stops, no balance sheet saves it. People still search, and they still start on Google. The open question is conversion, and it decides everything downstream.
 
-The lost premium is the market's bet against Search monetization and the buildout, and I think that bet is too gloomy. At $266 the price pays for consensus, which assumes Search holds through the forecast years. What it will not pay for is the terminal: the reverse-DCF prices Search fading to GDP-ish growth after that. So the earnings are roughly covered, and my upside is the re-rating. Show the market Search isn't detonating, and the premium comes back. I don't have the proof yet. I have a starter, a clock, and the lines that kill it.
+The lost premium is the market's bet against Search monetization and the buildout, and I think that bet is too gloomy. At $266 the price pays for consensus, which assumes Search holds through the forecast years. What it will not pay for is the terminal: the reverse-DCF fades Search to GDP-ish growth or worse after the forecast decade. So the earnings are roughly covered, and my upside is the re-rating. Show the market Search isn't detonating, and the premium comes back, a premium that ran 15 to 30% for two years. I don't have the proof yet. I have a starter, a clock, and the lines that kill it.
 
 ## The short version
 
