@@ -2,7 +2,7 @@
 
 *I sold NVIDIA and bought Alphabet near its low. The lost premium is the market's bet against Search and the buildout, and I think it's too gloomy. No proof yet, so I hold a starter with a clock. I'm wrong if money-per-search keeps falling.*
 
-I sold most of my NVIDIA position at around $200 this quarter. The last post has the full reason and the ledger ([2027 Is Already Paid For. Nobody Has Signed for 2028.](https://darrenleung1.substack.com/p/2027-is-already-paid-for-nobody-has)), and it named what I kept: cash, Wheaton, and Google. I used to watch Google's TPU as the risk to the chip I owned. I sold the chip, for the reasons in that post, and bought the thing doing the eating, at around $266 and near 10x next year's EBITDA.
+I sold most of my NVIDIA position at around $200 this quarter. The last post has the full reason and the ledger ([2027 Is Already Paid For. Nobody Has Signed for 2028.](https://darrenleung1.substack.com/p/2027-is-already-paid-for-nobody-has)), and it named what I kept: cash, Wheaton, and Google. I used to watch Google's TPU as the risk to the chip I owned. I sold the chip, for the reasons in that post, and bought the thing doing the eating, at around $266, the December 16 close, and near 10x next year's EBITDA.
 
 It comes down to one thing: whether Google still turns a query into money as search shifts to AI answers. That is the whole bet. If the core keeps converting, the cash it throws off funds the build and Google comes out the other side with the franchise intact or stronger. If it stops, no balance sheet saves it. People still search, and they still start on Google. The open question is conversion, and it decides everything downstream.
 
