@@ -32,14 +32,7 @@ The title is a claim about capacity, and the capacity comes from the cash flow. 
 
 The cash line is thinner than the headline, too. About $90 billion of the $265 billion in cash and securities is marketable equity, led by the now-public SpaceX stake, which moves with the market instead of sitting as spendable cash.
 
-| Cash bridge (Q3 2026) | |
-|---|---|
-| Cash + securities | $265.1B |
-| less marketable equity (SpaceX etc.) | ($90.4B) |
-| Liquid cash + bonds | $174.7B |
-| less long-term debt | ($125.1B) |
-| less mandatory convertible preferred | ($18.0B) |
-| Net cash | ~$31.6B |
+![Cash bridge: of the $265B cash line, about $90B is the SpaceX stake, leaving ~$31.6B net cash](googl/exhibits/table_cashbridge.png)
 
 So the liquid cushion is about $175 billion, and roughly $32 billion net of debt and the preferred. That liquid cushion is enough to cover the deficit through 2028 about one and a half times over. The build runs on the cash flow and the credit rating. I carry the equity stake as a risk below, outside this cushion.
 
@@ -75,7 +68,7 @@ The four reported quarters show both halves of the bet:
 
 ![The core softened. The second engine inflected.](googl/exhibits/chart3_scoreboard.png)
 
-Services margin rolled off its Q1 peak as Search decelerated while Cloud's climbed every quarter: the core under pressure and the second engine inflecting, in the same numbers. Cloud's margin may dip from here as lower-margin TPU systems ship, the ramp Broadcom's Q4 confirms. That dip is the merchant-silicon optionality scaling in, so the cause matters more than the level.
+Services margin rolled off its Q1 peak as Search decelerated while Cloud's climbed every quarter: the core under pressure and the second engine inflecting, in the same numbers. Cloud's margin may dip from here as lower-margin TPU systems ship, the ramp Broadcom's Q4 confirms. Wells Fargo models Q4 Cloud margin falling to about 29%, from 36.2%, on the TPU mix. That dip is the merchant-silicon optionality scaling in, so the cause matters more than the level.
 
 The cost side helps, within a limit. Google's own silicon and a falling cost per token lower what it pays to serve Search and Gemini. But revenue per query runs roughly 12x the cost per query, so trimming the serving bill cannot rescue a revenue break. I treat cheaper compute as a tailwind and never as the defense.
 
@@ -129,13 +122,11 @@ I sold the shovel because I could no longer price the loans behind it. I bought 
 
 **Bear notes.** Wells Fargo (Oct 29, 2026): sessions +36% vs paid clicks +9–10%, AI Overviews 79% of US results, up from 35% in Q2. JPMorgan (Oct 29, 2026): "AI Mode lags traditional search in both coverage and ad load, resulting in lower overall monetization," with Services margin 40.7% vs 43.5% estimate.
 
-**Search cost defense, sized (my model).** Search ad pool ~$220B, and the serving/compute cost TPU efficiency can bend is ~$18B. Revenue per query is ~12x cost per query. A ~50% TPU-driven cut in serving cost saves ~$9B, against operating-income hits of ~$20–60B once revenue-per-query falls on a meaningful share of commercial queries, i.e. the revenue at stake is several times (2–7x) the cost offset. The grid ties at ~79% flow-through on the $220B pool. Operating-income impact by share of commercial queries moving to AI answers (rows) and revenue-per-query haircut (columns), after the ~$9B offset:
+**TPU dilution to Cloud margin (Wells Fargo, Oct 2026).** External TPU sales ~$4.0B in Q3 (from ~$1.25B in Q2), with compute reallocated toward internal Gemini 4 training (Alphabet-level OI losses stepped up ~$1.9B to $7.7B). WF models Q4 Cloud operating margin falling to ~29.3% (from 36.2% in Q3) on ~$8.8B of TPU revenue at ~20% margins versus core GCP 35–40%, plus a full-quarter headwind from short-term capacity rented from SpaceX. It assumes 0.5 / 4.5 / 7.0 GW of external TPU capacity in 2026 / 2027 / 2028. Dilutive to Cloud margin by design, the merchant-silicon ramp scaling in.
 
-| Queries to AI answers | haircut 15% | 30% | 45% |
-|---|---|---|---|
-| 30% | ~flat | −$7B | −$14B |
-| 50% | −$4B | −$17B | −$30B |
-| 70% | −$9B | −$27B | −$46B |
+**Search cost defense, sized (my model).** Search ad pool ~$220B, and the serving/compute cost TPU efficiency can bend is ~$18B. Revenue per query is ~12x cost per query. A ~50% TPU-driven cut in serving cost saves ~$9B, against operating-income hits of ~$20–60B once revenue-per-query falls on a meaningful share of commercial queries, i.e. the revenue at stake is several times (2–7x) the cost offset. The grid ties at ~79% flow-through on the $220B pool, operating-income hit by share of commercial queries moving to AI answers against the revenue-per-query haircut, after the ~$9B offset.
+
+![Operating-income hit by query share moving to AI answers and the ad-dollar haircut, after a ~$9B TPU-serving offset](googl/exhibits/table_costdefense.png)
 
 **Quarterly trend (earnings calls, Q4'25–Q3'26).** Search growth +17% / +19% / +17% / +12%. Google Services op margin 41.9% / 45.3% / 41.8% / 40.7%. Cloud op margin 30.1% / 32.9% / 35.6% / 36.2%. Consolidated op margin 31.6% / 36.1% / 34.0% / 31.8% (Q4'25 carried a $2.1B Waymo SBC charge). Q1's 45.3% Services margin looks like an outlier, and against a ~42% baseline the Q3 slide is about a point.
 
