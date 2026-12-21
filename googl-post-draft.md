@@ -42,7 +42,7 @@ Google has signed its own mountain of forward commitments, a bill with no owner 
 
 Two arguments against this are strong enough that I track them as the whole call.
 
-**One: AI answers erode the money per query.** This is already in the Q3 print. Google's disclosed paid clicks grew just 8% while Search sessions grew an estimated 36% (Wells Fargo, October 29, 2026), so revenue per session is falling inside its own funnel. Wells Fargo's own 9-to-10% paid-click estimate backs that read. Services operating margin printed 40.7% against a roughly 43.5% estimate, and JPMorgan tied it straight to the format: "AI Mode lags traditional search in both coverage and ad load, resulting in lower overall monetization" (JPMorgan, October 29, 2026).
+**One: AI answers erode the money per query.** This is already in the Q3 print. The paid-clicks value LSEG tracks grew just 8% while Wells Fargo estimates sessions up 36% (October 29, 2026), so revenue per session is falling inside the funnel. The disclosed read is the same: Services operating margin printed 40.7% against a roughly 43.5% estimate, and JPMorgan tied it straight to the format: "AI Mode lags traditional search in both coverage and ad load, resulting in lower overall monetization" (JPMorgan, October 29, 2026).
 
 The scale depends on two things: how many commercial queries shift to AI answers, and how much less those answers monetize. A middling case, half of commercial queries moving over at a moderate drop in ad dollars per query, costs about $17 billion of operating income, roughly 6% of FY27 EBITDA. A severe case, most of them at a steep drop, costs about $46 billion, roughly 15% of FY27 EBITDA, and about a fifth of the Search ad pool.
 
@@ -74,7 +74,7 @@ The cost side helps, within a limit. Google's own silicon and a falling cost per
 
 At $266 the multiple is near 10x forward EV/EBITDA on FY27, about 12x on the next twelve months. Its NTM range the prior two years was 14 to 16x. But that multiple is before the depreciation of the build, which is why the same price is 17.8x on consensus earnings, a much smaller discount. On a blended-capex DCF the fair value is $250 to $285, about where it trades, so it is fairly valued on the cash flows. The cheapness has to come from growth earning the multiple back, which is the Search bet again.
 
-Most of the de-rate is rates. The whole market's forward multiple came down, and Google's came down further, so its premium to the market compressed to roughly nothing. That lost premium is the stock-specific part, on Search and capex fears both, and Google re-earns it if monetization holds and the build starts paying. The same rates hit the whole mega-cap group: as of late November, Google trades below Microsoft on both multiples and level with Meta on P/E.
+Most of the de-rate is rates and the broader cooling in AI sentiment. The whole market's forward multiple came down, and Google's came down further, so its premium to the market compressed to roughly nothing. That lost premium is the stock-specific part, on Search and capex fears both, and Google re-earns it if monetization holds and the build starts paying. The same rates hit the whole mega-cap group: as of late November, Google trades below Microsoft on both multiples and level with Meta on P/E.
 
 ![Google came down to the market: GOOG vs S&P forward P/E](googl/exhibits/chart5_premium.png)
 
