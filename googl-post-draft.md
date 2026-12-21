@@ -1,6 +1,6 @@
 # I Own the Builder That Can Pay for Its Own Chips
 
-*I sold NVIDIA and bought Alphabet near its 52-week low. A compressed multiple is the market betting Search won't monetize AI answers, and I think that bet is too gloomy. The proof isn't in yet, so I own a starter with a clock, wrong if money-per-search keeps falling while Services margin erodes.*
+*I sold NVIDIA and bought Alphabet near its low. The lower multiple is the market betting Search won't monetize AI, and I think that bet is too gloomy. No proof yet, so I hold a starter with a clock. I'm wrong if money-per-search keeps falling.*
 
 I sold most of my NVIDIA position at around $200 this quarter. The last post has the full reason and the ledger ([2027 Is Already Paid For. Nobody Has Signed for 2028.](https://darrenleung1.substack.com/p/2027-is-already-paid-for-nobody-has)), and it named what I kept: cash, Wheaton, and Google. I used to watch Google's TPU as the risk to the chip I owned. I sold the chip, for the reasons in that post, and bought the thing doing the eating, at around $266 and near 10x next year's EBITDA.
 
