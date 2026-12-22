@@ -1,124 +1,82 @@
 # Itron Is Priced Like Its Margin Will Fade. The Margin Was Rebuilt.
 
-*Itron makes the meters and networks utilities run on, and it is turning them into software. At 14.5x next year's earnings, the market doubts the 41% gross margin lasts and doubts revenue grows. I think the margin was rebuilt and the software keeps lifting it, and gas is about to test the revenue. Either one moves the stock. I'm wrong if gross margin breaks 39.5% for two prints.*
+*At 14.5x next year's earnings, the market doubts Itron's 41% gross margin lasts and doubts its revenue grows. I think the margin was rebuilt and the software keeps lifting it, and 2027 is when the revenue gets tested. I'm wrong if gross margin breaks 39.5% for two prints.*
 
 PRIMARY SOURCE ARBITRAGE · DEC 2026
 
 ---
 
-Itron is my largest position, and I've written about it five times this year for readers who already knew the company. This post is for everyone else: what Itron is, what the market believes about it, and why I think it's wrong going into 2027.
+Itron is my largest position, and I've written about it five times this year for readers who already knew the company. This one is for everyone else: what Itron is, what I think going into 2027, what 2026 proved and didn't, and what would make me wrong.
 
-Itron makes the smart meters, gas and water modules, and the radio networks that electric, gas and water utilities use to read and run their systems. It has about 8,000 utility customers, and in the U.S. it and Landis+Gyr are the two largest smart meter makers. On top of that hardware it sells software: analytics, outage and safety applications, and services that run the network for the utility.
-
-The stock trades at 14.5x next year's consensus earnings. The S&P 500 trades near 19x, and Itron itself traded around 20x through 2024 and most of 2025, on lower margins than it earns now. A multiple is the market's belief about how long today's earnings last. At 14.5x, the market is saying two things: the 41% gross margin is a peak that gives back, and revenue, flat for two years, stays flat until proven otherwise.
-
-That gives 2027 two ways to work, and they run on the same engine. The first is the margin. The hardware was restructured from 2020 to early 2025 and now earns more than at any point in the filings I have, and the software on top earns more again and is the part growing fastest. If the margin holds, earnings beat a consensus that has it falling, and the stock rises at the same multiple.
-
-The second is the revenue. A gas replacement cycle and a wave of large meter awards are in the pipeline, and if they reach the P&L, the market stops waiting and pays a higher multiple. Deitrich, in August: "this is inevitable, that is going to happen" (Roth Capital webinar, August 5, 2026). The market isn't arguing with the word. It's waiting to see it in the revenue.
+The short answer is that Itron earns more on every dollar than it ever has, and the stock trades as if that won't last. I think it will, because the margin came from closing factories and growing software. Neither one reverses when component prices move.
 
 ---
 
 ## The short version
 
-- **What the market believes:** Itron is a cyclical meter maker at peak margin. Memory chip costs are rising, the fourth-quarter guide implies a dip, and revenue has gone sideways since 2024, so the stock stays cheap until the growth shows up.
-- **What I think:** there are two legs, and either one moves the stock. The margin leg: three restructuring plans took Device Solutions from a 14% gross margin in 2022 to 35% now, and the software on top runs at 53% for services and 74% for the newest segment, so the margin holds and earnings beat. The revenue leg: a gas replacement cycle sells into those rebuilt hardware margins, apps follow on the meters already shipped, and the newest software segment starts selling into Itron's 8,000 customers. PPL in November was the first deal of that kind.
-- **The one number:** 14.5x. That's the price of Itron's 2027 earnings, against about 20x in 2024 and 2025 when the margins were lower. The gap is the market's doubt that the margin lasts, and it's the whole argument.
+- **What the market believes:** Itron is a cyclical meter maker at peak margin, with revenue that has gone sideways for two years. It pays 14.5x next year's earnings and waits.
+- **What I think:** there are two legs, and either one moves the stock. The margin leg: restructuring rebuilt the hardware and the software earns more on top, so the margin holds and earnings beat a consensus that has it falling. The revenue leg: a gas meter replacement cycle and a wave of large electric awards reach the P&L, and the market stops waiting.
+- **The one number:** 14.5x, against about 20x in 2024 and 2025, when Itron's margins were lower. The gap is the market's doubt, and it's the whole argument.
 - **What I hold:** Itron, my largest position, bought mostly between $80 and $92. I'm not adding at this weight. I trim into $114 to $122 and add back below $92.
-- **What would make me sell:** adjusted gross margin below 39.5% for two straight prints, or below 38% in one, which would mean the margin was the cycle. For the revenue leg, book-to-bill below 0.8x for two quarters with the pipeline itself shrinking.
+- **What would make me sell:** adjusted gross margin below 39.5% for two straight prints, or below 38% in one, which would mean the margin was the cycle after all.
 
 > [IMAGE: exhibits/chart1_margin_vs_multiple.png]
 
 ---
 
-## What Itron sells
+## What Itron is
 
-Itron reports four segments. The two hardware segments are about 80% of revenue. The two software segments are smaller and growing faster.
+Itron makes the smart meters, gas and water modules, and radio networks that utilities use to read and run their systems, and it sells software on top. It has about 8,000 utility customers. In North American networks and grid software it splits the market with one real rival, Landis+Gyr, and Tom Deitrich, the CEO, says about 70% of U.S. communicating endpoints run under Itron's management.
 
-> [IMAGE: exhibits/table0_segments.png]
+The newer meters are small computers. Itron calls them distributed intelligence (DI) endpoints, and they run apps: spotting a failing transformer, locating an outage, or managing electric vehicle charging so a neighborhood's wires don't overload. The utility buys the meter once and can pay for the apps every year.
 
-The newer meters, which Itron calls distributed intelligence (DI) endpoints, are small computers that run software applications: spotting a failing transformer, locating an outage, or managing electric vehicle charging inside what a neighborhood's wires can carry. The utility buys the meter once and can pay for the apps every year.
+Itron reports four segments. Networked Solutions (smart meters and networks) and Device Solutions (standard meters) are the hardware, about 80% of revenue. Outcomes (software and managed services) and Resiliency Solutions (worker safety and construction software, bought in 2025 and 2026) are the software. Itron also reports annual recurring revenue (ARR), the subscription and maintenance revenue it can count on each year: $423 million at the end of September.
 
-The market for the networks and software around these meters used to have five players: Itron, Landis+Gyr, Sensus (now Xylem), Elster (now Honeywell) and GE (now Hubbell). TD Cowen's view is that the shift to grid edge intelligence left it with two, Itron and Landis+Gyr, and that Itron holds over 88% of what is deployed in the field and 68% of what has been awarded. Deitrich says about 70% of U.S. communicating endpoints run under Itron's management. Incumbency matters more here than in most industries, because a utility is paid never to fail: "Nobody wants to be first. Everybody's happy to be second" (Roth webinar, August 5, 2026).
-
-Utilities are regulated monopolies, and they earn a return on the hardware they install, so meters move through rate cases on a multi-year schedule. That makes the hardware lumpy from quarter to quarter and steady across a decade. Starting with its 2025 annual report, Itron also reports annual recurring revenue (ARR), the subscription and maintenance revenue it can count on each year. ARR was $423 million at the end of September, up 25% with two acquisitions included.
+Utilities are regulated monopolies that earn a return on the hardware they install, so meters move through rate cases on multi-year schedules, which makes quarters lumpy and decades steady.
 
 ---
 
-## The multiple is a belief about the margin
+## The thesis going into 2027
 
-Itron's adjusted gross margin was 41.3% in the third quarter. A year earlier it was 37.7%, and in 2022 its reported gross margin was 29.1%. Over the same stretch the multiple went the other way, which is what the chart above shows. Earnings went up while the price paid for each dollar of them went down.
+A multiple is the market's belief about how long today's earnings last. Itron's adjusted gross margin was 41.3% in the third quarter, against 29.1% (reported) in 2022, and over the same years its multiple fell. At 14.5x, the market is betting the margin is a peak and the revenue stays flat.
 
-That's what a market does when it thinks margins are borrowed, and Itron's history gives it reasons. The stock once fell 75% from its peak, and the chip shortage crushed its 2021 and 2022 margins, so the easy reading of 2023 onward is a bounce.
+The analysts write that down. LSEG consensus has Itron's 2027 gross margin at 40.3%, a point below the third quarter. Their own 2027 revenue forecasts for each segment, at the margin each segment earned this year, add up to 41.3%. So consensus assumes the segments get less profitable next year, in the year the highest-margin lines grow fastest. On 2027 consensus revenue, that point is about $0.45 of EPS, against a $6.94 estimate.
 
-Consensus writes that belief down. LSEG has Itron's gross margin at 40.3% for 2027, a point below the third quarter. I took the analysts' own 2027 revenue forecast for each segment and gave each segment the margin it earned in the first nine months of this year, with no improvement anywhere.
+That's the margin leg. If the margin holds, earnings beat and the stock rises at the same multiple. The revenue leg is what moves the multiple. Deitrich, in August: "this is inevitable, that is going to happen" (Roth Capital webinar, August 5, 2026). The market has heard that word for two years and is waiting to see it in the revenue. If 2027 shows it, the discount closes.
 
-> [IMAGE: exhibits/table1_segment_gap.png]
-
-For 40.3% to be right, the segments have to get less profitable next year, in the year the highest-margin lines grow fastest. A point of gross margin is worth about $0.45 of 2027 EPS:
-
-1. Consensus 2027 revenue is $2,522 million, so one point of gross margin is $25.2 million of gross profit.
-2. Taxed at Itron's roughly 21.5% non-GAAP rate, that leaves $19.8 million.
-3. Over 44.4 million diluted shares, it comes to $0.45 a share, about 6.5% of the $6.94 consensus.
-
-The gap has a record. Itron beat the quarterly EPS consensus by roughly a fifth in each quarter this year, mostly on gross margin. The analysts won't carry the margin forward, so each quarter it holds, it lands as a beat.
+> [IMAGE: exhibits/table3_price_grid.png]
 
 ---
 
-## The margin was rebuilt in two layers
+## What 2026 showed
 
-**Layer one: the hardware was restructured.** Itron's board approved three restructuring plans: on September 17, 2020, October 29, 2021, and February 23, 2023. The 2021 plan came with the sale of gas product lines in Europe and North America to Dresser Utility Solutions, which closed on February 28, 2022. The 2023 plan closed factories in Waseca, Minnesota and Chasseneuil, France, and finished in early 2025. Along the way Itron discontinued certain legacy electric products in Asia-Pacific and Europe. In its 2025 annual report, Itron credits the jump in Device margin to "the end-of-life of certain lower margin products."
+**The margin was rebuilt, and the filings show how.** Itron ran three restructuring plans, approved in September 2020, October 2021 and February 2023. It sold gas product lines in Europe and North America to Dresser in February 2022, closed factories in Minnesota and France, and finished in early 2025. Joan Hooper, the CFO, described it in August as "reducing SKUs, eliminating nonprofitable product lines," and said Device margins are "in the mid 30s, and if you went back five years, we were lucky to be in the mid 20s" (Roth webinar, August 5, 2026).
 
-Joan Hooper, the CFO, described the same work in August as "reducing SKUs, eliminating nonprofitable product lines," and put the result plainly: Device margins are "in the mid 30s, and if you went back five years, we were lucky to be in the mid 20s" (Roth webinar, August 5, 2026).
+The numbers agree. Device Solutions went from a 14% gross margin in 2022 to 35% this year on about half its 2019 revenue. Product gross margin across the company was 28.5% in 2019, before the chip shortage, and is 37.8% now, so this is more than a bounce back from the shortage. In the second quarter Itron set a record margin on revenue down 7%, which rules out volume.
 
-> [IMAGE: exhibits/table5_segment_history.png]
+**The software kept lifting it.** Service revenue, the line holding software and managed services, grew 26% in the third quarter at a 53% gross margin, up from 42% in 2022. Resiliency earns 74%. Itron beat the quarterly EPS consensus by about a fifth in each quarter this year, mostly on gross margin. Deitrich called the gain "structural" and "not an industrial cycle" (Q3 2026 earnings call, October 27, 2026).
 
-Device Solutions more than doubled its margin while its revenue roughly halved, from $859 million in 2019 to $447 million in 2025. That's a company that stopped selling the products that lost money.
+**The cross-sell started.** In November PPL signed a five-year enterprise agreement for Itron Worker Safety, the Urbint product, expanding it from one PPL utility to all of its U.S. operations. When Itron bought Urbint and Locusview, they had "tens of customers each," against Itron's 8,000. PPL is the first public deal that sold one into the other.
 
-Is this just the chip shortage ending? Partly, for 2023. The 2022 annual report blames "higher input costs and manufacturing inefficiencies related to component shortages" for that year's weak hardware margins. The shortage explains a bounce back to pre-shortage margins, and Itron is well past that: product gross margin was 28.5% in 2019 and is 37.8% this year. In the second quarter of 2026 it set a record margin on revenue down 7%, which rules out volume. A closed factory stays closed when component prices change.
+**The revenue didn't show up yet.** Quarterly revenue was $615 million in the third quarter of 2024 and $599 million in the third quarter of 2026. That's the show-me discount, and two flat years earned it.
 
-> [IMAGE: exhibits/chart3_hardware_rebuilt.png]
+**How the thesis changed.** In March I framed Itron as a software business the market was pricing like hardware, waiting on an Investor Day to make the software visible. The margin part held up better than I expected. The software part is narrower than I said. In October I split the third quarter's margin gain and found about three-quarters came from hardware getting more profitable, and the Outcomes segment's own gross margin was 41% in 2022 and is 40% now. So the hardware built today's margin, and the software is what lifts it from here.
 
-**Layer two: the software earns more on top.** Itron's service revenue, the line that holds software, maintenance and managed services, earned a 42.1% gross margin in 2022 and 53.2% in the third quarter, and it grew 26% in that quarter. Resiliency Solutions, the segment Itron built by buying Urbint in November 2025 and Locusview in January 2026, earns 74%. When the highest-margin lines grow fastest, the average rises even if no single line improves.
-
-The two layers have different jobs from here. In October I split the third quarter's 3.5-point year-on-year margin gain and found roughly three-quarters came from hardware getting more profitable, a quarter from the software mix. Hooper's own segment outlook says where the next leg comes from. Devices is already past its target and she doesn't expect much more there; Networked is about where she expected; "Outcomes, I think you'll continue to see expansion"; and Resiliency holds its 70-75% while it grows (Roth webinar, August 5, 2026). So the hardware has to hold, and the software does the lifting. Tom Deitrich, Itron's CEO, called the margin gain "structural" and "not an industrial cycle" (Q3 2026 earnings call, October 27, 2026).
-
-Outcomes is the piece still waiting. Its gross margin was 41% in 2022 and is 40% now, and Hooper called its gap to target "a scale issue." Outcomes revenue has grown double digits for more than three years, and the scale comes from apps, which arrive in steps.
-
-Deitrich described the pattern in August: a utility runs a new network for a while, then "it might be, I don't know, a year until you get your first and then from your first to your second, it could be, you know, 9 months or 6 months." He called the installed base "almost a bimodal kind of situation where many haven't really started." Licensed apps were up about 50% a year as of the second quarter. When the utilities that haven't started do start, Outcomes gets its step function.
+Hooper said as much: Devices has little expansion left, while "Outcomes, I think you'll continue to see expansion." In June I also put $326 a share on Itron by applying an EBITDA multiple to ARR. That was the wrong denominator, and I've dropped it.
 
 ---
 
-## What grows next: gas first, then the apps
+## What I'm watching in 2027
 
-The second doubt in the multiple is revenue. Quarterly revenue was $615 million in the third quarter of 2024 and $599 million in the third quarter of 2026, and the market has decided to wait for growth before paying for it. That's fair. I think 2027 is when it starts to resolve.
+**Gas.** Gas meters read through battery-powered modules that run out every 10 to 15 years, and a wave of them is due, now with automatic shutoff and methane detection built in. Deitrich called it "a super cycle on the gas side" over three to five years (Roth webinar, August 5, 2026), and in October said it "has not yet shown itself in the bookings and the P&L in any significant way" (Q3 2026 call). Communicating gas modules sit in Networked Solutions, the segment earning 42%, so gas revenue arrives at the rebuilt margin. I can't size it from the filings, so it isn't in my numbers.
 
-**Gas is the first step.** Gas utilities read meters with battery-powered modules, and those batteries run out on roughly a 10-to-15-year clock. A wave of them is due now, and the replacements carry safety features the old ones lacked: automatic shutoff and methane detection. Deitrich on the second-quarter call: "well above historic norms, no matter how you look at it. It's multiples above what has traditionally been the case" (Q2 2026 earnings call, July 28, 2026).
+**Electric awards.** The meters installed with the 2009 federal stimulus are reaching the end of their lives. Deitrich expects some of the large ones in the Northeast, California and the Midwest "to book in the next few quarters." Fourth-quarter revenue is guided up about 10%, which would be the highest quarter since 2019.
 
-In August he called it "a super cycle on the gas side" over the next three to five years, and said the gas business "probably moves into a bit more of a project based kind of thing, on top of the normal book and ship" (Roth webinar, August 5, 2026). Itron has 60 to 70% share in gas communications, by his count. A quarter later he said it "has not yet shown itself in the bookings and the P&L in any significant way. That's still ahead of us" (Q3 2026 earnings call, October 27, 2026).
+**The apps.** Itron has shipped more than 19 million DI endpoints, and about one in five runs apps. Deitrich described adoption as "almost a bimodal kind of situation where many haven't really started." Outcomes is waiting on scale, and the utilities that haven't started are where its step up comes from.
 
-Electric is on the same clock. The meters installed with the 2009 federal stimulus are reaching the end of their lives, and Deitrich expects large awards in the Northeast, California and the Midwest: "I would look for, you know, some of those larger opportunities to book in the next few quarters" (Roth webinar, August 5, 2026).
+**The cross-sell.** If Resiliency reaches 600 customers at $500,000 a year, that's $300 million of recurring revenue, four and a half times the segment today, and about 3.5 points on the company's gross margin. That's a multi-year target, and none of my 2027 numbers include it. What 2027 can show is the rate, starting in April with the first quarter Resiliency grows on a like-for-like base.
 
-Communicating gas modules sit in Networked Solutions, the segment now earning 42%, so the gas revenue arrives at the rebuilt hardware margin, and each module is another endpoint the software can sell into. Itron doesn't size the gas opportunity and I can't from the filings, so it sits outside my numbers. What I can see is the setup: fourth-quarter revenue guided up about 10%, to the highest quarter since 2019, and orders due to ship within 12 months up 17% from a year ago.
-
-**The apps are the second step.** Itron has shipped more than 19 million DI endpoints, and about one in five actively runs applications. Northeast Group, an industry research firm, expects the newest meters to run about five apps each at maturity, earning $5 to $10 a year per meter. Across 19 million endpoints that's $95 million to $190 million a year, against $423 million of total ARR today, and sending an app to an installed meter costs almost nothing.
-
-This fall's deals point the same way. Duquesne Light is upgrading its existing Itron network with an initial 20,000 DI endpoints, and PG&E moved its wildfire fault-detection work with Itron from a proof of concept to a scaled pilot.
-
----
-
-## Resiliency: the cross-sell started with PPL
-
-Resiliency Solutions is Itron's newest software segment: worker safety, storm response and digital construction records for utilities, built from two acquisitions. It does $65 million to $70 million a year at a 74% gross margin, about 90% of it recurring. When Itron bought them, Urbint and Locusview had "tens of customers each," against Itron's 8,000. Selling the first into the second is the catalyst I named in March, and in April Hooper said it hadn't started.
-
-On November 17 it did. PPL Corporation signed a five-year enterprise agreement for Itron Worker Safety, the Urbint product, expanding it from PPL Electric Utilities in Pennsylvania to all of PPL's U.S. operations, including LG&E and KU in Kentucky and Rhode Island Energy. It sold under Itron's name, across a whole utility holding company. Deitrich had called the cross-sell "just getting started" in August, and PPL is the first public deal to show it.
-
-What it could be worth, if it works:
-
-1. 600 customers at $500,000 a year is $300 million of recurring revenue, about 7.5% of Itron's customers and four and a half times the segment today.
-2. At the segment's 74% gross margin, it adds about $222 million of gross profit. On 2027's revenue base, that lifts the company's gross margin by about 3.5 points.
-3. At the segment's 27% operating margin, it adds about $1.43 of EPS, roughly a fifth of 2027 consensus.
-
-That's a multi-year number. One deal like PPL is worth well under a cent of EPS, so 2027's earnings won't show the cross-sell. What 2027 can show is the rate: whether Resiliency grows faster than the 11% the one covering analyst models, starting with the first like-for-like quarter in April. The size depends on how many of Itron's 8,000 customers are big enough to carry a $500,000 contract, and I don't have that split, so the 600 is a target I watch for, and none of my 2027 numbers include it. This is where the software and the margin become the same story: every dollar the cross-sell adds lifts the average.
+**The clock.** Q4 results in mid-February: the margin against the roughly 40% the guide implies, and the 2027 EPS guide against $6.94. Then an Investor Day, likely March, with segment targets management has promised once the acquisitions are integrated. Then Q1 in April for Resiliency, and Q2 in July, when I think the components Itron bought ahead of price increases are used up.
 
 ---
 
@@ -126,48 +84,25 @@ That's a multi-year number. One deal like PPL is worth well under a cent of EPS,
 
 Two arguments against this are strong enough that I track them as the whole call.
 
-**One: the memory cycle can take the hardware margin back.** Most of today's margin is the hardware layer, and the hardware layer is the one exposed to component costs. Deitrich: "Memory and selected component costs are rising, and we have kept pace with them as third quarter gross margin demonstrates" (Q3 2026 earnings call, October 27, 2026). Raw materials on the balance sheet are at a five-year high, which reads as Itron buying ahead of price increases. That buys time, and I think it runs out through the first half of 2027.
+**One: the memory cycle takes the hardware margin back.** Most of today's margin is hardware, and hardware is exposed to component costs. Deitrich: "Memory and selected component costs are rising, and we have kept pace with them as third quarter gross margin demonstrates" (Q3 2026 earnings call, October 27, 2026). The fourth-quarter guide already implies a margin dip, so consensus's 40.3% may be the company's own guide read correctly. At 39.5%, the stock is worth about $95 at today's multiple.
 
-The fourth-quarter guide already implies a gross margin dip, in a quarter when it rose in each of the last four years, so consensus's 40.3% may be the company's own guide read correctly. At 39.5% the stock is worth about $95 at today's multiple, with no de-rating needed.
-
-**Two: the revenue has been "ahead" for years.** Book-to-bill, orders against revenue, was 0.80 in the third quarter, and total backlog fell to $4.29 billion from $4.5 billion at the end of 2025. The software acquisitions cost $877 million, and Resiliency's revenue sat at about $16 million in each quarter this year. Deitrich names the risk himself: "the biggest, you know, barrier to our growth as a company is the speed of technology adoption on the part of our customers" (Roth webinar, August 5, 2026). If 2027 revenue comes in flat again, the market's wait-and-see is right, and a rebuilt margin on flat revenue is worth a better multiple, though only somewhat better.
-
----
-
-## Why I still hold
-
-I own Itron because the margin was rebuilt in ways I can see in the filings, and a rebuilt margin at 14.5x is the cheapest version of this company I'm likely to get. I think the memory exposure is smaller than the headline: meters use older memory chips and microcontrollers, a small slice of the cost, and Itron kept pace on pricing in the third quarter. The bear case needs that to fail for two quarters running.
-
-> [IMAGE: exhibits/table3_price_grid.png]
-
-The rows are the margin leg: holding the third quarter's margin is worth about 6% at today's multiple. The columns are the revenue leg: the multiple moves when the market stops waiting for growth and stops reading 41% as a peak. Most of the return is in the columns, and the evidence arrives in this order.
-
-- **Q4 results, mid-February:** does gross margin hold above the roughly 40% the guide implies, and does the 2027 EPS guide clear the $6.94 consensus? And does gas start to show in bookings, which Deitrich expected over the next one to two years when he spoke in July?
-- **Investor Day, likely March:** management has promised long-range targets by segment once the software acquisitions are integrated, which it expects in early January. In 2024 the Investor Day came about two weeks after the Q4 call.
-- **Q1 results, late April:** the first quarter Resiliency grows on a like-for-like base, and the first full quarter of 2027 revenue against the flat years.
-- **Q2 results, late July:** the memory test. By then I think the pre-bought components are used up, so a margin that holds in Q2 has held through the cycle.
-
-I'm holding to see the margin come out of the memory cycle intact while the gas revenue arrives.
+**Two: the revenue stays "ahead."** Book-to-bill was 0.80 in the third quarter and backlog fell to $4.29 billion from $4.5 billion at the end of 2025. Resiliency cost $877 million and did about $16 million in each quarter this year. Deitrich names the risk himself: "the biggest, you know, barrier to our growth as a company is the speed of technology adoption on the part of our customers" (Roth webinar, August 5, 2026). If 2027 revenue is flat again, the market's patience is justified, and a rebuilt margin on flat revenue earns only a modestly better multiple.
 
 ---
 
 ## The ledger
 
-Seven lines. Rules 1 to 5 carry forward from my August 3 post, with rule 1 carrying the change I set on October 28. Rules 6 and 7 are new today and put the two bear cases in writing.
+Rules 1 to 5 carry forward from my August 3 post. Rules 6 and 7 are new and put the two bear cases in writing. The full wording is in the Evidence below.
 
 > [IMAGE: exhibits/table4_ledger.png]
 
-Rule 6 sits a point and a half below the third quarter, and two prints separates a component spike from a reset. Rule 7 waits for Q1 2027 because until then every Resiliency growth rate includes the acquisition.
-
-The plan has three levels. Hold the full position while gross margin stays above 40%. Sell half on a slow bleed, either new line broken for two straight quarters. Exit review on a cliff, a single print below 38%. Price trims sit apart from the rules: I trim into $114 to $122, roughly 16x on the third quarter's margin.
-
-Today sits in the hold zone. The third quarter's 41.3% is 1.8 points above the sell line, and the gas cycle hasn't reached the bookings yet.
+I hold the full position while gross margin stays above 40%. I sell half on a slow bleed, either new line broken for two straight quarters, and I review an exit on a single print below 38%. Today sits in the hold zone: the third quarter's 41.3% is 1.8 points above the sell line, and the gas cycle hasn't reached the bookings yet.
 
 ---
 
 ## Close
 
-Itron's earnings outran the estimates all year and the multiple fell anyway, because the market reads a 41% margin as borrowed. The filings say it was built: factories closed, product lines sold, and a software layer that earns more every year. The market is pricing how long the margin lasts, not how high it is. One question for you: what would you need to see in February to believe it lasts, the margin print or the revenue guide?
+Itron's earnings outran the estimates all year and the multiple fell anyway, because the market reads a 41% margin as borrowed. The filings say it was built. The market is pricing how long the margin lasts, not how high it is. One question for you: what would you need to see in February to believe it lasts, the margin print or the revenue guide?
 
 ---
 
