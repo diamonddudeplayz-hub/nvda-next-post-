@@ -71,3 +71,30 @@ head(fig,'The Street has the margin giving a point back',
 fig.subplots_adjust(left=0.095,right=0.98,top=0.82,bottom=0.10)
 fig.savefig('chart2_consensus_margin.png',facecolor='white'); plt.close(fig)
 print('charts done')
+
+# ---------- 3. Hardware rebuilt, software on top (annual, GAAP) ----------
+yrs=['2019','2020','2021','2022','2023','2024','2025','2026\nYTD']
+prod=[28.5,25.4,26.6,26.5,30.7,32.9,35.7,37.8]
+svc=[42.4,42.8,41.6,42.1,46.0,44.6,49.0,53.3]
+fig,ax=plt.subplots(figsize=(W,5.5),dpi=200)
+x=np.arange(len(yrs))
+ax.axvspan(0.75,4.15,color=LSLATE,alpha=0.55,zorder=0)
+ax.text(2.45,56.2,'three restructuring plans and the gas sale to Dresser',ha='center',fontsize=10,color=NAVY,fontweight='bold')
+ax.plot(x,svc,color=ORANGE,lw=2.4,marker='o',ms=6,zorder=3,label='Service: software, maintenance, managed services')
+ax.plot(x,prod,color=NAVY,lw=2.4,marker='o',ms=6,zorder=3,label='Product: meters, modules, network hardware')
+for xi in (0,3,7):
+    ax.annotate(f'{prod[xi]:.1f}%',(xi,prod[xi]),xytext=(0,-17),textcoords='offset points',ha='center',fontsize=10,fontweight='bold',color=NAVY,bbox=WB,zorder=6)
+    ax.annotate(f'{svc[xi]:.1f}%',(xi,svc[xi]),xytext=(0,9),textcoords='offset points',ha='center',fontsize=10,fontweight='bold',color=ORANGE,bbox=WB,zorder=6)
+for xi,l in [(1.7,'Sep 2020'),(2.83,'Oct 2021'),(3.17,'Feb 2022\nDresser'),(4.15,'Feb 2023')]:
+    pass
+ax.set_xticks(x); ax.set_xticklabels(yrs,fontsize=10.5)
+ax.set_ylim(20,59); ax.set_ylabel('gross margin')
+ax.yaxis.set_major_formatter(FuncFormatter(lambda v,_:f'{v:.0f}%'))
+ax.grid(axis='y',color=GRID,lw=1,zorder=0)
+ax.legend(frameon=False,loc='center right',bbox_to_anchor=(1.0,0.49),fontsize=9.6)
+head(fig,'The hardware margin was rebuilt. The software margin rose on top.',
+     'Itron product and service gross margin by year. Hardware now earns more than in any year since at least 2017.',
+     'Itron Forms 10-K, 2019 to 2025, and Q3 2026 10-Q (GAAP; 2026 is the first nine months).')
+fig.subplots_adjust(left=0.095,right=0.975,top=0.82,bottom=0.12)
+fig.savefig('chart3_hardware_rebuilt.png',facecolor='white'); plt.close(fig)
+print('chart3 done')

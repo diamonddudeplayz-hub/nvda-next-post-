@@ -106,3 +106,26 @@ table('table4_ledger.png',
  [0.25,0.21,0.33,0.21],
  'Latest readings: Itron Q3 2026 release and 10-Q; call of October 27, 2026. Thresholds are the author\u2019s.',
  ['l','l','l','l'])
+
+table('table0_segments.png',
+ 'What Itron sells, in four segments',
+ 'First nine months of 2026. Hardware is about 80% of revenue; the software lines grow fastest.',
+ ['Segment','What it is','Revenue','Adj. gross margin'],
+ [{'cells':['Networked Solutions','smart meters, gas and water modules,\nthe network and the software that runs it','$1,079M','41.8%'],'h':1.55},
+  {'cells':['Device Solutions','standard meters shipped without\nItron communications','$337M','35.2%'],'h':1.55},
+  {'cells':['Outcomes','software, analytics and managed\nservices on top of the network','$285M','40.2%'],'h':1.55},
+  {'cells':['Resiliency Solutions','worker safety and construction software\n(Urbint, Locusview), bought 2025-26','$48M','74.2%'],'h':1.55}],
+ [0.25,0.43,0.14,0.18],
+ 'Source: Itron Q3 2026 earnings release and FY2025 10-K segment descriptions.',
+ ['l','l','r','r'])
+
+table('table5_segment_history.png',
+ 'The hardware segments were rebuilt',
+ 'Segment gross margin by year, as Itron reported it. Device did it on about half its 2019 revenue.',
+ ['Segment','2021','2022','2025','2026 YTD'],
+ [{'cells':['Device Solutions','15.4%','14.1%','31.2%','35.2%']},
+  {'cells':['Networked Solutions','34.7%','32.3%','39.1%','41.8%']},
+  {'cells':['Outcomes','39.0%','41.4%','39.7%','40.2%']}],
+ [0.32,0.17,0.17,0.17,0.17],
+ 'Itron Forms 10-K for 2022 and 2025; Q3 2026 release. 2025 and 2026 are adjusted gross margin as reported.',
+ ['l','r','r','r','r'])
