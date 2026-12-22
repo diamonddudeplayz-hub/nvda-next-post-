@@ -81,14 +81,14 @@ table('table2_crosssell_size.png',
  ['l','r','r','r'],highlight=3)
 
 table('table3_price_grid.png',
- 'What the margin is worth at each multiple',
- 'FY2027 non-GAAP EPS at consensus revenue and opex, moved only by gross margin; price at each P/E.',
- ['2027 gross margin','EPS','14.5x (now)','17x','20x (2024-25 norm)'],
+ 'Two legs: the margin sets the EPS, the revenue sets the multiple',
+ 'Rows: 2027 non-GAAP EPS, moved only by gross margin. Columns: P/E as the show-me discount closes.',
+ ['2027 gross margin','EPS','14.5x (still show-me)','17x','20x (2024-25 norm)'],
  [{'cells':['39.5% (the bear)','$6.58','$95','$112','$132']},
   {'cells':['40.3% (consensus)','$6.94','$101','$118','$139']},
   {'cells':['41.3% (holds Q3)','$7.39','$107','$126','$148']},
   {'cells':['42.3% (mix keeps going)','$7.83','$114','$133','$157']}],
- [0.30,0.13,0.18,0.16,0.23],
+ [0.28,0.12,0.24,0.13,0.23],
  'Consensus EPS: LSEG, early December 2026. Each point of gross margin = $0.45 of EPS. Author\u2019s calculation.',
  ['l','r','r','r','r'],highlight=2)
 
