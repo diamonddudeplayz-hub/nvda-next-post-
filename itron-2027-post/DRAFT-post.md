@@ -10,7 +10,7 @@ Itron is my largest position, and I've written about it five times this year for
 
 The short answer is that Itron earns more on every dollar than at any point in the years I can show, and the stock trades as if that won't last. I think most of it lasts, because most of it came from closing factories and selling off product lines that lost money. Component costs can eat into it, and that's the first bear case below.
 
-The part I can size is small. If the margin holds, 2027 earnings beat consensus by about $0.22 to $0.45 a share, a few percent of the stock. The part that would move the stock, revenue growing again, I can't size from the filings. It's still my largest position because the sized downside is small too: at a 39.5% margin and today's multiple the stock is worth about $95, 6% below here, on a multiple already near the bottom of its recent range. The other way to lose is the multiple falling further, which is why the ledger sells half on a margin break.
+The part I can size is small. If the margin holds, 2027 earnings beat consensus by about $0.22 to $0.45 a share, a few percent of the stock. The part that would move the stock, revenue growing again, I can't size from the filings. It's still my largest position because the sized downside is small too: at a 39.5% margin and today's multiple the stock is worth about $95, 6% below here. The way to lose is the margin breaking while the software stalls, and that's the one case where the ledger sells.
 
 ---
 
@@ -20,7 +20,7 @@ The part I can size is small. If the margin holds, 2027 earnings beat consensus 
 - **What I think:** there are two legs, and either one moves the stock. The margin leg: restructuring rebuilt the hardware and the software is the next lift, so the margin holds and earnings beat a consensus that has it slipping. The revenue leg: a gas meter replacement cycle and a wave of large electric awards reach the P&L, and the market stops waiting.
 - **The one number:** 13.5x trailing adjusted earnings, against about 20x through 2024 and most of 2025, when Itron's margins were lower. On 2027 consensus it's 14.5x. The gap is the market's doubt, and it's the whole argument.
 - **What I hold:** Itron, my largest position, bought mostly between $80 and $92. I'm not adding at this weight. I trim into $114 to $122 and add back below $92.
-- **What would make me sell:** adjusted gross margin below 39.5% for two straight prints, which sells half, or below 38% in one, which triggers an exit review. Either would mean the margin was the cycle after all.
+- **What would make me sell:** adjusted gross margin below 39.5% for two straight prints with the software stalling at the same time, which sells half, or below 38% in one print, which triggers an exit review. A margin dip with the software still compounding is component costs, and I'd add below $92.
 
 > [IMAGE: exhibits/chart1_margin_vs_multiple.png]
 
@@ -86,11 +86,13 @@ Hooper said as much: Devices has little expansion left, while "Outcomes, I think
 
 Two arguments against this are strong enough that I track them as the whole call.
 
-**One: the memory cycle takes the hardware margin back.** Most of today's margin is hardware, and hardware is exposed to component costs. Deitrich: "Memory and selected component costs are rising, and we have kept pace with them as third quarter gross margin demonstrates" (Q3 2026 earnings call, October 27, 2026). The fourth-quarter guide already implies a margin dip, so consensus's 40.3% may be the company's own guide read correctly. At 39.5%, the stock is worth about $95 at today's multiple.
+**One: the memory cycle takes the hardware margin back.** Deitrich: "Memory and selected component costs are rising, and we have kept pace with them as third quarter gross margin demonstrates" (Q3 2026 earnings call, October 27, 2026). I think the fourth quarter is mostly covered: raw materials on the balance sheet are at a five-year high, which reads as Itron buying ahead, so the guide's implied dip looks more like mix and caution. The exposure is 2027, once that buffer runs down, if memory prices keep rising. 
 
-**Two: the revenue stays "ahead."** Book-to-bill was 0.80 in the third quarter and total backlog fell to $4.29 billion from $4.5 billion at the end of 2025, though the part due to ship within 12 months rose 17%. Resiliency cost $877 million and did about $16 million in each quarter this year. Deitrich names the risk himself: "the biggest, you know, barrier to our growth as a company is the speed of technology adoption on the part of our customers" (Roth webinar, August 5, 2026). If 2027 revenue is flat again, the market's patience is justified, and a rebuilt margin on flat revenue earns only a modestly better multiple.
+If it happens, I'd read it through the service line, because memory hits the meters and leaves the software alone. A margin that falls on memory costs while services, Resiliency and revenue keep growing is the same business at a cheaper price, and I'd add. A margin that falls while the service line stalls is the cycle the market fears, and I'd sell half.
 
-For the record, the CFO and the head of Outcomes sold small blocks near $100 to $102 in late November under trading plans set in August. I don't read that as a signal.
+**Two: the revenue stays "ahead."** Book-to-bill was 0.80 in the third quarter and total backlog fell to $4.29 billion from $4.5 billion, though the part due within 12 months rose 17%. Resiliency cost $877 million and did about $16 million a quarter this year. Deitrich names the risk himself: "the biggest, you know, barrier to our growth as a company is the speed of technology adoption on the part of our customers" (Roth webinar, August 5, 2026). If 2027 revenue is flat again, the market's patience is justified, and a rebuilt margin on flat revenue earns only a modestly better multiple.
+
+Two executives sold small blocks near $100 to $102 in November under plans set in August, which I don't read as a signal.
 
 ---
 
@@ -102,7 +104,7 @@ Rule 1 will trip on arithmetic: on roughly $6 million of quarterly additions, re
 
 > [IMAGE: exhibits/table4_ledger.png]
 
-I hold the full position while gross margin stays above 40%, sell half if either new line breaks for two straight quarters, and review an exit on a single print below 38%. Today sits in the hold zone, 1.8 points above the sell line.
+I hold the full position while gross margin stays above 40%. If it breaks 39.5% for two quarters, the service line decides: still growing, I add below $92; stalling, I sell half. I also sell half if Resiliency breaks rule 7, and review an exit on a single print below 38%. Today sits in the hold zone, 1.8 points above the line.
 
 ---
 
@@ -154,7 +156,7 @@ Itron's earnings outran the estimates all year and the multiple fell anyway, bec
 3. Investor Day delayed beyond Q1 2027 extends the thesis; it does not end it. Set August 3, 2026. Action: extend, not exit. Status: not triggered; no date announced.
 4. Book-to-bill below 0.8x for two consecutive quarters with simultaneous pipeline contraction, pipeline itself declining, not soft bookings against a growing pipeline. Set August 3, 2026. Action: exit review. Status: not triggered; 0.80x in Q3, one quarter; 0.97x trailing.
 5. Management publicly characterising the margin improvement as temporary or cyclical rather than structural. Set August 3, 2026. Action: immediate exit. Status: not triggered; Deitrich, "structural" and "not an industrial cycle," October 27, 2026.
-6. Adjusted gross margin below 39.5% for two consecutive quarters, or below 38% in any single quarter. Set December 2026. Action: sell half on the first; exit review on the second. Status: not triggered; 41.3%.
+6. Adjusted gross margin below 39.5% for two consecutive quarters, or below 38% in any single quarter. Set December 2026. Action on the first depends on the service line over the same two quarters: if service revenue excluding Resiliency grows below 5% YoY, or service gross margin falls below 48%, sell half; if both hold, read the dip as component costs and add below $92. Action on the second: exit review. Status: not triggered; 41.3% adjusted gross margin, services excluding Resiliency +9% at about 50%.
 7. Resiliency Solutions revenue growth below 10% YoY for two consecutive quarters, first graded on Q1 2027. Set December 2026. Action: value Itron on the hardware case alone and sell half. Status: first reading in late April 2027.
 
 **Sources.** Itron Forms 10-K for 2022, 2023 and 2025; Q3 2026 earnings release (8-K Exhibit 99.1) and Form 10-Q, October 27, 2026 (EDGAR). Itron earnings calls: Q3 2026 (October 27), Q2 2026 (July 28), Q1 2026 (April 28), Q4 2025 (February 17). Roth Capital webinar with Deitrich and Hooper, August 5, 2026. Itron press releases, September to November 2026, as listed above. Itron Forms 4 and 8-K (Item 5.02), October 29 to November 30, 2026. LSEG Workspace consensus estimate detail, December 4, 2026; LSEG Company Fundamentals export, December 9, 2026. TD Cowen, "Smart Grid Expert Call," June 10, 2026. My Itron posts of March 18, April 29, June 2, August 3 and October 28, 2026. Prices from Yahoo Finance, December 21, 2026.
